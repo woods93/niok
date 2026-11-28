@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-11-27T19:56:05.489Z",
+ "updatedAt": "2026-11-28T19:01:24.270Z",
  "venues": [
   {
    "id": "basement",
    "name": "The Basement",
    "url": "https://www.thebasementnashville.com/basement-east/calendar/",
    "ok": true,
-   "count": 63,
+   "count": 62,
    "error": "",
    "stale": false
   },
@@ -15,7 +15,7 @@
    "name": "Joelton Hardware",
    "url": "https://www.joeltonhardware.com/events",
    "ok": true,
-   "count": 61,
+   "count": 59,
    "error": "",
    "stale": false
   },
@@ -34,7 +34,7 @@
    "url": "https://the5spotnashville.com/",
    "ok": false,
    "count": 0,
-   "error": "reader returned no upcoming shows",
+   "error": "fetch failed",
    "stale": false
   },
   {
@@ -42,7 +42,7 @@
    "name": "Skinny Dennis",
    "url": "https://skinnydennisnashville.com/calendar/",
    "ok": true,
-   "count": 63,
+   "count": 62,
    "error": "",
    "stale": false
   },
@@ -51,65 +51,12 @@
    "name": "Puckett's Nashville",
    "url": "https://www.puckettsrestaurant.com/nashville/music",
    "ok": true,
-   "count": 53,
+   "count": 52,
    "error": "",
    "stale": false
   }
  ],
  "shows": [
-  {
-   "venue": "Joelton Hardware",
-   "title": "HAPPY HOUR BAND (Variety)",
-   "date": "2026-11-27",
-   "time": "16:00",
-   "endTime": "19:00",
-   "doors": "",
-   "url": "https://www.joeltonhardware.com/events/happy-hour-band-variety-3z88h-9756p-5smln-r7eha-awtpz-xfp9c-l8228-er4kr-wtc7f-6sdjl",
-   "tickets": "",
-   "source": "joelton"
-  },
-  {
-   "venue": "Skinny Dennis",
-   "title": "BUSCH & BARDSTOWN & BRUISERS HAPPY HOUR",
-   "date": "2026-11-27",
-   "time": "16:00",
-   "doors": "",
-   "url": "https://skinnydennisnashville.com/calendar/",
-   "tickets": "",
-   "source": "skinny"
-  },
-  {
-   "venue": "Joelton Hardware",
-   "title": "KRIS & ELIOT HOUSER & FRIENDS After-Thanksgiving Jam!",
-   "date": "2026-11-27",
-   "time": "19:30",
-   "endTime": "22:00",
-   "doors": "",
-   "url": "https://www.joeltonhardware.com/events/kris-houser-friends-after-thanksgiving-jam",
-   "tickets": "",
-   "source": "joelton"
-  },
-  {
-   "venue": "Puckett's Nashville",
-   "title": "Mark Hatt",
-   "date": "2026-11-27",
-   "time": "20:00",
-   "endTime": "21:30",
-   "doors": "",
-   "url": "https://www.puckettsrestaurant.com/nashville/music/mark-hatt-112726",
-   "tickets": "",
-   "source": "puckett-nashville"
-  },
-  {
-   "venue": "The Basement East",
-   "title": "Guilty Pleasures 11th Annual Post-Thanksgiving Bash",
-   "date": "2026-11-27",
-   "time": "20:00",
-   "doors": "19:00",
-   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
-   "tickets": "",
-   "source": "basement"
-  },
   {
    "venue": "Joelton Hardware",
    "title": "OPEN COMMUNITY JAM Noon-5pm",
@@ -624,12 +571,12 @@
   },
   {
    "venue": "The End",
-   "title": "Nick Ball & The Chain w/East Side Experience – 18+",
+   "title": "Nick Ball & The Chain w/East Side Experience, Carter Davidson – 18+",
    "date": "2026-12-05",
    "time": "20:00",
    "doors": "19:00",
-   "url": "https://endnashville.com/event/nick-ball-the-chain-w-east-side-experience-18/the-end/",
-   "tickets": "https://www.etix.com/ticket/p/54062013/nick-ball-the-chain-weast-side-experience-18-nashville-the-end?partner_id=100",
+   "url": "https://endnashville.com/event/nick-ball-the-chain-w-east-side-experience-carter-davidson-18/the-end/",
+   "tickets": "https://www.etix.com/ticket/p/54062013/nick-ball-the-chain-weast-side-experiencecarter-davidson-18-nashville-the-end?partner_id=100",
    "source": "end"
   },
   {
