@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-11-28T19:01:24.270Z",
+ "updatedAt": "2026-11-29T19:19:47.476Z",
  "venues": [
   {
    "id": "basement",
    "name": "The Basement",
    "url": "https://www.thebasementnashville.com/basement-east/calendar/",
    "ok": true,
-   "count": 62,
+   "count": 63,
    "error": "",
    "stale": false
   },
@@ -15,7 +15,7 @@
    "name": "Joelton Hardware",
    "url": "https://www.joeltonhardware.com/events",
    "ok": true,
-   "count": 59,
+   "count": 57,
    "error": "",
    "stale": false
   },
@@ -24,7 +24,7 @@
    "name": "The End",
    "url": "https://endnashville.com/events/",
    "ok": true,
-   "count": 28,
+   "count": 27,
    "error": "",
    "stale": false
   },
@@ -51,86 +51,12 @@
    "name": "Puckett's Nashville",
    "url": "https://www.puckettsrestaurant.com/nashville/music",
    "ok": true,
-   "count": 52,
+   "count": 51,
    "error": "",
    "stale": false
   }
  ],
  "shows": [
-  {
-   "venue": "Joelton Hardware",
-   "title": "OPEN COMMUNITY JAM Noon-5pm",
-   "date": "2026-11-28",
-   "time": "12:00",
-   "endTime": "17:00",
-   "doors": "",
-   "url": "https://www.joeltonhardware.com/events/open-jam-s2tcg-aesa2-sbhgh-ez2hk-l7xz6-efd3t-s7mya-g4kk5-yexge-jdyww-48c96-mb6ha-6tz25-s35as-mnde6-cwbfb-yalkk-7wa69-52r8n-5jg6y-8jtwp",
-   "tickets": "",
-   "source": "joelton"
-  },
-  {
-   "venue": "Skinny Dennis",
-   "title": "PICKERS VODKA HAPPIEST OF HAPPY HOURS FT. SANTA'S ICE COLD PICKERS",
-   "date": "2026-11-28",
-   "time": "15:00",
-   "doors": "",
-   "url": "https://skinnydennisnashville.com/calendar/",
-   "tickets": "",
-   "source": "skinny"
-  },
-  {
-   "venue": "Joelton Hardware",
-   "title": "MIRANDA LOUISE BLUES BAND",
-   "date": "2026-11-28",
-   "time": "17:30",
-   "endTime": "19:00",
-   "doors": "",
-   "url": "https://www.joeltonhardware.com/events/kyle-rullmann-3k9eg",
-   "tickets": "",
-   "source": "joelton"
-  },
-  {
-   "venue": "Joelton Hardware",
-   "title": "JOE COLLIER BLUES BAND",
-   "date": "2026-11-28",
-   "time": "19:30",
-   "endTime": "21:30",
-   "doors": "",
-   "url": "https://www.joeltonhardware.com/events/joe-collier-blues-band-1",
-   "tickets": "",
-   "source": "joelton"
-  },
-  {
-   "venue": "Puckett's Nashville",
-   "title": "Carl Wayne Meekins and the Nashville All Stars",
-   "date": "2026-11-28",
-   "time": "20:00",
-   "endTime": "21:30",
-   "doors": "",
-   "url": "https://www.puckettsrestaurant.com/nashville/music/e-carl-wayne-meekins-and-the-nashville-all-stars-112826",
-   "tickets": "",
-   "source": "puckett-nashville"
-  },
-  {
-   "venue": "The Basement East",
-   "title": "Guilty Pleasures 11th Annual Post-Thanksgiving Bash",
-   "date": "2026-11-28",
-   "time": "20:00",
-   "doors": "19:00",
-   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
-   "tickets": "",
-   "source": "basement"
-  },
-  {
-   "venue": "The End",
-   "title": "Loduxx w/Avalon & Particular Rick, AlieNativ – 18+",
-   "date": "2026-11-28",
-   "time": "21:00",
-   "doors": "20:00",
-   "url": "https://endnashville.com/event/loduxx-w-avalon-particular-rick-alienativ-18/the-end/",
-   "tickets": "https://www.etix.com/ticket/p/36672745/loduxx-wavalon-particular-rickalienativ-18-nashville-the-end?partner_id=100",
-   "source": "end"
-  },
   {
    "venue": "Joelton Hardware",
    "title": "SUNDAY BRUNCH with music by THE HOMEMADE JAM BAND!",
@@ -529,9 +455,20 @@
   },
   {
    "venue": "Joelton Hardware",
+   "title": "Johnny Shortridge!",
+   "date": "2026-12-05",
+   "time": "17:00",
+   "endTime": "18:00",
+   "doors": "",
+   "url": "https://www.joeltonhardware.com/events/johnny-shortridge-1",
+   "tickets": "",
+   "source": "joelton"
+  },
+  {
+   "venue": "Joelton Hardware",
    "title": "HENRY BITZER & BAND! SATURDAY SCHOOL Opens! *Ticketed Event*",
    "date": "2026-12-05",
-   "time": "17:30",
+   "time": "18:30",
    "endTime": "21:30",
    "doors": "",
    "url": "https://www.joeltonhardware.com/events/henry-bitzer-band-saturday-school-opens",
@@ -2793,6 +2730,36 @@
    "title": "THE STARLIGHT JAMBOREE FT. THE COWTOWN DOZEN",
    "date": "2027-02-10",
    "time": "19:00",
+   "doors": "",
+   "url": "https://skinnydennisnashville.com/calendar/",
+   "tickets": "",
+   "source": "skinny"
+  },
+  {
+   "venue": "The Basement East",
+   "title": "Tropidelic w/ Mihali and Beach Fly",
+   "date": "2027-02-11",
+   "time": "19:30",
+   "doors": "18:30",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
+  },
+  {
+   "venue": "The Basement",
+   "title": "Bloodkin - Widespread Panic After Party!",
+   "date": "2027-02-11",
+   "time": "23:30",
+   "doors": "23:00",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
+  },
+  {
+   "venue": "Skinny Dennis",
+   "title": "BUSCH & THE BRUISERS HAPPY HOUR: WILD BILL & THE BRUISERS",
+   "date": "2027-02-12",
+   "time": "16:00",
    "doors": "",
    "url": "https://skinnydennisnashville.com/calendar/",
    "tickets": "",
