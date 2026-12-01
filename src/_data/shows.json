@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-11-29T19:19:47.476Z",
+ "updatedAt": "2026-12-01T00:09:50.852Z",
  "venues": [
   {
    "id": "basement",
    "name": "The Basement",
    "url": "https://www.thebasementnashville.com/basement-east/calendar/",
    "ok": true,
-   "count": 63,
+   "count": 66,
    "error": "",
    "stale": false
   },
@@ -15,7 +15,7 @@
    "name": "Joelton Hardware",
    "url": "https://www.joeltonhardware.com/events",
    "ok": true,
-   "count": 57,
+   "count": 55,
    "error": "",
    "stale": false
   },
@@ -59,48 +59,6 @@
  "shows": [
   {
    "venue": "Joelton Hardware",
-   "title": "SUNDAY BRUNCH with music by THE HOMEMADE JAM BAND!",
-   "date": "2026-11-29",
-   "time": "11:00",
-   "endTime": "14:00",
-   "doors": "",
-   "url": "https://www.joeltonhardware.com/events/sunday-brunch-with-music-by-the-brunch-boyz-2-a9spn-jlgb6-6tlzj-kn6fs-hphwc-pt8nt-g6yyb-ehsfw",
-   "tickets": "",
-   "source": "joelton"
-  },
-  {
-   "venue": "Skinny Dennis",
-   "title": "DIME AT A TIME VINTAGE MARKET",
-   "date": "2026-11-29",
-   "time": "12:00",
-   "doors": "",
-   "url": "https://skinnydennisnashville.com/calendar/",
-   "tickets": "",
-   "source": "skinny"
-  },
-  {
-   "venue": "Joelton Hardware",
-   "title": "La la la la Ladies Night Karaoke",
-   "date": "2026-11-29",
-   "time": "16:00",
-   "endTime": "20:00",
-   "doors": "",
-   "url": "https://www.joeltonhardware.com/events/tim-jones-friends-wb9bf-6skp8-c29fd-b9gf3-3gba4",
-   "tickets": "",
-   "source": "joelton"
-  },
-  {
-   "venue": "The Basement",
-   "title": "Pressure Heaven w/ Dream Wave + Fossil Creek",
-   "date": "2026-11-29",
-   "time": "19:00",
-   "doors": "18:30",
-   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
-   "tickets": "",
-   "source": "basement"
-  },
-  {
-   "venue": "Joelton Hardware",
    "title": "Farmacy Kitchen & Stage closed on Mondays!",
    "date": "2026-11-30",
    "time": "00:01",
@@ -138,7 +96,7 @@
    "time": "20:00",
    "doors": "19:00",
    "url": "https://endnashville.com/event/liam-law-lance-magic-w-noah-rojas-dean-marino-the-mob-layla-michelle-18/the-end/",
-   "tickets": "https://www.etix.com/ticket/p/42266878/liam-law-lance-magic-wnoah-rojasdean-marino-the-mob-layla-michelle-18-nashville-the-end?partner_id=100",
+   "tickets": "",
    "source": "end"
   },
   {
@@ -175,7 +133,7 @@
   },
   {
    "venue": "The Basement",
-   "title": "New Faces Night feat. Casey Ray, Lindy Urban, Valued Customer, Cally Cole & The Cosmos, Dan Parks, Miss Lonely, Really Regular, & BKVLT",
+   "title": "New Faces Night feat. Casey Ray, Valued Customer, Cally Cole & The Cosmos, Dan Parks, Miss Lonely, Really Regular, & BKVLT",
    "date": "2026-12-01",
    "time": "19:00",
    "doors": "18:30",
@@ -217,7 +175,7 @@
   },
   {
    "venue": "The Basement",
-   "title": "FREE SHOW! - BMI PLUG & PLAY ft.",
+   "title": "FREE SHOW! - BMI PLUG & PLAY ft. The Burney Sisters, Houston & Lace, McKenzie Claire Knapps and Mia Landerosa",
    "date": "2026-12-02",
    "time": "17:30",
    "doors": "17:00",
@@ -415,7 +373,7 @@
   },
   {
    "venue": "The Basement East",
-   "title": "The Wldlfe - Long Way Home Tour w/ Landon Conrath",
+   "title": "SOLD OUT! The Wldlfe - Long Way Home Tour w/ Landon Conrath",
    "date": "2026-12-04",
    "time": "20:00",
    "doors": "19:00",
@@ -976,6 +934,16 @@
    "source": "basement"
   },
   {
+   "venue": "The Basement",
+   "title": "We The Rats w/ Texas Chain Store Managers",
+   "date": "2026-12-12",
+   "time": "21:00",
+   "doors": "20:30",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
+  },
+  {
    "venue": "Joelton Hardware",
    "title": "Sunday Brunch with THE BRUNCH BOYZ (variety)",
    "date": "2026-12-13",
@@ -1247,6 +1215,16 @@
    "url": "https://endnashville.com/event/jackson-travis-w-auburn-hapsonlie-kaylee-keeny-18/the-end/",
    "tickets": "https://www.etix.com/ticket/p/71488435/jackson-travis-wauburnhapsonlie-kaylee-keeny-18-nashville-the-end?partner_id=100",
    "source": "end"
+  },
+  {
+   "venue": "The Basement",
+   "title": "Gay Ole Opry featuring performances by Eleni Iglesias, Laken Campo, Herbi, and Rachel Maxann. Hosted by Kennedy Ann Scott",
+   "date": "2026-12-18",
+   "time": "09:00",
+   "doors": "20:30",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
   },
   {
    "venue": "Joelton Hardware",
@@ -2647,7 +2625,7 @@
   },
   {
    "venue": "The Basement East",
-   "title": "Saxsquatch - The Conspiracy Theory Tour - 2 Day Pass Ticket",
+   "title": "Saxsquatch - The Conspiracy Theory Tour w/ MOLLYWATER",
    "date": "2027-02-06",
    "time": "20:00",
    "doors": "19:00",
@@ -2657,7 +2635,7 @@
   },
   {
    "venue": "The Basement East",
-   "title": "Saxsquatch - The Conspiracy Theory Tour w/ MOLLYWATER",
+   "title": "Saxsquatch - The Conspiracy Theory Tour - 2 Day Pass Ticket",
    "date": "2027-02-06",
    "time": "20:00",
    "doors": "19:00",
@@ -2760,6 +2738,36 @@
    "title": "BUSCH & THE BRUISERS HAPPY HOUR: WILD BILL & THE BRUISERS",
    "date": "2027-02-12",
    "time": "16:00",
+   "doors": "",
+   "url": "https://skinnydennisnashville.com/calendar/",
+   "tickets": "",
+   "source": "skinny"
+  },
+  {
+   "venue": "The Basement",
+   "title": "Ashes & Arrows",
+   "date": "2027-02-12",
+   "time": "19:00",
+   "doors": "18:30",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
+  },
+  {
+   "venue": "The Basement",
+   "title": "Bloodkin - Widespread Panic After Party!",
+   "date": "2027-02-12",
+   "time": "23:30",
+   "doors": "23:00",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
+  },
+  {
+   "venue": "Skinny Dennis",
+   "title": "PICKERS VODKA HAPPIEST OF HAPPY HOURS FT. SANTA'S ICE COLD PICKERS",
+   "date": "2027-02-13",
+   "time": "15:00",
    "doors": "",
    "url": "https://skinnydennisnashville.com/calendar/",
    "tickets": "",
