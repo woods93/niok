@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T00:09:50.852Z",
+ "updatedAt": "2026-12-02T09:04:49.569Z",
  "venues": [
   {
    "id": "basement",
@@ -15,7 +15,7 @@
    "name": "Joelton Hardware",
    "url": "https://www.joeltonhardware.com/events",
    "ok": true,
-   "count": 55,
+   "count": 52,
    "error": "",
    "stale": false
   },
@@ -24,7 +24,7 @@
    "name": "The End",
    "url": "https://endnashville.com/events/",
    "ok": true,
-   "count": 27,
+   "count": 26,
    "error": "",
    "stale": false
   },
@@ -51,117 +51,12 @@
    "name": "Puckett's Nashville",
    "url": "https://www.puckettsrestaurant.com/nashville/music",
    "ok": true,
-   "count": 51,
+   "count": 49,
    "error": "",
    "stale": false
   }
  ],
  "shows": [
-  {
-   "venue": "Joelton Hardware",
-   "title": "Farmacy Kitchen & Stage closed on Mondays!",
-   "date": "2026-11-30",
-   "time": "00:01",
-   "endTime": "23:59",
-   "doors": "",
-   "url": "https://www.joeltonhardware.com/events/farmacy-kitchen-stage-closed-on-mondays-rgr4k-jdy28-twnj5-43ptr",
-   "tickets": "",
-   "source": "joelton"
-  },
-  {
-   "venue": "Puckett's Nashville",
-   "title": "Natalie Uhlenhake",
-   "date": "2026-11-30",
-   "time": "19:00",
-   "endTime": "20:30",
-   "doors": "",
-   "url": "https://www.puckettsrestaurant.com/nashville/music/natalie-uhlenhake-113026",
-   "tickets": "",
-   "source": "puckett-nashville"
-  },
-  {
-   "venue": "The Basement",
-   "title": "The Beau Burnette Show ft. Sharkfoot, Rustler, CATES and Norman P. Jones",
-   "date": "2026-11-30",
-   "time": "19:00",
-   "doors": "18:30",
-   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
-   "tickets": "",
-   "source": "basement"
-  },
-  {
-   "venue": "The End",
-   "title": "Liam Law & Lance Magic w/Noah Rojas, Dean Marino & The Mob & Layla Michelle – 18+",
-   "date": "2026-11-30",
-   "time": "20:00",
-   "doors": "19:00",
-   "url": "https://endnashville.com/event/liam-law-lance-magic-w-noah-rojas-dean-marino-the-mob-layla-michelle-18/the-end/",
-   "tickets": "",
-   "source": "end"
-  },
-  {
-   "venue": "Joelton Hardware",
-   "title": "NASHVILLE BY THE SEA (Carco Clave's Surf Band)",
-   "date": "2026-12-01",
-   "time": "17:00",
-   "endTime": "19:00",
-   "doors": "",
-   "url": "https://www.joeltonhardware.com/events/nashville-by-the-sea-carco-claves-surf-band-nexr5-fz2hd",
-   "tickets": "",
-   "source": "joelton"
-  },
-  {
-   "venue": "Skinny Dennis",
-   "title": "POP A TOP TUESDAY FT. TIMBO",
-   "date": "2026-12-01",
-   "time": "17:00",
-   "doors": "",
-   "url": "https://skinnydennisnashville.com/calendar/",
-   "tickets": "",
-   "source": "skinny"
-  },
-  {
-   "venue": "Puckett's Nashville",
-   "title": "Krystal King",
-   "date": "2026-12-01",
-   "time": "19:00",
-   "endTime": "20:30",
-   "doors": "",
-   "url": "https://www.puckettsrestaurant.com/nashville/music/krystal-king-12126",
-   "tickets": "",
-   "source": "puckett-nashville"
-  },
-  {
-   "venue": "The Basement",
-   "title": "New Faces Night feat. Casey Ray, Valued Customer, Cally Cole & The Cosmos, Dan Parks, Miss Lonely, Really Regular, & BKVLT",
-   "date": "2026-12-01",
-   "time": "19:00",
-   "doors": "18:30",
-   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
-   "tickets": "",
-   "source": "basement"
-  },
-  {
-   "venue": "The End",
-   "title": "Will Ellis w/Nora Connor & Blake Lyman – 18+",
-   "date": "2026-12-01",
-   "time": "20:00",
-   "doors": "19:00",
-   "url": "https://endnashville.com/event/will-ellis-w-nora-connor-blake-lyman-18/the-end/",
-   "tickets": "https://www.etix.com/ticket/p/88909656/will-ellis-wnora-connor-blake-lyman-18-nashville-the-end?partner_id=100",
-   "source": "end"
-  },
-  {
-   "venue": "Joelton Hardware",
-   "title": "BLUEGRASS TUESDAYS with TIM GRAVES & THE FARMHANDS",
-   "date": "2026-12-01",
-   "time": "21:00",
-   "endTime": "22:00",
-   "doors": "",
-   "url": "https://www.joeltonhardware.com/events/myxcs2kj98phsxntcy8kzhedxfplmb-rbzel-m6mf8-c2knl-ddjw2-695ar-byldf-77ked-39rfz-8jbfd-x4c7r-cp98k-ldehr-tam43-zll97-28msc-yhz35-dtzm5-rrt3b-estz9-6xd53-y28xy-njy72-tafjh-38mph-n38l7-nrewx-8cll9",
-   "tickets": "",
-   "source": "joelton"
-  },
   {
    "venue": "Joelton Hardware",
    "title": "GENE DUNLAP w/JONELL MOSSER & zBand",
@@ -633,7 +528,7 @@
   },
   {
    "venue": "The Basement",
-   "title": "New Faces Night feat.",
+   "title": "New Faces Night feat. Trinity Wiseman, Kam Bugger, Kiki Halliday, Ella Campbell, Jettee, Southgate",
    "date": "2026-12-08",
    "time": "19:00",
    "doors": "18:30",
@@ -785,6 +680,16 @@
    "url": "https://endnashville.com/event/hartrich-landow-band-w-home-remedy-izzy-mahoubi-18/the-end/",
    "tickets": "https://www.etix.com/ticket/p/68282029/hartrich-landow-band-whome-remedy-izzy-mahoubi-18-nashville-the-end?partner_id=100",
    "source": "end"
+  },
+  {
+   "venue": "The Basement",
+   "title": "Bristol Coon &lsquo;Back to Bunkie&rsquo; Single Release Show",
+   "date": "2026-12-10",
+   "time": "21:00",
+   "doors": "20:30",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
   },
   {
    "venue": "Joelton Hardware",
@@ -1260,12 +1165,12 @@
   },
   {
    "venue": "Puckett's Nashville",
-   "title": "Makenzie Phipps",
+   "title": "Elise Harper",
    "date": "2026-12-18",
    "time": "20:00",
    "endTime": "21:30",
    "doors": "",
-   "url": "https://www.puckettsrestaurant.com/nashville/music/makenzie-phipps-121826",
+   "url": "https://www.puckettsrestaurant.com/nashville/music/elise-harper-121826",
    "tickets": "",
    "source": "puckett-nashville"
   },
@@ -1417,12 +1322,12 @@
   },
   {
    "venue": "Puckett's Nashville",
-   "title": "Sarah Morey",
+   "title": "Peedy Chavis",
    "date": "2026-12-21",
    "time": "19:00",
    "endTime": "20:30",
    "doors": "",
-   "url": "https://www.puckettsrestaurant.com/nashville/music/sarah-morey-122126",
+   "url": "https://www.puckettsrestaurant.com/nashville/music/peedy-chavis-122126",
    "tickets": "",
    "source": "puckett-nashville"
   },
@@ -1531,6 +1436,16 @@
    "url": "https://www.joeltonhardware.com/events/barry-sulkin-instrumentals",
    "tickets": "",
    "source": "joelton"
+  },
+  {
+   "venue": "Skinny Dennis",
+   "title": "SWEET MEGG & EDDIE SLIDE'S SWINGING CHRISTMAS",
+   "date": "2026-12-23",
+   "time": "20:00",
+   "doors": "",
+   "url": "https://skinnydennisnashville.com/calendar/",
+   "tickets": "",
+   "source": "skinny"
   },
   {
    "venue": "Joelton Hardware",
@@ -2772,6 +2687,26 @@
    "url": "https://skinnydennisnashville.com/calendar/",
    "tickets": "",
    "source": "skinny"
+  },
+  {
+   "venue": "The Basement",
+   "title": "Proud Highway - Widespread Panic After Party!",
+   "date": "2027-02-13",
+   "time": "23:30",
+   "doors": "23:00",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
+  },
+  {
+   "venue": "The End",
+   "title": "Duunes – 18+",
+   "date": "2027-02-15",
+   "time": "20:00",
+   "doors": "19:00",
+   "url": "https://endnashville.com/event/duunes-18/the-end/",
+   "tickets": "https://www.etix.com/ticket/p/91842978/duunes-18-nashville-the-end?partner_id=100",
+   "source": "end"
   }
  ]
 }
