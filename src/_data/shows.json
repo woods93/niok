@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-02T09:04:49.569Z",
+ "updatedAt": "2026-12-03T13:27:13.175Z",
  "venues": [
   {
    "id": "basement",
    "name": "The Basement",
    "url": "https://www.thebasementnashville.com/basement-east/calendar/",
    "ok": true,
-   "count": 66,
+   "count": 67,
    "error": "",
    "stale": false
   },
@@ -15,7 +15,7 @@
    "name": "Joelton Hardware",
    "url": "https://www.joeltonhardware.com/events",
    "ok": true,
-   "count": 52,
+   "count": 50,
    "error": "",
    "stale": false
   },
@@ -34,7 +34,7 @@
    "url": "https://the5spotnashville.com/",
    "ok": false,
    "count": 0,
-   "error": "fetch failed",
+   "error": "reader returned no upcoming shows",
    "stale": false
   },
   {
@@ -51,95 +51,12 @@
    "name": "Puckett's Nashville",
    "url": "https://www.puckettsrestaurant.com/nashville/music",
    "ok": true,
-   "count": 49,
+   "count": 48,
    "error": "",
    "stale": false
   }
  ],
  "shows": [
-  {
-   "venue": "Joelton Hardware",
-   "title": "GENE DUNLAP w/JONELL MOSSER & zBand",
-   "date": "2026-12-02",
-   "time": "17:00",
-   "endTime": "19:00",
-   "doors": "",
-   "url": "https://www.joeltonhardware.com/events/8na2frecg2x7xjy",
-   "tickets": "",
-   "source": "joelton"
-  },
-  {
-   "venue": "The Basement",
-   "title": "FREE SHOW! - BMI PLUG & PLAY ft. The Burney Sisters, Houston & Lace, McKenzie Claire Knapps and Mia Landerosa",
-   "date": "2026-12-02",
-   "time": "17:30",
-   "doors": "17:00",
-   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
-   "tickets": "",
-   "source": "basement"
-  },
-  {
-   "venue": "Skinny Dennis",
-   "title": "JOSHUA HEDLEY'S WESTERN WEDNESDAY",
-   "date": "2026-12-02",
-   "time": "18:00",
-   "doors": "",
-   "url": "https://skinnydennisnashville.com/calendar/",
-   "tickets": "",
-   "source": "skinny"
-  },
-  {
-   "venue": "Puckett's Nashville",
-   "title": "Cole Greenwalt",
-   "date": "2026-12-02",
-   "time": "19:00",
-   "endTime": "20:30",
-   "doors": "",
-   "url": "https://www.puckettsrestaurant.com/nashville/music/cole-greenwalt-12226",
-   "tickets": "",
-   "source": "puckett-nashville"
-  },
-  {
-   "venue": "Joelton Hardware",
-   "title": "ARUM RAE - sultry singer/songwriter",
-   "date": "2026-12-02",
-   "time": "19:30",
-   "endTime": "21:00",
-   "doors": "",
-   "url": "https://www.joeltonhardware.com/events/arum-rae-sultry-singersongwriter",
-   "tickets": "",
-   "source": "joelton"
-  },
-  {
-   "venue": "The Basement East",
-   "title": "Katie Pruitt - Fools for the Fleeting Tour w/ Anthony da Costa and BAERD",
-   "date": "2026-12-02",
-   "time": "20:00",
-   "doors": "19:00",
-   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
-   "tickets": "",
-   "source": "basement"
-  },
-  {
-   "venue": "The End",
-   "title": "Emma Martin w/Lisa Curtis & Beila – 18+",
-   "date": "2026-12-02",
-   "time": "20:00",
-   "doors": "19:00",
-   "url": "https://endnashville.com/event/emma-martin-w-lisa-curtis-beila-18/the-end/",
-   "tickets": "https://www.etix.com/ticket/p/89304502/emma-martin-wlisa-curtis-beila-18-nashville-the-end?partner_id=100",
-   "source": "end"
-  },
-  {
-   "venue": "The Basement",
-   "title": "Jeremy Bettman Band With Guests",
-   "date": "2026-12-02",
-   "time": "21:00",
-   "doors": "20:30",
-   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
-   "tickets": "",
-   "source": "basement"
-  },
   {
    "venue": "Joelton Hardware",
    "title": "EARL ERB TRIO",
@@ -580,7 +497,7 @@
   },
   {
    "venue": "Skinny Dennis",
-   "title": "CONSCIOUS ALLIANCE",
+   "title": "THE HEART BEAT - A CONSCIOUS ALLIANCE BENEFIT SUPPORTING LOCAL FAMILIES",
    "date": "2026-12-09",
    "time": "20:00",
    "doors": "",
@@ -621,7 +538,7 @@
   },
   {
    "venue": "The Basement",
-   "title": "La Sécurité w/ CDSM",
+   "title": "La S&eacute;curit&eacute; w/ CDSM",
    "date": "2026-12-10",
    "time": "18:30",
    "doors": "18:00",
@@ -830,7 +747,7 @@
   },
   {
    "venue": "The Basement East",
-   "title": "WNXP Presents: Colour Revolt",
+   "title": "SOLD OUT! WNXP Presents: Colour Revolt",
    "date": "2026-12-12",
    "time": "20:00",
    "doors": "19:00",
@@ -921,6 +838,16 @@
    "url": "https://www.puckettsrestaurant.com/nashville/music/justen-harden-121426",
    "tickets": "",
    "source": "puckett-nashville"
+  },
+  {
+   "venue": "The Basement",
+   "title": "The Beau Burnette Show ft. Leah Burns, Jacob Perleoni, Sidecar and Year Of October",
+   "date": "2026-12-14",
+   "time": "19:00",
+   "doors": "18:30",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
   },
   {
    "venue": "Skinny Dennis",
@@ -1047,6 +974,16 @@
    "url": "https://www.joeltonhardware.com/events/mo-emily-pitney-ticketed-eventresidency",
    "tickets": "",
    "source": "joelton"
+  },
+  {
+   "venue": "The Basement East",
+   "title": "Uncle B's Damned Ole Opry Greatest Xmas Show Ever",
+   "date": "2026-12-16",
+   "time": "20:00",
+   "doors": "19:00",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
   },
   {
    "venue": "The End",
@@ -2170,6 +2107,16 @@
    "source": "puckett-nashville"
   },
   {
+   "venue": "The Basement East",
+   "title": "The Droptines",
+   "date": "2027-01-20",
+   "time": "20:00",
+   "doors": "19:00",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
+  },
+  {
    "venue": "The End",
    "title": "Riley Lauren w/Cadence Cohen & Daire McLeod – 18+",
    "date": "2027-01-20",
@@ -2261,6 +2208,16 @@
    "url": "https://www.puckettsrestaurant.com/nashville/music/karli-and-james-12327",
    "tickets": "",
    "source": "puckett-nashville"
+  },
+  {
+   "venue": "The End",
+   "title": "615 Underground Events Presents: NO SIGNAL 2027 w/Ayerp & more TBA – 18+",
+   "date": "2027-01-23",
+   "time": "20:00",
+   "doors": "19:00",
+   "url": "https://endnashville.com/event/615-underground-events-presents-no-signal-2027-w-ayerp-more-tba-18/the-end/",
+   "tickets": "https://www.etix.com/ticket/p/57230996/615-underground-events-presentsno-signal-2027-wayerp-more-tba-18-nashville-the-end?partner_id=100",
+   "source": "end"
   },
   {
    "venue": "The Basement East",
@@ -2699,6 +2656,16 @@
    "source": "basement"
   },
   {
+   "venue": "The Basement",
+   "title": "Brown Horse",
+   "date": "2027-02-15",
+   "time": "19:00",
+   "doors": "18:30",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
+  },
+  {
    "venue": "The End",
    "title": "Duunes – 18+",
    "date": "2027-02-15",
@@ -2707,6 +2674,16 @@
    "url": "https://endnashville.com/event/duunes-18/the-end/",
    "tickets": "https://www.etix.com/ticket/p/91842978/duunes-18-nashville-the-end?partner_id=100",
    "source": "end"
+  },
+  {
+   "venue": "Skinny Dennis",
+   "title": "COORS COUNTRY BANQUET WITH GOWA GIBBS & THE COUNTRY BANQUET BAND",
+   "date": "2027-02-16",
+   "time": "21:00",
+   "doors": "",
+   "url": "https://skinnydennisnashville.com/calendar/",
+   "tickets": "",
+   "source": "skinny"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T09:04:44.544Z",
+ "updatedAt": "2026-12-03T13:27:06.301Z",
  "channelUrl": "https://www.youtube.com/@NashvilleIOnceKnew",
  "links": [
   {
@@ -12,6 +12,14 @@
   }
  ],
  "videos": [
+  {
+   "id": "wS1K6GkenGY",
+   "title": "All they wanted was KFC!",
+   "url": "https://www.youtube.com/watch?v=wS1K6GkenGY",
+   "published": "2026-12-03T08:30:39.000Z",
+   "description": "In this short The Hard Corps reminence their hijynx!",
+   "thumb": "https://i.ytimg.com/vi/wS1K6GkenGY/hqdefault.jpg"
+  },
   {
    "id": "xn83aFQ9sMQ",
    "title": "Hard Corps / Band Teaser for NIOK",
@@ -123,14 +131,6 @@
    "published": "2026-08-31T08:00:25.000Z",
    "description": "Paula Montondo In this episode of Laurie Webb's Nashville I Once Knew, Steve Woods & I sit down with producer and music artist Paula Montondo, for stories from a Nashville music scene that few people ever got to see. ⸻ 🎸 About Laurie Webb Laurie Webb is a…",
    "thumb": "https://i.ytimg.com/vi/cpzzbZjN-lU/hqdefault.jpg"
-  },
-  {
-   "id": "Ko_P78k4oI4",
-   "title": "Even ZZ Top Went To The Gold Rush #nashvillemusicscene",
-   "url": "https://www.youtube.com/watch?v=Ko_P78k4oI4",
-   "published": "2026-08-29T08:00:30.000Z",
-   "description": "In this episode of Laurie Webb's Nashville I Once Knew, Steve Woods & I sit down with producer and music artist Paula Montondo, for stories from a Nashville music scene that few people ever got to see. Special Thanks Guest host: Steve Woods B-Roll Sound Mix…",
-   "thumb": "https://i.ytimg.com/vi/Ko_P78k4oI4/hqdefault.jpg"
   }
  ],
  "podcast": []
