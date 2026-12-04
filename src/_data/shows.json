@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-03T13:27:13.175Z",
+ "updatedAt": "2026-12-04T19:49:27.201Z",
  "venues": [
   {
    "id": "basement",
    "name": "The Basement",
    "url": "https://www.thebasementnashville.com/basement-east/calendar/",
    "ok": true,
-   "count": 67,
+   "count": 65,
    "error": "",
    "stale": false
   },
@@ -15,7 +15,7 @@
    "name": "Joelton Hardware",
    "url": "https://www.joeltonhardware.com/events",
    "ok": true,
-   "count": 50,
+   "count": 48,
    "error": "",
    "stale": false
   },
@@ -24,7 +24,7 @@
    "name": "The End",
    "url": "https://endnashville.com/events/",
    "ok": true,
-   "count": 26,
+   "count": 25,
    "error": "",
    "stale": false
   },
@@ -34,7 +34,7 @@
    "url": "https://the5spotnashville.com/",
    "ok": false,
    "count": 0,
-   "error": "reader returned no upcoming shows",
+   "error": "fetch failed",
    "stale": false
   },
   {
@@ -51,85 +51,12 @@
    "name": "Puckett's Nashville",
    "url": "https://www.puckettsrestaurant.com/nashville/music",
    "ok": true,
-   "count": 48,
+   "count": 47,
    "error": "",
    "stale": false
   }
  ],
  "shows": [
-  {
-   "venue": "Joelton Hardware",
-   "title": "EARL ERB TRIO",
-   "date": "2026-12-03",
-   "time": "17:00",
-   "endTime": "19:00",
-   "doors": "",
-   "url": "https://www.joeltonhardware.com/events/earl-erb-trio-1-fnc5c-kdngy-8952j-np2ep-xncyk-8j5kl-dg2ar-4tlbz-ec2gr-ws492-24wxc-xrnh8-ap2r9-5mc7l-ct72n-et3tn-flc2p-lrsp4-yyybf-kj6eh-lrpx7-6arcr-atr63-7x5xa",
-   "tickets": "",
-   "source": "joelton"
-  },
-  {
-   "venue": "Puckett's Nashville",
-   "title": "Austin Byrd",
-   "date": "2026-12-03",
-   "time": "19:00",
-   "endTime": "20:30",
-   "doors": "",
-   "url": "https://www.puckettsrestaurant.com/nashville/music/austin-byrd-12326",
-   "tickets": "",
-   "source": "puckett-nashville"
-  },
-  {
-   "venue": "The Basement",
-   "title": "ALLEN CARRESCIA w/ CASY MEIKLE & AUSTIN DERRYBERRY",
-   "date": "2026-12-03",
-   "time": "19:00",
-   "doors": "18:30",
-   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
-   "tickets": "",
-   "source": "basement"
-  },
-  {
-   "venue": "Joelton Hardware",
-   "title": "GOOD NEWS OPEN MIC!",
-   "date": "2026-12-03",
-   "time": "19:30",
-   "endTime": "21:00",
-   "doors": "",
-   "url": "https://www.joeltonhardware.com/events/good-news-open-mic-5",
-   "tickets": "",
-   "source": "joelton"
-  },
-  {
-   "venue": "Skinny Dennis",
-   "title": "NICOLE ATKINS ALBUM RELEASE SHOW",
-   "date": "2026-12-03",
-   "time": "20:00",
-   "doors": "",
-   "url": "https://skinnydennisnashville.com/calendar/",
-   "tickets": "",
-   "source": "skinny"
-  },
-  {
-   "venue": "The End",
-   "title": "Swim Team w/Valories & Start Ahead – 18+",
-   "date": "2026-12-03",
-   "time": "20:00",
-   "doors": "19:00",
-   "url": "https://endnashville.com/event/swim-team-w-valories-start-ahead-18/the-end/",
-   "tickets": "https://www.etix.com/ticket/p/63489165/swim-team-wvalories-start-ahead-18-nashville-the-end?partner_id=100",
-   "source": "end"
-  },
-  {
-   "venue": "The Basement",
-   "title": "Thom Chapman w/ Boy Orbison and Larcine",
-   "date": "2026-12-03",
-   "time": "21:00",
-   "doors": "20:30",
-   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
-   "tickets": "",
-   "source": "basement"
-  },
   {
    "venue": "Skinny Dennis",
    "title": "BUSCH & BARDSTOWN & BRUISERS HAPPY HOUR",
@@ -662,12 +589,12 @@
   },
   {
    "venue": "Puckett's Nashville",
-   "title": "Christmas with the Pat Sheridan Trio",
+   "title": "The Berrys",
    "date": "2026-12-11",
    "time": "20:00",
    "endTime": "21:30",
    "doors": "",
-   "url": "https://www.puckettsrestaurant.com/nashville/music/christmas-with-the-pat-sheridan-trio-121126",
+   "url": "https://www.puckettsrestaurant.com/nashville/music/the-berrys-121126",
    "tickets": "",
    "source": "puckett-nashville"
   },
@@ -2315,12 +2242,12 @@
   },
   {
    "venue": "The End",
-   "title": "Legacy Concerts Presents: Scarlet Demore w/ Latter – 18+",
+   "title": "Legacy Concerts Presents: Scarlet Demore w/ Latter, The Low Blow – 18+",
    "date": "2027-01-28",
    "time": "20:00",
    "doors": "19:00",
-   "url": "https://endnashville.com/event/legacy-concerts-presents-scarlet-demore-w-latter-18/the-end/",
-   "tickets": "https://www.etix.com/ticket/p/66947106/legacy-concerts-presentsscarlet-demore-wlatter-18-nashville-the-end?partner_id=100",
+   "url": "https://endnashville.com/event/legacy-concerts-presents-scarlet-demore-w-latter-the-low-blow-18/the-end/",
+   "tickets": "https://www.etix.com/ticket/p/66947106/legacy-concerts-presentsscarlet-demore-wlatterthe-low-blow-18-nashville-the-end?partner_id=100",
    "source": "end"
   },
   {
@@ -2547,7 +2474,7 @@
   },
   {
    "venue": "The Basement East",
-   "title": "Saxsquatch - The Conspiracy Theory Tour",
+   "title": "Saxsquatch - The Conspiracy Theory Tour w/ Valleria",
    "date": "2027-02-07",
    "time": "20:00",
    "doors": "19:00",
@@ -2667,12 +2594,12 @@
   },
   {
    "venue": "The End",
-   "title": "Duunes – 18+",
+   "title": "Duunes w/ Vision Arcade – 18+",
    "date": "2027-02-15",
    "time": "20:00",
    "doors": "19:00",
-   "url": "https://endnashville.com/event/duunes-18/the-end/",
-   "tickets": "https://www.etix.com/ticket/p/91842978/duunes-18-nashville-the-end?partner_id=100",
+   "url": "https://endnashville.com/event/duunes-w-vision-arcade-18/the-end/",
+   "tickets": "https://www.etix.com/ticket/p/91842978/duunes-wvision-arcade-18-nashville-the-end?partner_id=100",
    "source": "end"
   },
   {
@@ -2680,6 +2607,16 @@
    "title": "COORS COUNTRY BANQUET WITH GOWA GIBBS & THE COUNTRY BANQUET BAND",
    "date": "2027-02-16",
    "time": "21:00",
+   "doors": "",
+   "url": "https://skinnydennisnashville.com/calendar/",
+   "tickets": "",
+   "source": "skinny"
+  },
+  {
+   "venue": "Skinny Dennis",
+   "title": "JOSHUA HEDLEY'S WESTERN WEDNESDAY",
+   "date": "2027-02-17",
+   "time": "18:00",
    "doors": "",
    "url": "https://skinnydennisnashville.com/calendar/",
    "tickets": "",
