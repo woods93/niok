@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T19:49:27.201Z",
+ "updatedAt": "2026-12-05T19:20:56.394Z",
  "venues": [
   {
    "id": "basement",
@@ -15,7 +15,7 @@
    "name": "Joelton Hardware",
    "url": "https://www.joeltonhardware.com/events",
    "ok": true,
-   "count": 48,
+   "count": 46,
    "error": "",
    "stale": false
   },
@@ -24,7 +24,7 @@
    "name": "The End",
    "url": "https://endnashville.com/events/",
    "ok": true,
-   "count": 25,
+   "count": 24,
    "error": "",
    "stale": false
   },
@@ -51,95 +51,12 @@
    "name": "Puckett's Nashville",
    "url": "https://www.puckettsrestaurant.com/nashville/music",
    "ok": true,
-   "count": 47,
+   "count": 45,
    "error": "",
    "stale": false
   }
  ],
  "shows": [
-  {
-   "venue": "Skinny Dennis",
-   "title": "BUSCH & BARDSTOWN & BRUISERS HAPPY HOUR",
-   "date": "2026-12-04",
-   "time": "16:00",
-   "doors": "",
-   "url": "https://skinnydennisnashville.com/calendar/",
-   "tickets": "",
-   "source": "skinny"
-  },
-  {
-   "venue": "Joelton Hardware",
-   "title": "MARK ANDREW MILLER (roots)",
-   "date": "2026-12-04",
-   "time": "17:30",
-   "endTime": "19:00",
-   "doors": "",
-   "url": "https://www.joeltonhardware.com/events/mark-andrew-miller-roots",
-   "tickets": "",
-   "source": "joelton"
-  },
-  {
-   "venue": "The Basement",
-   "title": "An Evening with Sammy Arriaga - With Special Guests: A Night of Holiday Classics & Fan-Favorite Originals",
-   "date": "2026-12-04",
-   "time": "19:00",
-   "doors": "18:30",
-   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
-   "tickets": "",
-   "source": "basement"
-  },
-  {
-   "venue": "Joelton Hardware",
-   "title": "THEM LEMMINGS!",
-   "date": "2026-12-04",
-   "time": "19:30",
-   "endTime": "22:00",
-   "doors": "",
-   "url": "https://www.joeltonhardware.com/events/them-lemmings-1",
-   "tickets": "",
-   "source": "joelton"
-  },
-  {
-   "venue": "Puckett's Nashville",
-   "title": "The Resonauts",
-   "date": "2026-12-04",
-   "time": "20:00",
-   "endTime": "21:30",
-   "doors": "",
-   "url": "https://www.puckettsrestaurant.com/nashville/music/the-resonauts-12426",
-   "tickets": "",
-   "source": "puckett-nashville"
-  },
-  {
-   "venue": "The Basement East",
-   "title": "SOLD OUT! The Wldlfe - Long Way Home Tour w/ Landon Conrath",
-   "date": "2026-12-04",
-   "time": "20:00",
-   "doors": "19:00",
-   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
-   "tickets": "",
-   "source": "basement"
-  },
-  {
-   "venue": "The End",
-   "title": "Ozma & The King w/Blind Matador, Big Decisions & Play The Part – 18+",
-   "date": "2026-12-04",
-   "time": "20:00",
-   "doors": "19:00",
-   "url": "https://endnashville.com/event/ozma-the-king-w-blind-matador-big-decisions-play-the-part-18/the-end/",
-   "tickets": "https://www.etix.com/ticket/p/40755118/ozma-the-king-wblind-matadorbig-decisions-play-the-part-18-nashville-the-end?partner_id=100",
-   "source": "end"
-  },
-  {
-   "venue": "The Basement",
-   "title": "Under High Street - Exclusive Album Release Show w/ Campanula",
-   "date": "2026-12-04",
-   "time": "21:00",
-   "doors": "20:30",
-   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
-   "tickets": "",
-   "source": "basement"
-  },
   {
    "venue": "Skinny Dennis",
    "title": "PICKERS VODKA HAPPIEST OF HAPPY HOURS FT. SANTA'S ICE COLD PICKERS",
@@ -358,17 +275,6 @@
    "url": "https://www.joeltonhardware.com/events/myxcs2kj98phsxntcy8kzhedxfplmb-rbzel-m6mf8-c2knl-ddjw2-695ar-byldf-77ked-39rfz-8jbfd-x4c7r-cp98k-ldehr-tam43-zll97-28msc-yhz35-dtzm5-rrt3b-estz9-6xd53-y28xy-njy72-tafjh-38mph-n38l7-nrewx-8cll9-awjj8",
    "tickets": "",
    "source": "joelton"
-  },
-  {
-   "venue": "Puckett's Nashville",
-   "title": "Rhonda Funk",
-   "date": "2026-12-08",
-   "time": "19:00",
-   "endTime": "20:30",
-   "doors": "",
-   "url": "https://www.puckettsrestaurant.com/nashville/music/rhonda-funk-12826",
-   "tickets": "",
-   "source": "puckett-nashville"
   },
   {
    "venue": "The Basement",
@@ -693,6 +599,16 @@
    "source": "basement"
   },
   {
+   "venue": "Skinny Dennis",
+   "title": "SANTA IS REAL: HOLIDAY VARIETY SHOW",
+   "date": "2026-12-13",
+   "time": "09:00",
+   "doors": "",
+   "url": "https://skinnydennisnashville.com/calendar/",
+   "tickets": "",
+   "source": "skinny"
+  },
+  {
    "venue": "Joelton Hardware",
    "title": "Sunday Brunch with THE BRUNCH BOYZ (variety)",
    "date": "2026-12-13",
@@ -702,16 +618,6 @@
    "url": "https://www.joeltonhardware.com/events/sunday-brunch-with-the-brunch-boyz-variety-f5krr",
    "tickets": "",
    "source": "joelton"
-  },
-  {
-   "venue": "Skinny Dennis",
-   "title": "DIME AT A TIME VINTAGE MARKET",
-   "date": "2026-12-13",
-   "time": "12:00",
-   "doors": "",
-   "url": "https://skinnydennisnashville.com/calendar/",
-   "tickets": "",
-   "source": "skinny"
   },
   {
    "venue": "Joelton Hardware",
@@ -778,9 +684,9 @@
   },
   {
    "venue": "Skinny Dennis",
-   "title": "BIRKEDAHL & THE WOLVES",
+   "title": "ROCK NITE",
    "date": "2026-12-14",
-   "time": "21:00",
+   "time": "20:00",
    "doors": "",
    "url": "https://skinnydennisnashville.com/calendar/",
    "tickets": "",
@@ -945,16 +851,6 @@
    "source": "puckett-nashville"
   },
   {
-   "venue": "Skinny Dennis",
-   "title": "WAYLON PAYNE",
-   "date": "2026-12-17",
-   "time": "19:00",
-   "doors": "",
-   "url": "https://skinnydennisnashville.com/calendar/",
-   "tickets": "",
-   "source": "skinny"
-  },
-  {
    "venue": "Joelton Hardware",
    "title": "FIREWEED DUO",
    "date": "2026-12-17",
@@ -986,14 +882,14 @@
    "source": "end"
   },
   {
-   "venue": "The Basement",
-   "title": "Gay Ole Opry featuring performances by Eleni Iglesias, Laken Campo, Herbi, and Rachel Maxann. Hosted by Kennedy Ann Scott",
-   "date": "2026-12-18",
-   "time": "09:00",
-   "doors": "20:30",
-   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "venue": "Skinny Dennis",
+   "title": "JINGLE BELLES",
+   "date": "2026-12-17",
+   "time": "21:00",
+   "doors": "",
+   "url": "https://skinnydennisnashville.com/calendar/",
    "tickets": "",
-   "source": "basement"
+   "source": "skinny"
   },
   {
    "venue": "Joelton Hardware",
@@ -1015,6 +911,16 @@
    "url": "https://skinnydennisnashville.com/calendar/",
    "tickets": "",
    "source": "skinny"
+  },
+  {
+   "venue": "The Basement",
+   "title": "Das Grizzlies",
+   "date": "2026-12-18",
+   "time": "19:00",
+   "doors": "18:30",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
   },
   {
    "venue": "Joelton Hardware",
@@ -1044,6 +950,16 @@
    "date": "2026-12-18",
    "time": "20:00",
    "doors": "19:00",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
+  },
+  {
+   "venue": "The Basement",
+   "title": "Gay Ole Opry featuring performances by Eleni Iglesias, Laken Campo, Herbi, and Rachel Maxann. Hosted by Kennedy Ann Scott",
+   "date": "2026-12-18",
+   "time": "21:00",
+   "doors": "20:30",
    "url": "https://www.thebasementnashville.com/basement-east/calendar/",
    "tickets": "",
    "source": "basement"
@@ -1207,9 +1123,9 @@
   },
   {
    "venue": "Skinny Dennis",
-   "title": "ROCK NITE",
+   "title": "BIRKEDAHL & THE WOLVES",
    "date": "2026-12-21",
-   "time": "20:00",
+   "time": "21:00",
    "doors": "",
    "url": "https://skinnydennisnashville.com/calendar/",
    "tickets": "",
@@ -1270,10 +1186,10 @@
   },
   {
    "venue": "Joelton Hardware",
-   "title": "GENE DUNLAP w/JONELL MOSSER & zBand",
+   "title": "Neighborly Christmas Caroling! Come join the sing-a-long. All ages. All skill levels.",
    "date": "2026-12-23",
    "time": "17:00",
-   "endTime": "19:00",
+   "endTime": "18:30",
    "doors": "",
    "url": "https://www.joeltonhardware.com/events/8na2frecg2x7xjy-mc9e6-nsfk5-tztpa",
    "tickets": "",
@@ -1509,6 +1425,26 @@
    "title": "THE ROYAL HOUNDS",
    "date": "2026-12-30",
    "time": "21:00",
+   "doors": "",
+   "url": "https://skinnydennisnashville.com/calendar/",
+   "tickets": "",
+   "source": "skinny"
+  },
+  {
+   "venue": "The Basement",
+   "title": "Chris Acker, Vickie Vaughn, & Ry Jennings",
+   "date": "2026-12-30",
+   "time": "21:00",
+   "doors": "20:30",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
+  },
+  {
+   "venue": "Skinny Dennis",
+   "title": "THE FIRST ANNUAL - DIVE BAR FEAST",
+   "date": "2026-12-31",
+   "time": "18:00",
    "doors": "",
    "url": "https://skinnydennisnashville.com/calendar/",
    "tickets": "",
@@ -2424,7 +2360,7 @@
   },
   {
    "venue": "The Basement East",
-   "title": "Saxsquatch - The Conspiracy Theory Tour w/ MOLLYWATER",
+   "title": "Saxsquatch - The Conspiracy Theory Tour - 2 Day Pass Ticket",
    "date": "2027-02-06",
    "time": "20:00",
    "doors": "19:00",
@@ -2434,7 +2370,7 @@
   },
   {
    "venue": "The Basement East",
-   "title": "Saxsquatch - The Conspiracy Theory Tour - 2 Day Pass Ticket",
+   "title": "Saxsquatch - The Conspiracy Theory Tour w/ MOLLYWATER",
    "date": "2027-02-06",
    "time": "20:00",
    "doors": "19:00",
@@ -2621,6 +2557,16 @@
    "url": "https://skinnydennisnashville.com/calendar/",
    "tickets": "",
    "source": "skinny"
+  },
+  {
+   "venue": "The Basement East",
+   "title": "Marian Hill ACT TWO: THE TOUR w/ Terror Jr",
+   "date": "2027-02-17",
+   "time": "20:00",
+   "doors": "19:00",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
   }
  ]
 }
