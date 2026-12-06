@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T19:20:56.394Z",
+ "updatedAt": "2026-12-06T19:22:35.709Z",
  "venues": [
   {
    "id": "basement",
@@ -15,7 +15,7 @@
    "name": "Joelton Hardware",
    "url": "https://www.joeltonhardware.com/events",
    "ok": true,
-   "count": 46,
+   "count": 44,
    "error": "",
    "stale": false
   },
@@ -34,7 +34,7 @@
    "url": "https://the5spotnashville.com/",
    "ok": false,
    "count": 0,
-   "error": "fetch failed",
+   "error": "reader returned no upcoming shows",
    "stale": false
   },
   {
@@ -42,7 +42,7 @@
    "name": "Skinny Dennis",
    "url": "https://skinnydennisnashville.com/calendar/",
    "ok": true,
-   "count": 62,
+   "count": 61,
    "error": "",
    "stale": false
   },
@@ -51,95 +51,12 @@
    "name": "Puckett's Nashville",
    "url": "https://www.puckettsrestaurant.com/nashville/music",
    "ok": true,
-   "count": 45,
+   "count": 44,
    "error": "",
    "stale": false
   }
  ],
  "shows": [
-  {
-   "venue": "Skinny Dennis",
-   "title": "PICKERS VODKA HAPPIEST OF HAPPY HOURS FT. SANTA'S ICE COLD PICKERS",
-   "date": "2026-12-05",
-   "time": "15:00",
-   "doors": "",
-   "url": "https://skinnydennisnashville.com/calendar/",
-   "tickets": "",
-   "source": "skinny"
-  },
-  {
-   "venue": "Joelton Hardware",
-   "title": "Johnny Shortridge!",
-   "date": "2026-12-05",
-   "time": "17:00",
-   "endTime": "18:00",
-   "doors": "",
-   "url": "https://www.joeltonhardware.com/events/johnny-shortridge-1",
-   "tickets": "",
-   "source": "joelton"
-  },
-  {
-   "venue": "Joelton Hardware",
-   "title": "HENRY BITZER & BAND! SATURDAY SCHOOL Opens! *Ticketed Event*",
-   "date": "2026-12-05",
-   "time": "18:30",
-   "endTime": "21:30",
-   "doors": "",
-   "url": "https://www.joeltonhardware.com/events/henry-bitzer-band-saturday-school-opens",
-   "tickets": "",
-   "source": "joelton"
-  },
-  {
-   "venue": "Puckett's Nashville",
-   "title": "Kayla Woodson",
-   "date": "2026-12-05",
-   "time": "20:00",
-   "endTime": "21:30",
-   "doors": "",
-   "url": "https://www.puckettsrestaurant.com/nashville/music/kayla-woodson-12526",
-   "tickets": "",
-   "source": "puckett-nashville"
-  },
-  {
-   "venue": "The Basement East",
-   "title": "The Emo Night Tour",
-   "date": "2026-12-05",
-   "time": "20:00",
-   "doors": "20:00",
-   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
-   "tickets": "",
-   "source": "basement"
-  },
-  {
-   "venue": "The End",
-   "title": "*CANCELLED* Thelma & The Sleaze w/Hussy Fit & Slow Shiv – 18+",
-   "date": "2026-12-05",
-   "time": "20:00",
-   "doors": "19:00",
-   "url": "https://endnashville.com/event/cancelled-thelma-the-sleaze-w-hussy-fit-slow-shiv-18/the-end/",
-   "tickets": "https://www.etix.com/ticket/p/91779240/cancelledthelma-the-sleaze-whussy-fit-slow-shiv-18-nashville-the-end?partner_id=100",
-   "source": "end"
-  },
-  {
-   "venue": "The End",
-   "title": "Nick Ball & The Chain w/East Side Experience, Carter Davidson – 18+",
-   "date": "2026-12-05",
-   "time": "20:00",
-   "doors": "19:00",
-   "url": "https://endnashville.com/event/nick-ball-the-chain-w-east-side-experience-carter-davidson-18/the-end/",
-   "tickets": "https://www.etix.com/ticket/p/54062013/nick-ball-the-chain-weast-side-experiencecarter-davidson-18-nashville-the-end?partner_id=100",
-   "source": "end"
-  },
-  {
-   "venue": "The Basement",
-   "title": "Silicon Death Ray w/ Iguanahead and Abbdav",
-   "date": "2026-12-05",
-   "time": "21:00",
-   "doors": "20:30",
-   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
-   "tickets": "",
-   "source": "basement"
-  },
   {
    "venue": "Joelton Hardware",
    "title": "TIM JONES & FRIENDS",
@@ -599,16 +516,6 @@
    "source": "basement"
   },
   {
-   "venue": "Skinny Dennis",
-   "title": "SANTA IS REAL: HOLIDAY VARIETY SHOW",
-   "date": "2026-12-13",
-   "time": "09:00",
-   "doors": "",
-   "url": "https://skinnydennisnashville.com/calendar/",
-   "tickets": "",
-   "source": "skinny"
-  },
-  {
    "venue": "Joelton Hardware",
    "title": "Sunday Brunch with THE BRUNCH BOYZ (variety)",
    "date": "2026-12-13",
@@ -618,6 +525,16 @@
    "url": "https://www.joeltonhardware.com/events/sunday-brunch-with-the-brunch-boyz-variety-f5krr",
    "tickets": "",
    "source": "joelton"
+  },
+  {
+   "venue": "Skinny Dennis",
+   "title": "DIME AT A TIME VINTAGE MARKET",
+   "date": "2026-12-13",
+   "time": "12:00",
+   "doors": "",
+   "url": "https://skinnydennisnashville.com/calendar/",
+   "tickets": "",
+   "source": "skinny"
   },
   {
    "venue": "Joelton Hardware",
@@ -684,9 +601,9 @@
   },
   {
    "venue": "Skinny Dennis",
-   "title": "ROCK NITE",
+   "title": "BIRKEDAHL & THE WOLVES",
    "date": "2026-12-14",
-   "time": "20:00",
+   "time": "21:00",
    "doors": "",
    "url": "https://skinnydennisnashville.com/calendar/",
    "tickets": "",
@@ -754,6 +671,16 @@
    "url": "https://www.thebasementnashville.com/basement-east/calendar/",
    "tickets": "",
    "source": "basement"
+  },
+  {
+   "venue": "The End",
+   "title": "Penrose w/Killjoy & Coen Ogier – 18+",
+   "date": "2026-12-15",
+   "time": "20:00",
+   "doors": "19:00",
+   "url": "https://endnashville.com/event/penrose-w-killjoy-coen-ogier-18/the-end/",
+   "tickets": "https://www.etix.com/ticket/p/78087738/penrose-wkilljoy-coen-ogier-18-nashville-the-end?partner_id=100",
+   "source": "end"
   },
   {
    "venue": "Joelton Hardware",
@@ -851,6 +778,16 @@
    "source": "puckett-nashville"
   },
   {
+   "venue": "Skinny Dennis",
+   "title": "WAYLON PAYNE",
+   "date": "2026-12-17",
+   "time": "19:00",
+   "doors": "",
+   "url": "https://skinnydennisnashville.com/calendar/",
+   "tickets": "",
+   "source": "skinny"
+  },
+  {
    "venue": "Joelton Hardware",
    "title": "FIREWEED DUO",
    "date": "2026-12-17",
@@ -880,16 +817,6 @@
    "url": "https://endnashville.com/event/jackson-travis-w-auburn-hapsonlie-kaylee-keeny-18/the-end/",
    "tickets": "https://www.etix.com/ticket/p/71488435/jackson-travis-wauburnhapsonlie-kaylee-keeny-18-nashville-the-end?partner_id=100",
    "source": "end"
-  },
-  {
-   "venue": "Skinny Dennis",
-   "title": "JINGLE BELLES",
-   "date": "2026-12-17",
-   "time": "21:00",
-   "doors": "",
-   "url": "https://skinnydennisnashville.com/calendar/",
-   "tickets": "",
-   "source": "skinny"
   },
   {
    "venue": "Joelton Hardware",
@@ -1123,9 +1050,9 @@
   },
   {
    "venue": "Skinny Dennis",
-   "title": "BIRKEDAHL & THE WOLVES",
+   "title": "ROCK NITE",
    "date": "2026-12-21",
-   "time": "21:00",
+   "time": "20:00",
    "doors": "",
    "url": "https://skinnydennisnashville.com/calendar/",
    "tickets": "",
@@ -1439,16 +1366,6 @@
    "url": "https://www.thebasementnashville.com/basement-east/calendar/",
    "tickets": "",
    "source": "basement"
-  },
-  {
-   "venue": "Skinny Dennis",
-   "title": "THE FIRST ANNUAL - DIVE BAR FEAST",
-   "date": "2026-12-31",
-   "time": "18:00",
-   "doors": "",
-   "url": "https://skinnydennisnashville.com/calendar/",
-   "tickets": "",
-   "source": "skinny"
   },
   {
    "venue": "Puckett's Nashville",
@@ -2074,12 +1991,12 @@
   },
   {
    "venue": "The End",
-   "title": "615 Underground Events Presents: NO SIGNAL 2027 w/Ayerp & more TBA – 18+",
+   "title": "615 Underground Events Presents: NO SIGNAL 2027 w/Ayerp & more TBA – All Ages",
    "date": "2027-01-23",
    "time": "20:00",
    "doors": "19:00",
-   "url": "https://endnashville.com/event/615-underground-events-presents-no-signal-2027-w-ayerp-more-tba-18/the-end/",
-   "tickets": "https://www.etix.com/ticket/p/57230996/615-underground-events-presentsno-signal-2027-wayerp-more-tba-18-nashville-the-end?partner_id=100",
+   "url": "https://endnashville.com/event/615-underground-events-presents-no-signal-2027-w-ayerp-more-tba-all-ages/the-end/",
+   "tickets": "https://www.etix.com/ticket/p/57230996/615-underground-events-presentsno-signal-2027-wayerp-more-tba-all-ages-nashville-the-end?partner_id=100",
    "source": "end"
   },
   {
@@ -2360,7 +2277,7 @@
   },
   {
    "venue": "The Basement East",
-   "title": "Saxsquatch - The Conspiracy Theory Tour - 2 Day Pass Ticket",
+   "title": "Saxsquatch - The Conspiracy Theory Tour w/ MOLLYWATER",
    "date": "2027-02-06",
    "time": "20:00",
    "doors": "19:00",
@@ -2370,7 +2287,7 @@
   },
   {
    "venue": "The Basement East",
-   "title": "Saxsquatch - The Conspiracy Theory Tour w/ MOLLYWATER",
+   "title": "Saxsquatch - The Conspiracy Theory Tour - 2 Day Pass Ticket",
    "date": "2027-02-06",
    "time": "20:00",
    "doors": "19:00",
@@ -2567,6 +2484,46 @@
    "url": "https://www.thebasementnashville.com/basement-east/calendar/",
    "tickets": "",
    "source": "basement"
+  },
+  {
+   "venue": "The Basement East",
+   "title": "Lakeview",
+   "date": "2027-02-18",
+   "time": "20:00",
+   "doors": "19:00",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
+  },
+  {
+   "venue": "The Basement",
+   "title": "Jon Bryant - The Harbour Tour",
+   "date": "2027-02-18",
+   "time": "21:00",
+   "doors": "20:30",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
+  },
+  {
+   "venue": "Skinny Dennis",
+   "title": "BUSCH & THE BRUISERS HAPPY HOUR: WILD BILL & THE BRUISERS",
+   "date": "2027-02-19",
+   "time": "16:00",
+   "doors": "",
+   "url": "https://skinnydennisnashville.com/calendar/",
+   "tickets": "",
+   "source": "skinny"
+  },
+  {
+   "venue": "The End",
+   "title": "I C Red w/Cuddle Death & Sleeptalker – 18+",
+   "date": "2027-02-19",
+   "time": "20:00",
+   "doors": "19:00",
+   "url": "https://endnashville.com/event/i-c-red-w-cuddle-death-sleeptalker-18/the-end/",
+   "tickets": "https://www.etix.com/ticket/p/40240455/i-c-red-wcuddle-death-sleeptalker-18-nashville-the-end?partner_id=100",
+   "source": "end"
   }
  ]
 }
