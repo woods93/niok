@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T19:22:35.709Z",
+ "updatedAt": "2026-12-08T00:36:43.775Z",
  "venues": [
   {
    "id": "basement",
@@ -15,7 +15,7 @@
    "name": "Joelton Hardware",
    "url": "https://www.joeltonhardware.com/events",
    "ok": true,
-   "count": 44,
+   "count": 42,
    "error": "",
    "stale": false
   },
@@ -34,7 +34,7 @@
    "url": "https://the5spotnashville.com/",
    "ok": false,
    "count": 0,
-   "error": "reader returned no upcoming shows",
+   "error": "fetch failed",
    "stale": false
   },
   {
@@ -42,7 +42,7 @@
    "name": "Skinny Dennis",
    "url": "https://skinnydennisnashville.com/calendar/",
    "ok": true,
-   "count": 61,
+   "count": 62,
    "error": "",
    "stale": false
   },
@@ -57,58 +57,6 @@
   }
  ],
  "shows": [
-  {
-   "venue": "Joelton Hardware",
-   "title": "TIM JONES & FRIENDS",
-   "date": "2026-12-06",
-   "time": "11:00",
-   "endTime": "14:00",
-   "doors": "",
-   "url": "https://www.joeltonhardware.com/events/tim-jones-friends-43a79",
-   "tickets": "",
-   "source": "joelton"
-  },
-  {
-   "venue": "Skinny Dennis",
-   "title": "DIME AT A TIME VINTAGE MARKET",
-   "date": "2026-12-06",
-   "time": "12:00",
-   "doors": "",
-   "url": "https://skinnydennisnashville.com/calendar/",
-   "tickets": "",
-   "source": "skinny"
-  },
-  {
-   "venue": "Joelton Hardware",
-   "title": "La la la la Ladies Night Karaoke",
-   "date": "2026-12-06",
-   "time": "16:00",
-   "endTime": "20:00",
-   "doors": "",
-   "url": "https://www.joeltonhardware.com/events/tim-jones-friends-wb9bf-b654t",
-   "tickets": "",
-   "source": "joelton"
-  },
-  {
-   "venue": "The Basement",
-   "title": "615 Indie Live Showcase: Mak, Peace Cult and Meesha",
-   "date": "2026-12-06",
-   "time": "19:00",
-   "doors": "18:30",
-   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
-   "tickets": "",
-   "source": "basement"
-  },
-  {
-   "venue": "The Basement",
-   "title": "Spring Term, Stewart Arp and Sungold",
-   "date": "2026-12-06",
-   "time": "21:00",
-   "doors": "20:30",
-   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
-   "tickets": "",
-   "source": "basement"
-  },
   {
    "venue": "Joelton Hardware",
    "title": "Farmacy Kitchen & Stage closed on Mondays!",
@@ -158,7 +106,7 @@
    "time": "20:00",
    "doors": "19:00",
    "url": "https://endnashville.com/event/wild-pink-w-hiding-places-18/the-end/",
-   "tickets": "https://www.etix.com/ticket/p/67193997/wild-pink-whiding-places-18-nashville-the-end?partner_id=100",
+   "tickets": "",
    "source": "end"
   },
   {
@@ -257,7 +205,7 @@
   },
   {
    "venue": "The Basement East",
-   "title": "Ben Chapman's Peach Jam w/ Marcus King, Madeline Edwards, Zack Logan, Meg Mcree, Belle Frantz, Briley King and more!",
+   "title": "SOLD OUT! Ben Chapman's Peach Jam w/ Marcus King, Madeline Edwards, Zack Logan, Meg Mcree, Belle Frantz, Briley King and more!",
    "date": "2026-12-09",
    "time": "20:00",
    "doors": "19:00",
@@ -384,7 +332,7 @@
    "title": "School of Rock Nashville’s Bonnie’s Nightmare before Christmas – All Ages, FREE SHOW",
    "date": "2026-12-11",
    "time": "19:00",
-   "doors": "18:30",
+   "doors": "18:45",
    "url": "https://endnashville.com/event/school-of-rock-nashvilles-bonnies-nightmare-before-christmas-all-ages-free-show/the-end/",
    "tickets": "https://www.etix.com/ticket/p/58089198/school-of-rock-nashvilles-bonnies-nightmare-before-christmas-all-agesfree-show-nashville-the-end?partner_id=100",
    "source": "end"
@@ -465,7 +413,7 @@
   },
   {
    "venue": "The Basement",
-   "title": "See Night",
+   "title": "See Night w/ Brian Milligram",
    "date": "2026-12-12",
    "time": "19:00",
    "doors": "18:30",
@@ -601,9 +549,9 @@
   },
   {
    "venue": "Skinny Dennis",
-   "title": "BIRKEDAHL & THE WOLVES",
+   "title": "ROCK NITE",
    "date": "2026-12-14",
-   "time": "21:00",
+   "time": "20:00",
    "doors": "",
    "url": "https://skinnydennisnashville.com/calendar/",
    "tickets": "",
@@ -778,16 +726,6 @@
    "source": "puckett-nashville"
   },
   {
-   "venue": "Skinny Dennis",
-   "title": "WAYLON PAYNE",
-   "date": "2026-12-17",
-   "time": "19:00",
-   "doors": "",
-   "url": "https://skinnydennisnashville.com/calendar/",
-   "tickets": "",
-   "source": "skinny"
-  },
-  {
    "venue": "Joelton Hardware",
    "title": "FIREWEED DUO",
    "date": "2026-12-17",
@@ -817,6 +755,16 @@
    "url": "https://endnashville.com/event/jackson-travis-w-auburn-hapsonlie-kaylee-keeny-18/the-end/",
    "tickets": "https://www.etix.com/ticket/p/71488435/jackson-travis-wauburnhapsonlie-kaylee-keeny-18-nashville-the-end?partner_id=100",
    "source": "end"
+  },
+  {
+   "venue": "Skinny Dennis",
+   "title": "JINGLE BELLES",
+   "date": "2026-12-17",
+   "time": "21:00",
+   "doors": "",
+   "url": "https://skinnydennisnashville.com/calendar/",
+   "tickets": "",
+   "source": "skinny"
   },
   {
    "venue": "Joelton Hardware",
@@ -1050,9 +998,9 @@
   },
   {
    "venue": "Skinny Dennis",
-   "title": "ROCK NITE",
+   "title": "BIRKEDAHL & THE WOLVES",
    "date": "2026-12-21",
-   "time": "20:00",
+   "time": "21:00",
    "doors": "",
    "url": "https://skinnydennisnashville.com/calendar/",
    "tickets": "",
@@ -1368,6 +1316,16 @@
    "source": "basement"
   },
   {
+   "venue": "Skinny Dennis",
+   "title": "THE FIRST ANNUAL - DIVE BAR FEAST",
+   "date": "2026-12-31",
+   "time": "18:00",
+   "doors": "",
+   "url": "https://skinnydennisnashville.com/calendar/",
+   "tickets": "",
+   "source": "skinny"
+  },
+  {
    "venue": "Puckett's Nashville",
    "title": "New Year’s Eve with Douglas Riley Band",
    "date": "2026-12-31",
@@ -1668,6 +1626,16 @@
    "url": "https://www.puckettsrestaurant.com/nashville/music/taylor-hughes-11227",
    "tickets": "",
    "source": "puckett-nashville"
+  },
+  {
+   "venue": "The Basement East",
+   "title": "Grunge Night 14",
+   "date": "2027-01-12",
+   "time": "20:00",
+   "doors": "19:00",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
   },
   {
    "venue": "The End",
@@ -2516,6 +2484,16 @@
    "source": "skinny"
   },
   {
+   "venue": "The Basement East",
+   "title": "William Clark Green With Special Guest Ellis Bullard",
+   "date": "2027-02-19",
+   "time": "20:00",
+   "doors": "19:00",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
+  },
+  {
    "venue": "The End",
    "title": "I C Red w/Cuddle Death & Sleeptalker – 18+",
    "date": "2027-02-19",
@@ -2524,6 +2502,16 @@
    "url": "https://endnashville.com/event/i-c-red-w-cuddle-death-sleeptalker-18/the-end/",
    "tickets": "https://www.etix.com/ticket/p/40240455/i-c-red-wcuddle-death-sleeptalker-18-nashville-the-end?partner_id=100",
    "source": "end"
+  },
+  {
+   "venue": "Skinny Dennis",
+   "title": "PICKERS VODKA HAPPIEST OF HAPPY HOURS FT. SANTA'S ICE COLD PICKERS",
+   "date": "2027-02-20",
+   "time": "15:00",
+   "doors": "",
+   "url": "https://skinnydennisnashville.com/calendar/",
+   "tickets": "",
+   "source": "skinny"
   }
  ]
 }
