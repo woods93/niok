@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-08T22:28:47.506Z",
+ "updatedAt": "2026-12-10T01:35:55.126Z",
  "venues": [
   {
    "id": "basement",
    "name": "The Basement",
    "url": "https://www.thebasementnashville.com/basement-east/calendar/",
    "ok": true,
-   "count": 67,
+   "count": 69,
    "error": "",
    "stale": false
   },
@@ -15,7 +15,7 @@
    "name": "Joelton Hardware",
    "url": "https://www.joeltonhardware.com/events",
    "ok": true,
-   "count": 41,
+   "count": 39,
    "error": "",
    "stale": false
   },
@@ -24,7 +24,7 @@
    "name": "The End",
    "url": "https://endnashville.com/events/",
    "ok": true,
-   "count": 24,
+   "count": 23,
    "error": "",
    "stale": false
   },
@@ -42,7 +42,7 @@
    "name": "Skinny Dennis",
    "url": "https://skinnydennisnashville.com/calendar/",
    "ok": true,
-   "count": 62,
+   "count": 61,
    "error": "",
    "stale": false
   },
@@ -57,58 +57,6 @@
   }
  ],
  "shows": [
-  {
-   "venue": "Joelton Hardware",
-   "title": "TRIO CLAVE (Carco Clave’s Jazz Band)",
-   "date": "2026-12-08",
-   "time": "17:00",
-   "endTime": "19:00",
-   "doors": "",
-   "url": "https://www.joeltonhardware.com/events/myxcs2kj98phsxntcy8kzhedxfplmb-rbzel-m6mf8-c2knl-ddjw2-695ar-byldf-77ked-k7ypj-35gwc-ccffz-t9yfa-ly3e6-jlbse-p9khs-8e95k-6z5ay-h6lat-3ck6g-9k2fm-62ysx-gc758-3war5-g2jt7-6wn4j-jg5ad-e2hr9-eks2e",
-   "tickets": "",
-   "source": "joelton"
-  },
-  {
-   "venue": "Skinny Dennis",
-   "title": "POP A TOP TUESDAY FT. TIMBO",
-   "date": "2026-12-08",
-   "time": "17:00",
-   "doors": "",
-   "url": "https://skinnydennisnashville.com/calendar/",
-   "tickets": "",
-   "source": "skinny"
-  },
-  {
-   "venue": "Joelton Hardware",
-   "title": "BLUEGRASS TUESDAYS with TIM GRAVES & THE FARMHANDS",
-   "date": "2026-12-08",
-   "time": "19:00",
-   "endTime": "21:00",
-   "doors": "",
-   "url": "https://www.joeltonhardware.com/events/myxcs2kj98phsxntcy8kzhedxfplmb-rbzel-m6mf8-c2knl-ddjw2-695ar-byldf-77ked-39rfz-8jbfd-x4c7r-cp98k-ldehr-tam43-zll97-28msc-yhz35-dtzm5-rrt3b-estz9-6xd53-y28xy-njy72-tafjh-38mph-n38l7-nrewx-8cll9-awjj8",
-   "tickets": "",
-   "source": "joelton"
-  },
-  {
-   "venue": "The Basement",
-   "title": "New Faces Night feat. Trinity Wiseman, Kam Bugger, Kiki Halliday, Ella Campbell, Jettee, Southgate",
-   "date": "2026-12-08",
-   "time": "19:00",
-   "doors": "18:30",
-   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
-   "tickets": "",
-   "source": "basement"
-  },
-  {
-   "venue": "The End",
-   "title": "Johanna Veles w/Anna Vitale, Cameron Thorne & Amber Toon- 18+",
-   "date": "2026-12-08",
-   "time": "20:00",
-   "doors": "19:00",
-   "url": "https://endnashville.com/event/johanna-veles-w-anna-vitale-cameron-thorne-amber-toon-18/the-end/",
-   "tickets": "https://www.etix.com/ticket/p/97105106/johanna-veles-wanna-vitalecameron-thorne-amber-toon18-nashville-the-end?partner_id=100",
-   "source": "end"
-  },
   {
    "venue": "Joelton Hardware",
    "title": "GENE DUNLAP w/JONELL MOSSER & zBand",
@@ -132,7 +80,7 @@
   },
   {
    "venue": "Joelton Hardware",
-   "title": "THE RETROPOLITANS (60’s/70’s variety, formerly Date Nite)",
+   "title": "TRAVIS PORTERFIELD & THE HARDWARE COLLECTIVE (Southern Rock/Country Roots)",
    "date": "2026-12-09",
    "time": "19:30",
    "endTime": "21:00",
@@ -168,7 +116,7 @@
    "time": "20:00",
    "doors": "19:00",
    "url": "https://endnashville.com/event/do-geese-see-god-w-superpuller-chasing-dane-snipe-18/the-end/",
-   "tickets": "https://www.etix.com/ticket/p/41282286/do-geese-see-god-wsuperpullerchasing-dane-snipe-18-nashville-the-end?partner_id=100",
+   "tickets": "",
    "source": "end"
   },
   {
@@ -382,12 +330,12 @@
   },
   {
    "venue": "Puckett's Nashville",
-   "title": "The Jenkins Twins",
+   "title": "Mark Hatt",
    "date": "2026-12-12",
    "time": "20:00",
    "endTime": "21:30",
    "doors": "",
-   "url": "https://www.puckettsrestaurant.com/nashville/music/the-jenkins-twins-121226",
+   "url": "https://www.puckettsrestaurant.com/nashville/music/mark-hatt-121226",
    "tickets": "",
    "source": "puckett-nashville"
   },
@@ -550,7 +498,7 @@
   },
   {
    "venue": "The Basement",
-   "title": "New Faces Night feat.",
+   "title": "New Faces Night feat. Nick R.O.B., Wilder Embry, Z&Oslash;YA, Cole Ritter, Ant Death March, Cosmic Jade, & Waking April",
    "date": "2026-12-15",
    "time": "19:00",
    "doors": "18:30",
@@ -1875,6 +1823,16 @@
    "source": "puckett-nashville"
   },
   {
+   "venue": "The Basement East",
+   "title": "An East Nashville Tribute to The Traveling Wilburys",
+   "date": "2027-01-22",
+   "time": "20:00",
+   "doors": "19:00",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
+  },
+  {
    "venue": "The End",
    "title": "More Weight w/Dromia, Stammer & Pyramia – 18+",
    "date": "2027-01-22",
@@ -2362,6 +2320,16 @@
    "source": "basement"
   },
   {
+   "venue": "The Basement East",
+   "title": "The Emo Night Tour Valentines Day",
+   "date": "2027-02-14",
+   "time": "20:00",
+   "doors": "20:00",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
+  },
+  {
    "venue": "The Basement",
    "title": "Brown Horse",
    "date": "2027-02-15",
@@ -2500,6 +2468,16 @@
    "url": "https://skinnydennisnashville.com/calendar/",
    "tickets": "",
    "source": "skinny"
+  },
+  {
+   "venue": "The Basement East",
+   "title": "Little Stranger w/ Shwayze and Damn Skippy",
+   "date": "2027-02-21",
+   "time": "20:00",
+   "doors": "19:00",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
   },
   {
    "venue": "The End",
