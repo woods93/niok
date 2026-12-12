@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-10T01:35:55.126Z",
+ "updatedAt": "2026-12-12T04:17:11.274Z",
  "venues": [
   {
    "id": "basement",
    "name": "The Basement",
    "url": "https://www.thebasementnashville.com/basement-east/calendar/",
    "ok": true,
-   "count": 69,
+   "count": 70,
    "error": "",
    "stale": false
   },
@@ -15,7 +15,7 @@
    "name": "Joelton Hardware",
    "url": "https://www.joeltonhardware.com/events",
    "ok": true,
-   "count": 39,
+   "count": 35,
    "error": "",
    "stale": false
   },
@@ -24,7 +24,7 @@
    "name": "The End",
    "url": "https://endnashville.com/events/",
    "ok": true,
-   "count": 23,
+   "count": 21,
    "error": "",
    "stale": false
   },
@@ -42,7 +42,7 @@
    "name": "Skinny Dennis",
    "url": "https://skinnydennisnashville.com/calendar/",
    "ok": true,
-   "count": 61,
+   "count": 59,
    "error": "",
    "stale": false
   },
@@ -51,157 +51,12 @@
    "name": "Puckett's Nashville",
    "url": "https://www.puckettsrestaurant.com/nashville/music",
    "ok": true,
-   "count": 43,
+   "count": 42,
    "error": "",
    "stale": false
   }
  ],
  "shows": [
-  {
-   "venue": "Joelton Hardware",
-   "title": "GENE DUNLAP w/JONELL MOSSER & zBand",
-   "date": "2026-12-09",
-   "time": "17:00",
-   "endTime": "19:00",
-   "doors": "",
-   "url": "https://www.joeltonhardware.com/events/8na2frecg2x7xjy-mc9e6",
-   "tickets": "",
-   "source": "joelton"
-  },
-  {
-   "venue": "The Basement",
-   "title": "Late Night Thoughts: Days Like This Tour w/ Elias Hix",
-   "date": "2026-12-09",
-   "time": "19:00",
-   "doors": "18:30",
-   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
-   "tickets": "",
-   "source": "basement"
-  },
-  {
-   "venue": "Joelton Hardware",
-   "title": "TRAVIS PORTERFIELD & THE HARDWARE COLLECTIVE (Southern Rock/Country Roots)",
-   "date": "2026-12-09",
-   "time": "19:30",
-   "endTime": "21:00",
-   "doors": "",
-   "url": "https://www.joeltonhardware.com/events/the-retropolitans-variety-formerly-date-nite",
-   "tickets": "",
-   "source": "joelton"
-  },
-  {
-   "venue": "Skinny Dennis",
-   "title": "THE HEART BEAT - A CONSCIOUS ALLIANCE BENEFIT SUPPORTING LOCAL FAMILIES",
-   "date": "2026-12-09",
-   "time": "20:00",
-   "doors": "",
-   "url": "https://skinnydennisnashville.com/calendar/",
-   "tickets": "",
-   "source": "skinny"
-  },
-  {
-   "venue": "The Basement East",
-   "title": "SOLD OUT! Ben Chapman's Peach Jam w/ Marcus King, Madeline Edwards, Zack Logan, Meg Mcree, Belle Frantz, Briley King and more!",
-   "date": "2026-12-09",
-   "time": "20:00",
-   "doors": "19:00",
-   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
-   "tickets": "",
-   "source": "basement"
-  },
-  {
-   "venue": "The End",
-   "title": "Do Geese See God w/Superpuller, Chasing Dane & Snipe – 18+",
-   "date": "2026-12-09",
-   "time": "20:00",
-   "doors": "19:00",
-   "url": "https://endnashville.com/event/do-geese-see-god-w-superpuller-chasing-dane-snipe-18/the-end/",
-   "tickets": "",
-   "source": "end"
-  },
-  {
-   "venue": "Joelton Hardware",
-   "title": "EARL ERB TRIO",
-   "date": "2026-12-10",
-   "time": "17:00",
-   "endTime": "19:00",
-   "doors": "",
-   "url": "https://www.joeltonhardware.com/events/earl-erb-trio-1-fnc5c-kdngy-8952j-np2ep-xncyk-8j5kl-dg2ar-4tlbz-ec2gr-ws492-24wxc-xrnh8-ap2r9-5mc7l-ct72n-et3tn-flc2p-lrsp4-yyybf-kj6eh-lrpx7-6arcr-atr63-7x5xa-wles8",
-   "tickets": "",
-   "source": "joelton"
-  },
-  {
-   "venue": "The Basement",
-   "title": "La S&eacute;curit&eacute; w/ CDSM",
-   "date": "2026-12-10",
-   "time": "18:30",
-   "doors": "18:00",
-   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
-   "tickets": "",
-   "source": "basement"
-  },
-  {
-   "venue": "Puckett's Nashville",
-   "title": "Taylon Hope",
-   "date": "2026-12-10",
-   "time": "19:00",
-   "endTime": "20:30",
-   "doors": "",
-   "url": "https://www.puckettsrestaurant.com/nashville/music/taylon-hope-121026",
-   "tickets": "",
-   "source": "puckett-nashville"
-  },
-  {
-   "venue": "Skinny Dennis",
-   "title": "HUNTER FLYNN",
-   "date": "2026-12-10",
-   "time": "19:00",
-   "doors": "",
-   "url": "https://skinnydennisnashville.com/calendar/",
-   "tickets": "",
-   "source": "skinny"
-  },
-  {
-   "venue": "Joelton Hardware",
-   "title": "STEEVIE STEEVES (Soulful Singer/Songwriter)",
-   "date": "2026-12-10",
-   "time": "19:30",
-   "endTime": "21:00",
-   "doors": "",
-   "url": "https://www.joeltonhardware.com/events/steevie-steeves-soulful-singersongwriter",
-   "tickets": "",
-   "source": "joelton"
-  },
-  {
-   "venue": "The Basement East",
-   "title": "Eddie 9V w/ Leroy From the North",
-   "date": "2026-12-10",
-   "time": "20:00",
-   "doors": "19:00",
-   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
-   "tickets": "",
-   "source": "basement"
-  },
-  {
-   "venue": "The End",
-   "title": "Hartrich Landow Band w/Home Remedy & Izzy Mahoubi – 18+",
-   "date": "2026-12-10",
-   "time": "20:00",
-   "doors": "19:00",
-   "url": "https://endnashville.com/event/hartrich-landow-band-w-home-remedy-izzy-mahoubi-18/the-end/",
-   "tickets": "https://www.etix.com/ticket/p/68282029/hartrich-landow-band-whome-remedy-izzy-mahoubi-18-nashville-the-end?partner_id=100",
-   "source": "end"
-  },
-  {
-   "venue": "The Basement",
-   "title": "Bristol Coon &lsquo;Back to Bunkie&rsquo; Single Release Show",
-   "date": "2026-12-10",
-   "time": "21:00",
-   "doors": "20:30",
-   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
-   "tickets": "",
-   "source": "basement"
-  },
   {
    "venue": "Joelton Hardware",
    "title": "HAPPY HOUR BAND (Variety)",
@@ -212,16 +67,6 @@
    "url": "https://www.joeltonhardware.com/events/happy-hour-band-variety-3z88h-9756p-5smln-r7eha-awtpz-xfp9c-l8228-er4kr-wtc7f-6sdjl-6amjt",
    "tickets": "",
    "source": "joelton"
-  },
-  {
-   "venue": "Skinny Dennis",
-   "title": "BUSCH & BARDSTOWN & BRUISERS HAPPY HOUR",
-   "date": "2026-12-11",
-   "time": "16:00",
-   "doors": "",
-   "url": "https://skinnydennisnashville.com/calendar/",
-   "tickets": "",
-   "source": "skinny"
   },
   {
    "venue": "The End",
@@ -498,7 +343,7 @@
   },
   {
    "venue": "The Basement",
-   "title": "New Faces Night feat. Nick R.O.B., Wilder Embry, Z&Oslash;YA, Cole Ritter, Ant Death March, Cosmic Jade, & Waking April",
+   "title": "New Faces Night feat. Nick R.O.B., Wilder Embry, Z&Oslash;YA, Cole Ritter, Ant Death March, Lawrence Augusten, & Waking April",
    "date": "2026-12-15",
    "time": "19:00",
    "doors": "18:30",
@@ -760,8 +605,8 @@
    "venue": "The Basement",
    "title": "Suns of Stars",
    "date": "2026-12-19",
-   "time": "18:30",
-   "doors": "18:00",
+   "time": "18:00",
+   "doors": "17:30",
    "url": "https://www.thebasementnashville.com/basement-east/calendar/",
    "tickets": "",
    "source": "basement"
@@ -1451,6 +1296,16 @@
    "source": "skinny"
   },
   {
+   "venue": "The Basement",
+   "title": "White House Cigar Club w/ Black Hole Sons",
+   "date": "2027-01-09",
+   "time": "19:00",
+   "doors": "18:30",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
+  },
+  {
    "venue": "Puckett's Nashville",
    "title": "Highway94",
    "date": "2027-01-09",
@@ -1586,6 +1441,16 @@
    "source": "puckett-nashville"
   },
   {
+   "venue": "The Basement",
+   "title": "Airpark and Michael Ford JR (Plays Apache Relay Songs)",
+   "date": "2027-01-14",
+   "time": "19:00",
+   "doors": "18:30",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
+  },
+  {
    "venue": "The Basement East",
    "title": "Rumours ATL: A Fleetwood Mac Tribute",
    "date": "2027-01-14",
@@ -1615,6 +1480,16 @@
    "url": "https://www.puckettsrestaurant.com/nashville/music/ashley-miller-11527",
    "tickets": "",
    "source": "puckett-nashville"
+  },
+  {
+   "venue": "The Basement East",
+   "title": "Pretty Jane's East Nashville Honky Tonk Night ft. Billy!, Carver Jones, Chloe Kimes, Cohen Ogier, Grace Bowers and more!",
+   "date": "2027-01-15",
+   "time": "20:00",
+   "doors": "19:00",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
   },
   {
    "venue": "Skinny Dennis",
@@ -2019,6 +1894,16 @@
    "source": "end"
   },
   {
+   "venue": "The Basement",
+   "title": "Turnabout + Special Guests TBA",
+   "date": "2027-01-29",
+   "time": "21:00",
+   "doors": "20:30",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
+  },
+  {
    "venue": "Skinny Dennis",
    "title": "615 INDIE LIVE",
    "date": "2027-01-30",
@@ -2161,7 +2046,7 @@
   },
   {
    "venue": "The Basement East",
-   "title": "Saxsquatch - The Conspiracy Theory Tour w/ MOLLYWATER",
+   "title": "Saxsquatch - The Conspiracy Theory Tour - 2 Day Pass Ticket",
    "date": "2027-02-06",
    "time": "20:00",
    "doors": "19:00",
@@ -2171,7 +2056,7 @@
   },
   {
    "venue": "The Basement East",
-   "title": "Saxsquatch - The Conspiracy Theory Tour - 2 Day Pass Ticket",
+   "title": "Saxsquatch - The Conspiracy Theory Tour w/ MOLLYWATER",
    "date": "2027-02-06",
    "time": "20:00",
    "doors": "19:00",
@@ -2285,6 +2170,16 @@
    "date": "2027-02-12",
    "time": "19:00",
    "doors": "18:30",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
+  },
+  {
+   "venue": "The Basement East",
+   "title": "Valentine's Gay: Fancy Hagood & Special Guests w/ support from She Returns From War",
+   "date": "2027-02-12",
+   "time": "20:00",
+   "doors": "19:00",
    "url": "https://www.thebasementnashville.com/basement-east/calendar/",
    "tickets": "",
    "source": "basement"
@@ -2488,6 +2383,26 @@
    "url": "https://endnashville.com/event/legacy-concerts-presents-earth-to-eve-18/the-end/",
    "tickets": "https://www.etix.com/ticket/p/39828193/legacy-concerts-presentsearth-to-eve-18-nashville-the-end?partner_id=100",
    "source": "end"
+  },
+  {
+   "venue": "The Basement East",
+   "title": "The White Buffalo",
+   "date": "2027-02-23",
+   "time": "20:00",
+   "doors": "19:00",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
+  },
+  {
+   "venue": "Skinny Dennis",
+   "title": "COORS COUNTRY BANQUET WITH GOWA GIBBS & THE COUNTRY BANQUET BAND",
+   "date": "2027-02-23",
+   "time": "21:00",
+   "doors": "",
+   "url": "https://skinnydennisnashville.com/calendar/",
+   "tickets": "",
+   "source": "skinny"
   }
  ]
 }
