@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-12T04:17:11.274Z",
+ "updatedAt": "2026-12-13T02:57:40.822Z",
  "venues": [
   {
    "id": "basement",
    "name": "The Basement",
    "url": "https://www.thebasementnashville.com/basement-east/calendar/",
    "ok": true,
-   "count": 70,
+   "count": 68,
    "error": "",
    "stale": false
   },
@@ -15,7 +15,7 @@
    "name": "Joelton Hardware",
    "url": "https://www.joeltonhardware.com/events",
    "ok": true,
-   "count": 35,
+   "count": 31,
    "error": "",
    "stale": false
   },
@@ -24,7 +24,7 @@
    "name": "The End",
    "url": "https://endnashville.com/events/",
    "ok": true,
-   "count": 21,
+   "count": 20,
    "error": "",
    "stale": false
   },
@@ -42,7 +42,7 @@
    "name": "Skinny Dennis",
    "url": "https://skinnydennisnashville.com/calendar/",
    "ok": true,
-   "count": 59,
+   "count": 60,
    "error": "",
    "stale": false
   },
@@ -51,86 +51,12 @@
    "name": "Puckett's Nashville",
    "url": "https://www.puckettsrestaurant.com/nashville/music",
    "ok": true,
-   "count": 42,
+   "count": 41,
    "error": "",
    "stale": false
   }
  ],
  "shows": [
-  {
-   "venue": "Joelton Hardware",
-   "title": "HAPPY HOUR BAND (Variety)",
-   "date": "2026-12-11",
-   "time": "16:00",
-   "endTime": "19:00",
-   "doors": "",
-   "url": "https://www.joeltonhardware.com/events/happy-hour-band-variety-3z88h-9756p-5smln-r7eha-awtpz-xfp9c-l8228-er4kr-wtc7f-6sdjl-6amjt",
-   "tickets": "",
-   "source": "joelton"
-  },
-  {
-   "venue": "The End",
-   "title": "School of Rock Nashville’s Bonnie’s Nightmare before Christmas – All Ages, FREE SHOW",
-   "date": "2026-12-11",
-   "time": "19:00",
-   "doors": "18:45",
-   "url": "https://endnashville.com/event/school-of-rock-nashvilles-bonnies-nightmare-before-christmas-all-ages-free-show/the-end/",
-   "tickets": "https://www.etix.com/ticket/p/58089198/school-of-rock-nashvilles-bonnies-nightmare-before-christmas-all-agesfree-show-nashville-the-end?partner_id=100",
-   "source": "end"
-  },
-  {
-   "venue": "Joelton Hardware",
-   "title": "AARON VANCE (Country)",
-   "date": "2026-12-11",
-   "time": "19:30",
-   "endTime": "22:00",
-   "doors": "",
-   "url": "https://www.joeltonhardware.com/events/aaron-vance-country-2",
-   "tickets": "",
-   "source": "joelton"
-  },
-  {
-   "venue": "The Basement",
-   "title": "Middle Finger Fest ft Ryan Nelson, Ben Brandt, Reverend Lee, and PJ Strange",
-   "date": "2026-12-11",
-   "time": "19:30",
-   "doors": "19:00",
-   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
-   "tickets": "",
-   "source": "basement"
-  },
-  {
-   "venue": "Puckett's Nashville",
-   "title": "The Berrys",
-   "date": "2026-12-11",
-   "time": "20:00",
-   "endTime": "21:30",
-   "doors": "",
-   "url": "https://www.puckettsrestaurant.com/nashville/music/the-berrys-121126",
-   "tickets": "",
-   "source": "puckett-nashville"
-  },
-  {
-   "venue": "The Basement East",
-   "title": "Sicard Hollow & Dizgo",
-   "date": "2026-12-11",
-   "time": "20:00",
-   "doors": "19:00",
-   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
-   "tickets": "",
-   "source": "basement"
-  },
-  {
-   "venue": "Joelton Hardware",
-   "title": "THE MUSIC OF DUSTY SPRINGFIELD (& more, including holiday tunes) featuring JAMIE-SUE SEAL w/THE EARL ERB TRIO",
-   "date": "2026-12-12",
-   "time": "10:30",
-   "endTime": "12:00",
-   "doors": "",
-   "url": "https://www.joeltonhardware.com/events/the-music-of-dusty-springfield-amp-more-including-holiday-tunes-featuring-jamie-sue-seal-wthe-earl-erb-trio",
-   "tickets": "",
-   "source": "joelton"
-  },
   {
    "venue": "Skinny Dennis",
    "title": "PICKERS VODKA HAPPIEST OF HAPPY HOURS FT. SANTA'S ICE COLD PICKERS",
@@ -140,17 +66,6 @@
    "url": "https://skinnydennisnashville.com/calendar/",
    "tickets": "",
    "source": "skinny"
-  },
-  {
-   "venue": "Joelton Hardware",
-   "title": "JIM SKINNER BLUES BAND",
-   "date": "2026-12-12",
-   "time": "17:30",
-   "endTime": "19:00",
-   "doors": "",
-   "url": "https://www.joeltonhardware.com/events/tsctkrxdzz4yzs6smx8amfj2f8rh6t",
-   "tickets": "",
-   "source": "joelton"
   },
   {
    "venue": "The Basement",
@@ -2046,7 +1961,7 @@
   },
   {
    "venue": "The Basement East",
-   "title": "Saxsquatch - The Conspiracy Theory Tour - 2 Day Pass Ticket",
+   "title": "Saxsquatch - The Conspiracy Theory Tour w/ MOLLYWATER",
    "date": "2027-02-06",
    "time": "20:00",
    "doors": "19:00",
@@ -2056,7 +1971,7 @@
   },
   {
    "venue": "The Basement East",
-   "title": "Saxsquatch - The Conspiracy Theory Tour w/ MOLLYWATER",
+   "title": "Saxsquatch - The Conspiracy Theory Tour - 2 Day Pass Ticket",
    "date": "2027-02-06",
    "time": "20:00",
    "doors": "19:00",
@@ -2399,6 +2314,16 @@
    "title": "COORS COUNTRY BANQUET WITH GOWA GIBBS & THE COUNTRY BANQUET BAND",
    "date": "2027-02-23",
    "time": "21:00",
+   "doors": "",
+   "url": "https://skinnydennisnashville.com/calendar/",
+   "tickets": "",
+   "source": "skinny"
+  },
+  {
+   "venue": "Skinny Dennis",
+   "title": "ROCK NITE",
+   "date": "2027-02-25",
+   "time": "20:00",
    "doors": "",
    "url": "https://skinnydennisnashville.com/calendar/",
    "tickets": "",
