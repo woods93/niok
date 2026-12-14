@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T02:57:36.220Z",
+ "updatedAt": "2026-12-14T02:34:06.426Z",
  "channelUrl": "https://www.youtube.com/@NashvilleIOnceKnew",
  "links": [
   {
@@ -12,6 +12,14 @@
   }
  ],
  "videos": [
+  {
+   "id": "KYJ_mOYTKWk",
+   "title": "A must SEE Christmas classic starring Tayla Lynn (Loretta’s granddaughter) #christmasmoviemagic",
+   "url": "https://www.youtube.com/watch?v=KYJ_mOYTKWk",
+   "published": "2026-12-13T05:15:24.000Z",
+   "description": "Mark Nicolosi’s “The Least of these-a Christmas story” is a must-see classic! In the spirit of “Its a wonderful Life” and Loretta Lynn’s granddaughter, Tayla, is incredible, but so are all the other characters. Link in comments!",
+   "thumb": "https://i.ytimg.com/vi/KYJ_mOYTKWk/hqdefault.jpg"
+  },
   {
    "id": "wS1K6GkenGY",
    "title": "All they wanted was KFC!",
@@ -123,14 +131,6 @@
    "published": "2026-09-01T08:00:07.000Z",
    "description": "Paula Montondo In this episode of Laurie Webb's Nashville I Once Knew, Steve Woods & I sit down with producer and music artist Paula Montondo, for stories from a Nashville music scene that few people ever got to see. ⸻ 🎸 About Laurie Webb Laurie Webb is a…",
    "thumb": "https://i.ytimg.com/vi/vzGLeZOr3jI/hqdefault.jpg"
-  },
-  {
-   "id": "cpzzbZjN-lU",
-   "title": "Paula on seeing Laurie Webb live #nashvillemusicscene",
-   "url": "https://www.youtube.com/watch?v=cpzzbZjN-lU",
-   "published": "2026-08-31T08:00:25.000Z",
-   "description": "Paula Montondo In this episode of Laurie Webb's Nashville I Once Knew, Steve Woods & I sit down with producer and music artist Paula Montondo, for stories from a Nashville music scene that few people ever got to see. ⸻ 🎸 About Laurie Webb Laurie Webb is a…",
-   "thumb": "https://i.ytimg.com/vi/cpzzbZjN-lU/hqdefault.jpg"
   }
  ],
  "podcast": []
