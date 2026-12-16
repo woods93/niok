@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-16T05:08:04.280Z",
+ "updatedAt": "2026-12-16T20:23:00.260Z",
  "venues": [
   {
    "id": "basement",
    "name": "The Basement",
    "url": "https://www.thebasementnashville.com/basement-east/calendar/",
    "ok": true,
-   "count": 69,
+   "count": 70,
    "error": "",
    "stale": false
   },
@@ -24,7 +24,7 @@
    "name": "The End",
    "url": "https://endnashville.com/events/",
    "ok": true,
-   "count": 30,
+   "count": 29,
    "error": "",
    "stale": false
   },
@@ -57,36 +57,6 @@
   }
  ],
  "shows": [
-  {
-   "venue": "The Basement",
-   "title": "New Faces Night feat. Nick R.O.B., Wilder Embry, Z&Oslash;YA, Cole Ritter, Ant Death Circle, Lawrence Augusten, & Waking April",
-   "date": "2026-12-15",
-   "time": "19:00",
-   "doors": "18:30",
-   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
-   "tickets": "",
-   "source": "basement"
-  },
-  {
-   "venue": "The Basement East",
-   "title": "John Corabi's Toys for Tots Charity Concert featuring Peter Keys & All Time Low Stars, Damon Johnson (of Brother Cane) and Rebels Opera",
-   "date": "2026-12-15",
-   "time": "19:00",
-   "doors": "18:00",
-   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
-   "tickets": "",
-   "source": "basement"
-  },
-  {
-   "venue": "The End",
-   "title": "Penrose w/Killjoy & Coen Ogier – 18+",
-   "date": "2026-12-15",
-   "time": "20:00",
-   "doors": "19:00",
-   "url": "https://endnashville.com/event/penrose-w-killjoy-coen-ogier-18/the-end/",
-   "tickets": "",
-   "source": "end"
-  },
   {
    "venue": "Joelton Hardware",
    "title": "GENE DUNLAP w/JONELL MOSSER & zBand",
@@ -1269,6 +1239,16 @@
    "source": "skinny"
   },
   {
+   "venue": "The Basement",
+   "title": "Ali Angel",
+   "date": "2027-01-15",
+   "time": "19:00",
+   "doors": "18:30",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
+  },
+  {
    "venue": "Puckett's Nashville",
    "title": "Ashley Miller",
    "date": "2027-01-15",
@@ -1546,6 +1526,16 @@
    "source": "skinny"
   },
   {
+   "venue": "The End",
+   "title": "615 Underground Events Presents: NO SIGNAL 2027 w/Ayerp & more TBA – All Ages",
+   "date": "2027-01-23",
+   "time": "19:00",
+   "doors": "18:00",
+   "url": "https://endnashville.com/event/615-underground-events-presents-no-signal-2027-w-ayerp-more-tba-all-ages/the-end/",
+   "tickets": "https://www.etix.com/ticket/p/57230996/615-underground-events-presentsno-signal-2027-wayerp-more-tba-all-ages-nashville-the-end?partner_id=100",
+   "source": "end"
+  },
+  {
    "venue": "Puckett's Nashville",
    "title": "Karli & James",
    "date": "2027-01-23",
@@ -1555,16 +1545,6 @@
    "url": "https://www.puckettsrestaurant.com/nashville/music/karli-and-james-12327",
    "tickets": "",
    "source": "puckett-nashville"
-  },
-  {
-   "venue": "The End",
-   "title": "615 Underground Events Presents: NO SIGNAL 2027 w/Ayerp & more TBA – All Ages",
-   "date": "2027-01-23",
-   "time": "20:00",
-   "doors": "19:00",
-   "url": "https://endnashville.com/event/615-underground-events-presents-no-signal-2027-w-ayerp-more-tba-all-ages/the-end/",
-   "tickets": "https://www.etix.com/ticket/p/57230996/615-underground-events-presentsno-signal-2027-wayerp-more-tba-all-ages-nashville-the-end?partner_id=100",
-   "source": "end"
   },
   {
    "venue": "The Basement East",
@@ -1607,6 +1587,16 @@
    "url": "https://www.puckettsrestaurant.com/nashville/music/ronny-criss-12627",
    "tickets": "",
    "source": "puckett-nashville"
+  },
+  {
+   "venue": "The Basement East",
+   "title": "NEW DATE! Sawyer Hill",
+   "date": "2027-01-26",
+   "time": "20:00",
+   "doors": "19:00",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
   },
   {
    "venue": "The End",
@@ -2170,12 +2160,12 @@
   },
   {
    "venue": "The End",
-   "title": "Duunes w/ Vision Arcade – 18+",
+   "title": "Duunes w/ Vision Arcade, Bennett Woolsey &, King, Kelly – 18+",
    "date": "2027-02-15",
    "time": "20:00",
    "doors": "19:00",
-   "url": "https://endnashville.com/event/duunes-w-vision-arcade-18/the-end/",
-   "tickets": "https://www.etix.com/ticket/p/91842978/duunes-wvision-arcade-18-nashville-the-end?partner_id=100",
+   "url": "https://endnashville.com/event/duunes-w-vision-arcade-bennett-woolsey-king-kelly-18/the-end/",
+   "tickets": "https://www.etix.com/ticket/p/91842978/duunes-wvision-arcadebennett-woolsey-kingkelly-18-nashville-the-end?partner_id=100",
    "source": "end"
   },
   {
@@ -2494,6 +2484,16 @@
    "url": "https://skinnydennisnashville.com/calendar/",
    "tickets": "",
    "source": "skinny"
+  },
+  {
+   "venue": "The Basement",
+   "title": "Quail - The Macclenny Tour",
+   "date": "2027-02-28",
+   "time": "21:00",
+   "doors": "20:30",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
   }
  ]
 }
