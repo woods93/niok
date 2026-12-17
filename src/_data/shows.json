@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T20:23:00.260Z",
+ "updatedAt": "2026-12-17T17:19:46.250Z",
  "venues": [
   {
    "id": "basement",
@@ -15,7 +15,7 @@
    "name": "Joelton Hardware",
    "url": "https://www.joeltonhardware.com/events",
    "ok": true,
-   "count": 27,
+   "count": 25,
    "error": "",
    "stale": false
   },
@@ -24,7 +24,7 @@
    "name": "The End",
    "url": "https://endnashville.com/events/",
    "ok": true,
-   "count": 29,
+   "count": 28,
    "error": "",
    "stale": false
   },
@@ -42,7 +42,7 @@
    "name": "Skinny Dennis",
    "url": "https://skinnydennisnashville.com/calendar/",
    "ok": true,
-   "count": 59,
+   "count": 58,
    "error": "",
    "stale": false
   },
@@ -51,85 +51,12 @@
    "name": "Puckett's Nashville",
    "url": "https://www.puckettsrestaurant.com/nashville/music",
    "ok": true,
-   "count": 51,
+   "count": 61,
    "error": "",
    "stale": false
   }
  ],
  "shows": [
-  {
-   "venue": "Joelton Hardware",
-   "title": "GENE DUNLAP w/JONELL MOSSER & zBand",
-   "date": "2026-12-16",
-   "time": "17:00",
-   "endTime": "19:00",
-   "doors": "",
-   "url": "https://www.joeltonhardware.com/events/8na2frecg2x7xjy-mc9e6-nsfk5",
-   "tickets": "",
-   "source": "joelton"
-  },
-  {
-   "venue": "Skinny Dennis",
-   "title": "JOSHUA HEDLEY'S WESTERN WEDNESDAY",
-   "date": "2026-12-16",
-   "time": "18:00",
-   "doors": "",
-   "url": "https://skinnydennisnashville.com/calendar/",
-   "tickets": "",
-   "source": "skinny"
-  },
-  {
-   "venue": "Puckett's Nashville",
-   "title": "Ingrid Griffin",
-   "date": "2026-12-16",
-   "time": "19:00",
-   "endTime": "20:30",
-   "doors": "",
-   "url": "https://www.puckettsrestaurant.com/nashville/music/ingrid-griffin-121626",
-   "tickets": "",
-   "source": "puckett-nashville"
-  },
-  {
-   "venue": "The Basement",
-   "title": "Arkose",
-   "date": "2026-12-16",
-   "time": "19:00",
-   "doors": "18:30",
-   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
-   "tickets": "",
-   "source": "basement"
-  },
-  {
-   "venue": "Joelton Hardware",
-   "title": "MO & EMILY PITNEY (ticketed event/residency)",
-   "date": "2026-12-16",
-   "time": "20:00",
-   "endTime": "21:30",
-   "doors": "",
-   "url": "https://www.joeltonhardware.com/events/mo-emily-pitney-ticketed-eventresidency",
-   "tickets": "",
-   "source": "joelton"
-  },
-  {
-   "venue": "The Basement East",
-   "title": "Uncle B's Damned Ole Opry Greatest Xmas Show Ever",
-   "date": "2026-12-16",
-   "time": "20:00",
-   "doors": "19:00",
-   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
-   "tickets": "",
-   "source": "basement"
-  },
-  {
-   "venue": "The End",
-   "title": "Absolute Silence w/The Suites, MOAB & The Bandana Brothers – 18+, FREE SHOW",
-   "date": "2026-12-16",
-   "time": "20:00",
-   "doors": "19:00",
-   "url": "https://endnashville.com/event/absolute-silence-w-the-suites-moab-the-bandana-brothers-18-free-show/the-end/",
-   "tickets": "https://www.etix.com/ticket/p/97464908/absolute-silence-wthe-suitesmoab-the-bandana-brothers-18free-show-nashville-the-end?partner_id=100",
-   "source": "end"
-  },
   {
    "venue": "Joelton Hardware",
    "title": "EARL ERB TRIO",
@@ -954,7 +881,7 @@
   },
   {
    "venue": "The Basement East",
-   "title": "Poison the Well w/ Rosasharin and xSeraphx",
+   "title": "Poison the Well w/ Rosasharin, xSeraphx, and Circuit Circuit",
    "date": "2027-01-07",
    "time": "19:30",
    "doors": "18:30",
@@ -1019,6 +946,16 @@
    "date": "2027-01-08",
    "time": "21:00",
    "doors": "20:30",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
+  },
+  {
+   "venue": "The Basement East",
+   "title": "Foxy Brown Live!",
+   "date": "2027-01-08",
+   "time": "22:00",
+   "doors": "22:00",
    "url": "https://www.thebasementnashville.com/basement-east/calendar/",
    "tickets": "",
    "source": "basement"
@@ -1415,7 +1352,7 @@
   },
   {
    "venue": "The Basement East",
-   "title": "The Droptines",
+   "title": "The Droptines w/ Landon Smith",
    "date": "2027-01-20",
    "time": "20:00",
    "doors": "19:00",
@@ -1712,6 +1649,16 @@
    "source": "basement"
   },
   {
+   "venue": "The Basement East",
+   "title": "Airshow",
+   "date": "2027-01-29",
+   "time": "20:00",
+   "doors": "19:00",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
+  },
+  {
    "venue": "The End",
    "title": "Emo Night Karaoke – 18+",
    "date": "2027-01-29",
@@ -1845,6 +1792,17 @@
    "source": "skinny"
   },
   {
+   "venue": "Puckett's Nashville",
+   "title": "Madi Hendry",
+   "date": "2027-02-03",
+   "time": "19:00",
+   "endTime": "20:30",
+   "doors": "",
+   "url": "https://www.puckettsrestaurant.com/nashville/music/madi-hendry-2327",
+   "tickets": "",
+   "source": "puckett-nashville"
+  },
+  {
    "venue": "The Basement East",
    "title": "Bo Staloch - The 'Too Big, Too Big&rsquo; Tour w/ RYMAN",
    "date": "2027-02-03",
@@ -1853,6 +1811,17 @@
    "url": "https://www.thebasementnashville.com/basement-east/calendar/",
    "tickets": "",
    "source": "basement"
+  },
+  {
+   "venue": "Puckett's Nashville",
+   "title": "Maddie Rose",
+   "date": "2027-02-04",
+   "time": "19:00",
+   "endTime": "20:30",
+   "doors": "",
+   "url": "https://www.puckettsrestaurant.com/nashville/music/maddie-rose-2427",
+   "tickets": "",
+   "source": "puckett-nashville"
   },
   {
    "venue": "The Basement East",
@@ -1977,6 +1946,17 @@
    "source": "basement"
   },
   {
+   "venue": "Puckett's Nashville",
+   "title": "Noah Patten",
+   "date": "2027-02-08",
+   "time": "19:00",
+   "endTime": "20:30",
+   "doors": "",
+   "url": "https://www.puckettsrestaurant.com/nashville/music/noah-patten-2827",
+   "tickets": "",
+   "source": "puckett-nashville"
+  },
+  {
    "venue": "Skinny Dennis",
    "title": "ROCK NITE",
    "date": "2027-02-08",
@@ -1987,6 +1967,17 @@
    "source": "skinny"
   },
   {
+   "venue": "Puckett's Nashville",
+   "title": "Eric Crowley",
+   "date": "2027-02-09",
+   "time": "19:00",
+   "endTime": "20:30",
+   "doors": "",
+   "url": "https://www.puckettsrestaurant.com/nashville/music/eric-crowley-2927",
+   "tickets": "",
+   "source": "puckett-nashville"
+  },
+  {
    "venue": "Skinny Dennis",
    "title": "COORS COUNTRY BANQUET WITH GOWA GIBBS & THE COUNTRY BANQUET BAND",
    "date": "2027-02-09",
@@ -1995,6 +1986,17 @@
    "url": "https://skinnydennisnashville.com/calendar/",
    "tickets": "",
    "source": "skinny"
+  },
+  {
+   "venue": "Puckett's Nashville",
+   "title": "Steven Cade",
+   "date": "2027-02-10",
+   "time": "19:00",
+   "endTime": "20:30",
+   "doors": "",
+   "url": "https://www.puckettsrestaurant.com/nashville/music/steven-cade-21027",
+   "tickets": "",
+   "source": "puckett-nashville"
   },
   {
    "venue": "Skinny Dennis",
@@ -2119,6 +2121,17 @@
    "source": "skinny"
   },
   {
+   "venue": "Puckett's Nashville",
+   "title": "The Gwynn Sisters",
+   "date": "2027-02-13",
+   "time": "20:00",
+   "endTime": "21:30",
+   "doors": "",
+   "url": "https://www.puckettsrestaurant.com/nashville/music/the-gwynn-sisters-21327",
+   "tickets": "",
+   "source": "puckett-nashville"
+  },
+  {
    "venue": "The Basement",
    "title": "Noise Division Presents: Kid Pastel, Radio Flower, and Offspec",
    "date": "2027-02-13",
@@ -2147,6 +2160,17 @@
    "url": "https://www.thebasementnashville.com/basement-east/calendar/",
    "tickets": "",
    "source": "basement"
+  },
+  {
+   "venue": "Puckett's Nashville",
+   "title": "Gwynne Alden",
+   "date": "2027-02-15",
+   "time": "19:00",
+   "endTime": "20:30",
+   "doors": "",
+   "url": "https://www.puckettsrestaurant.com/nashville/music/gwynne-alden-21527",
+   "tickets": "",
+   "source": "puckett-nashville"
   },
   {
    "venue": "The Basement",
@@ -2262,6 +2286,17 @@
    "source": "skinny"
   },
   {
+   "venue": "Puckett's Nashville",
+   "title": "JL Fulks Acoustic Duo",
+   "date": "2027-02-19",
+   "time": "20:00",
+   "endTime": "21:30",
+   "doors": "",
+   "url": "https://www.puckettsrestaurant.com/nashville/music/jl-fulks-acoustic-duo-21927",
+   "tickets": "",
+   "source": "puckett-nashville"
+  },
+  {
    "venue": "The Basement East",
    "title": "William Clark Green With Special Guest Ellis Bullard",
    "date": "2027-02-19",
@@ -2290,6 +2325,17 @@
    "url": "https://skinnydennisnashville.com/calendar/",
    "tickets": "",
    "source": "skinny"
+  },
+  {
+   "venue": "Puckett's Nashville",
+   "title": "Wil Nance & Friends",
+   "date": "2027-02-20",
+   "time": "20:00",
+   "endTime": "21:30",
+   "doors": "",
+   "url": "https://www.puckettsrestaurant.com/nashville/music/wil-nance-and-friends-22027",
+   "tickets": "",
+   "source": "puckett-nashville"
   },
   {
    "venue": "The Basement East",
@@ -2353,6 +2399,17 @@
    "source": "puckett-nashville"
   },
   {
+   "venue": "Puckett's Nashville",
+   "title": "Matt Burke",
+   "date": "2027-02-23",
+   "time": "19:00",
+   "endTime": "20:30",
+   "doors": "",
+   "url": "https://www.puckettsrestaurant.com/nashville/music/matt-burke-22327",
+   "tickets": "",
+   "source": "puckett-nashville"
+  },
+  {
    "venue": "The Basement East",
    "title": "The White Buffalo",
    "date": "2027-02-23",
@@ -2371,6 +2428,17 @@
    "url": "https://skinnydennisnashville.com/calendar/",
    "tickets": "",
    "source": "skinny"
+  },
+  {
+   "venue": "Puckett's Nashville",
+   "title": "JL Fulks",
+   "date": "2027-02-24",
+   "time": "19:00",
+   "endTime": "20:30",
+   "doors": "",
+   "url": "https://www.puckettsrestaurant.com/nashville/music/jl-fulks-22427",
+   "tickets": "",
+   "source": "puckett-nashville"
   },
   {
    "venue": "Puckett's Nashville",
