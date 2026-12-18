@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T17:19:31.290Z",
+ "updatedAt": "2026-12-18T16:52:12.765Z",
  "channelUrl": "https://www.youtube.com/@NashvilleIOnceKnew",
  "links": [
   {
@@ -12,6 +12,14 @@
   }
  ],
  "videos": [
+  {
+   "id": "--0mShxCxZc",
+   "title": "NIOK Holiday Greeting",
+   "url": "https://www.youtube.com/watch?v=--0mShxCxZc",
+   "published": "2026-12-18T02:29:36.000Z",
+   "description": "Happy Holiday Greetings from the team at Laurie Webb's Nashville I Once Knew NIOK",
+   "thumb": "https://i.ytimg.com/vi/--0mShxCxZc/hqdefault.jpg"
+  },
   {
    "id": "KYJ_mOYTKWk",
    "title": "A must SEE Christmas classic starring Tayla Lynn (Loretta’s granddaughter) #christmasmoviemagic",
@@ -123,14 +131,6 @@
    "published": "2026-09-02T08:00:13.000Z",
    "description": "Paula Montondo In this episode of Laurie Webb's Nashville I Once Knew, Steve Woods & I sit down with producer and music artist Paula Montondo, stories from a Nashville music scene that few people ever got to see. 🎧 Watch More Episodes: Laurie Webb’s…",
    "thumb": "https://i.ytimg.com/vi/Tl3gEtnmtIs/hqdefault.jpg"
-  },
-  {
-   "id": "vzGLeZOr3jI",
-   "title": "The Paper Dolls Dated Walk The West  #nashvillemusicscene",
-   "url": "https://www.youtube.com/watch?v=vzGLeZOr3jI",
-   "published": "2026-09-01T08:00:07.000Z",
-   "description": "Paula Montondo In this episode of Laurie Webb's Nashville I Once Knew, Steve Woods & I sit down with producer and music artist Paula Montondo, for stories from a Nashville music scene that few people ever got to see. ⸻ 🎸 About Laurie Webb Laurie Webb is a…",
-   "thumb": "https://i.ytimg.com/vi/vzGLeZOr3jI/hqdefault.jpg"
   }
  ],
  "podcast": []

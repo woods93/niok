@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-17T17:19:46.250Z",
+ "updatedAt": "2026-12-18T16:52:19.070Z",
  "venues": [
   {
    "id": "basement",
    "name": "The Basement",
    "url": "https://www.thebasementnashville.com/basement-east/calendar/",
    "ok": true,
-   "count": 70,
+   "count": 73,
    "error": "",
    "stale": false
   },
@@ -15,7 +15,7 @@
    "name": "Joelton Hardware",
    "url": "https://www.joeltonhardware.com/events",
    "ok": true,
-   "count": 25,
+   "count": 23,
    "error": "",
    "stale": false
   },
@@ -24,7 +24,7 @@
    "name": "The End",
    "url": "https://endnashville.com/events/",
    "ok": true,
-   "count": 28,
+   "count": 27,
    "error": "",
    "stale": false
   },
@@ -42,7 +42,7 @@
    "name": "Skinny Dennis",
    "url": "https://skinnydennisnashville.com/calendar/",
    "ok": true,
-   "count": 58,
+   "count": 57,
    "error": "",
    "stale": false
   },
@@ -51,75 +51,12 @@
    "name": "Puckett's Nashville",
    "url": "https://www.puckettsrestaurant.com/nashville/music",
    "ok": true,
-   "count": 61,
+   "count": 60,
    "error": "",
    "stale": false
   }
  ],
  "shows": [
-  {
-   "venue": "Joelton Hardware",
-   "title": "EARL ERB TRIO",
-   "date": "2026-12-17",
-   "time": "17:00",
-   "endTime": "19:00",
-   "doors": "",
-   "url": "https://www.joeltonhardware.com/events/earl-erb-trio-1-fnc5c-kdngy-8952j-np2ep-xncyk-8j5kl-dg2ar-4tlbz-ec2gr-ws492-24wxc-xrnh8-ap2r9-5mc7l-ct72n-et3tn-flc2p-lrsp4-yyybf-kj6eh-lrpx7-6arcr-atr63-7x5xa-wles8-89ytb",
-   "tickets": "",
-   "source": "joelton"
-  },
-  {
-   "venue": "Puckett's Nashville",
-   "title": "Brooklyn Ray",
-   "date": "2026-12-17",
-   "time": "19:00",
-   "endTime": "20:30",
-   "doors": "",
-   "url": "https://www.puckettsrestaurant.com/nashville/music/brooklyn-ray-121726",
-   "tickets": "",
-   "source": "puckett-nashville"
-  },
-  {
-   "venue": "Joelton Hardware",
-   "title": "FIREWEED DUO",
-   "date": "2026-12-17",
-   "time": "19:30",
-   "endTime": "21:00",
-   "doors": "",
-   "url": "https://www.joeltonhardware.com/events/fireweed-duo-1",
-   "tickets": "",
-   "source": "joelton"
-  },
-  {
-   "venue": "The Basement East",
-   "title": "Alanna Royale Presents: Celebrity Drag Match A Benefit Show For The Store",
-   "date": "2026-12-17",
-   "time": "20:00",
-   "doors": "19:00",
-   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
-   "tickets": "",
-   "source": "basement"
-  },
-  {
-   "venue": "The End",
-   "title": "Jackson Travis w/Auburn, Hapsonlie & Kaylee Keeny – 18+",
-   "date": "2026-12-17",
-   "time": "20:00",
-   "doors": "19:00",
-   "url": "https://endnashville.com/event/jackson-travis-w-auburn-hapsonlie-kaylee-keeny-18/the-end/",
-   "tickets": "https://www.etix.com/ticket/p/71488435/jackson-travis-wauburnhapsonlie-kaylee-keeny-18-nashville-the-end?partner_id=100",
-   "source": "end"
-  },
-  {
-   "venue": "Skinny Dennis",
-   "title": "JINGLE BELLES",
-   "date": "2026-12-17",
-   "time": "21:00",
-   "doors": "",
-   "url": "https://skinnydennisnashville.com/calendar/",
-   "tickets": "",
-   "source": "skinny"
-  },
   {
    "venue": "Joelton Hardware",
    "title": "HAPPY HOUR BAND (Variety)",
@@ -226,7 +163,7 @@
   },
   {
    "venue": "Joelton Hardware",
-   "title": "THOMAS TOWNSLEY (swing, folk)",
+   "title": "Them Lemmings & Friends",
    "date": "2026-12-19",
    "time": "19:30",
    "endTime": "21:30",
@@ -257,16 +194,6 @@
    "source": "puckett-nashville"
   },
   {
-   "venue": "The End",
-   "title": "Seizure w/Soul69, BULL-E & Geneswarm – 18+",
-   "date": "2026-12-19",
-   "time": "20:00",
-   "doors": "19:00",
-   "url": "https://endnashville.com/event/seizure-w-soul69-bull-e-geneswarm-18/the-end/",
-   "tickets": "https://www.etix.com/ticket/p/76286722/seizure-wsoul69bulle-geneswarm-18-nashville-the-end?partner_id=100",
-   "source": "end"
-  },
-  {
    "venue": "The Basement",
    "title": "Slurry w/ Us In Motion and Khamsin",
    "date": "2026-12-19",
@@ -275,6 +202,16 @@
    "url": "https://www.thebasementnashville.com/basement-east/calendar/",
    "tickets": "",
    "source": "basement"
+  },
+  {
+   "venue": "The End",
+   "title": "Seizure w/Soul69, BULL-E & Geneswarm – 18+",
+   "date": "2026-12-19",
+   "time": "21:00",
+   "doors": "20:00",
+   "url": "https://endnashville.com/event/seizure-w-soul69-bull-e-geneswarm-18/the-end/",
+   "tickets": "https://www.etix.com/ticket/p/76286722/seizure-wsoul69bulle-geneswarm-18-nashville-the-end?partner_id=100",
+   "source": "end"
   },
   {
    "venue": "Joelton Hardware",
@@ -394,7 +331,7 @@
   },
   {
    "venue": "The Basement",
-   "title": "New Faces Night feat.",
+   "title": "New Faces Night feat. Missing Pieces, Alex Bergan, Connor Christian, Justin Bowman, Mike Sands, and Valerie Neal",
    "date": "2026-12-22",
    "time": "19:00",
    "doors": "18:30",
@@ -721,6 +658,16 @@
    "url": "https://www.joeltonhardware.com/events/8na2frecg2x7xjy-mc9e6-nsfk5-tztpa-9b47r",
    "tickets": "",
    "source": "joelton"
+  },
+  {
+   "venue": "The Basement East",
+   "title": "LOWBAR: Get Low with DJs Coach, NotXander, and Ratewonder",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "doors": "21:00",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
   },
   {
    "venue": "The Basement East",
@@ -1461,6 +1408,16 @@
    "url": "https://skinnydennisnashville.com/calendar/",
    "tickets": "",
    "source": "skinny"
+  },
+  {
+   "venue": "The Basement",
+   "title": "Pink Triangle Single Release Show w/ Stray Nova",
+   "date": "2027-01-23",
+   "time": "18:30",
+   "doors": "18:00",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
   },
   {
    "venue": "The End",
@@ -2441,6 +2398,16 @@
    "source": "puckett-nashville"
   },
   {
+   "venue": "The Basement",
+   "title": "Dani Rucker",
+   "date": "2027-02-24",
+   "time": "19:00",
+   "doors": "18:30",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
+  },
+  {
    "venue": "Puckett's Nashville",
    "title": "Justen Harden",
    "date": "2027-02-25",
@@ -2559,6 +2526,16 @@
    "date": "2027-02-28",
    "time": "21:00",
    "doors": "20:30",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
+  },
+  {
+   "venue": "The Basement East",
+   "title": "Dan and Peggy Reeder w/ Erin Rae",
+   "date": "2027-03-02",
+   "time": "20:00",
+   "doors": "19:00",
    "url": "https://www.thebasementnashville.com/basement-east/calendar/",
    "tickets": "",
    "source": "basement"
