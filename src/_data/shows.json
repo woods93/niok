@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-18T16:52:19.070Z",
+ "updatedAt": "2026-12-19T16:00:20.691Z",
  "venues": [
   {
    "id": "basement",
    "name": "The Basement",
    "url": "https://www.thebasementnashville.com/basement-east/calendar/",
    "ok": true,
-   "count": 73,
+   "count": 74,
    "error": "",
    "stale": false
   },
@@ -15,7 +15,7 @@
    "name": "Joelton Hardware",
    "url": "https://www.joeltonhardware.com/events",
    "ok": true,
-   "count": 23,
+   "count": 21,
    "error": "",
    "stale": false
   },
@@ -24,7 +24,7 @@
    "name": "The End",
    "url": "https://endnashville.com/events/",
    "ok": true,
-   "count": 27,
+   "count": 28,
    "error": "",
    "stale": false
   },
@@ -42,7 +42,7 @@
    "name": "Skinny Dennis",
    "url": "https://skinnydennisnashville.com/calendar/",
    "ok": true,
-   "count": 57,
+   "count": 56,
    "error": "",
    "stale": false
   },
@@ -51,85 +51,12 @@
    "name": "Puckett's Nashville",
    "url": "https://www.puckettsrestaurant.com/nashville/music",
    "ok": true,
-   "count": 60,
+   "count": 59,
    "error": "",
    "stale": false
   }
  ],
  "shows": [
-  {
-   "venue": "Joelton Hardware",
-   "title": "HAPPY HOUR BAND (Variety)",
-   "date": "2026-12-18",
-   "time": "16:00",
-   "endTime": "19:00",
-   "doors": "",
-   "url": "https://www.joeltonhardware.com/events/happy-hour-band-variety-3z88h-9756p-5smln-r7eha-awtpz-xfp9c-l8228-er4kr-wtc7f-6sdjl-6amjt-ajg9a",
-   "tickets": "",
-   "source": "joelton"
-  },
-  {
-   "venue": "Skinny Dennis",
-   "title": "BUSCH & BARDSTOWN & BRUISERS HAPPY HOUR",
-   "date": "2026-12-18",
-   "time": "16:00",
-   "doors": "",
-   "url": "https://skinnydennisnashville.com/calendar/",
-   "tickets": "",
-   "source": "skinny"
-  },
-  {
-   "venue": "The Basement",
-   "title": "Das Grizzlies",
-   "date": "2026-12-18",
-   "time": "19:00",
-   "doors": "18:30",
-   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
-   "tickets": "",
-   "source": "basement"
-  },
-  {
-   "venue": "Joelton Hardware",
-   "title": "STRANGE BISCUIT (strange rock)",
-   "date": "2026-12-18",
-   "time": "20:00",
-   "endTime": "22:00",
-   "doors": "",
-   "url": "https://www.joeltonhardware.com/events/strange-biscuit-strange-rock",
-   "tickets": "",
-   "source": "joelton"
-  },
-  {
-   "venue": "Puckett's Nashville",
-   "title": "Elise Harper",
-   "date": "2026-12-18",
-   "time": "20:00",
-   "endTime": "21:30",
-   "doors": "",
-   "url": "https://www.puckettsrestaurant.com/nashville/music/elise-harper-121826",
-   "tickets": "",
-   "source": "puckett-nashville"
-  },
-  {
-   "venue": "The Basement East",
-   "title": "Music City Hero Coalition Presents: A Very Emo Christmas",
-   "date": "2026-12-18",
-   "time": "20:00",
-   "doors": "19:00",
-   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
-   "tickets": "",
-   "source": "basement"
-  },
-  {
-   "venue": "The Basement",
-   "title": "Gay Ole Opry featuring performances by Eleni Iglesias, Laken Campo, Herbi, and Rachel Maxann. Hosted by Kennedy Ann Scott",
-   "date": "2026-12-18",
-   "time": "21:00",
-   "doors": "20:30",
-   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
-   "tickets": "",
-   "source": "basement"
-  },
   {
    "venue": "Skinny Dennis",
    "title": "PICKERS VODKA HAPPIEST OF HAPPY HOURS FT. SANTA'S ICE COLD PICKERS",
@@ -352,12 +279,12 @@
   },
   {
    "venue": "The End",
-   "title": "Little Honda w/Darling & Flawless – 18+",
+   "title": "Little Honda w/Darling & Flawless – All Ages",
    "date": "2026-12-22",
    "time": "20:00",
    "doors": "19:00",
-   "url": "https://endnashville.com/event/little-honda-w-darling-flawless-18/the-end/",
-   "tickets": "https://www.etix.com/ticket/p/50826997/little-honda-wdarling-flawless-18-nashville-the-end?partner_id=100",
+   "url": "https://endnashville.com/event/little-honda-w-darling-flawless-all-ages/the-end/",
+   "tickets": "https://www.etix.com/ticket/p/50826997/little-honda-wdarling-flawless-all-ages-nashville-the-end?partner_id=100",
    "source": "end"
   },
   {
@@ -521,6 +448,16 @@
    "url": "https://www.puckettsrestaurant.com/nashville/music/sam-cary-122826",
    "tickets": "",
    "source": "puckett-nashville"
+  },
+  {
+   "venue": "The Basement",
+   "title": "Grimey’s Birthday Hang w/ Daddy (Will Kimbrough, Tommy Womack, David Jacques and Brad Pemberton)",
+   "date": "2026-12-28",
+   "time": "19:00",
+   "doors": "18:30",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
   },
   {
    "venue": "Skinny Dennis",
@@ -1575,6 +1512,16 @@
    "source": "end"
   },
   {
+   "venue": "The Basement",
+   "title": "The Snozzberries",
+   "date": "2027-01-28",
+   "time": "21:00",
+   "doors": "20:30",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
+  },
+  {
    "venue": "Skinny Dennis",
    "title": "BUSCH & THE BRUISERS HAPPY HOUR: WILD BILL & THE BRUISERS",
    "date": "2027-01-29",
@@ -1685,6 +1632,16 @@
    "url": "https://skinnydennisnashville.com/calendar/",
    "tickets": "",
    "source": "skinny"
+  },
+  {
+   "venue": "The Basement",
+   "title": "Shlomo Franklin x Earleine x Doomfolk Starterkit",
+   "date": "2027-01-31",
+   "time": "21:00",
+   "doors": "20:30",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
   },
   {
    "venue": "Puckett's Nashville",
@@ -1820,6 +1777,16 @@
    "url": "https://www.thebasementnashville.com/basement-east/calendar/",
    "tickets": "",
    "source": "basement"
+  },
+  {
+   "venue": "The End",
+   "title": "Justin Grant w/Isaac Hallal & Holiday Recess – 18+",
+   "date": "2027-02-05",
+   "time": "20:00",
+   "doors": "19:00",
+   "url": "https://endnashville.com/event/justin-grant-w-isaac-hallal-holiday-recess-18/the-end/",
+   "tickets": "https://www.etix.com/ticket/p/33162988/justin-grant-wisaac-hallal-holiday-recess-18-nashville-the-end?partner_id=100",
+   "source": "end"
   },
   {
    "venue": "The Basement",
@@ -2536,6 +2503,16 @@
    "date": "2027-03-02",
    "time": "20:00",
    "doors": "19:00",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
+  },
+  {
+   "venue": "The Basement East",
+   "title": "Nile x Coroner w/ Slackjaw and Syn Absence",
+   "date": "2027-03-03",
+   "time": "18:30",
+   "doors": "17:30",
    "url": "https://www.thebasementnashville.com/basement-east/calendar/",
    "tickets": "",
    "source": "basement"
