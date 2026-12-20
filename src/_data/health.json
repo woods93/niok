@@ -1,41 +1,41 @@
 {
- "checkedAt": "2026-12-19T15:53:36.920Z",
+ "checkedAt": "2026-12-20T16:07:03.932Z",
  "sources": [
   {
    "name": "Saving Country Music",
    "kind": "feed",
    "ok": true,
    "fetched": 38,
-   "added": 1,
+   "added": 2,
    "error": "",
-   "checkedAt": "2026-12-19T15:53:36.920Z"
+   "checkedAt": "2026-12-20T16:07:03.932Z"
   },
   {
    "name": "Music Row",
    "kind": "feed",
    "ok": true,
    "fetched": 10,
-   "added": 6,
+   "added": 0,
    "error": "",
-   "checkedAt": "2026-12-19T15:53:36.920Z"
+   "checkedAt": "2026-12-20T16:07:03.932Z"
   },
   {
    "name": "WPLN News",
    "kind": "feed",
    "ok": true,
    "fetched": 16,
-   "added": 2,
+   "added": 1,
    "error": "",
-   "checkedAt": "2026-12-19T15:53:36.920Z"
+   "checkedAt": "2026-12-20T16:07:03.932Z"
   },
   {
    "name": "Billboard Country",
    "kind": "feed",
    "ok": true,
    "fetched": 10,
-   "added": 1,
+   "added": 0,
    "error": "",
-   "checkedAt": "2026-12-19T15:53:36.920Z"
+   "checkedAt": "2026-12-20T16:07:03.932Z"
   },
   {
    "name": "Rolling Stone Country",
@@ -44,151 +44,151 @@
    "fetched": 10,
    "added": 0,
    "error": "",
-   "checkedAt": "2026-12-19T15:53:36.920Z"
+   "checkedAt": "2026-12-20T16:07:03.932Z"
   },
   {
    "name": "Google News: \"Exit/In\" Nashville",
    "kind": "feed",
-   "ok": true,
-   "fetched": 25,
-   "added": 5,
-   "error": "",
-   "checkedAt": "2026-12-19T15:53:36.920Z"
+   "ok": false,
+   "fetched": 0,
+   "added": 0,
+   "error": "Status code 503",
+   "checkedAt": "2026-12-20T16:07:03.932Z"
   },
   {
    "name": "Google News: \"Station Inn\" Nashville",
    "kind": "feed",
-   "ok": true,
-   "fetched": 2,
+   "ok": false,
+   "fetched": 0,
    "added": 0,
-   "error": "",
-   "checkedAt": "2026-12-19T15:53:36.920Z"
+   "error": "Status code 503",
+   "checkedAt": "2026-12-20T16:07:03.932Z"
   },
   {
    "name": "Google News: \"Bluebird Cafe\" Nashville",
    "kind": "feed",
-   "ok": true,
-   "fetched": 9,
+   "ok": false,
+   "fetched": 0,
    "added": 0,
-   "error": "",
-   "checkedAt": "2026-12-19T15:53:36.920Z"
+   "error": "Status code 503",
+   "checkedAt": "2026-12-20T16:07:03.932Z"
   },
   {
    "name": "Google News: \"Ryman Auditorium\" Nashville",
    "kind": "feed",
-   "ok": true,
-   "fetched": 48,
-   "added": 13,
-   "error": "",
-   "checkedAt": "2026-12-19T15:53:36.920Z"
+   "ok": false,
+   "fetched": 0,
+   "added": 0,
+   "error": "Status code 503",
+   "checkedAt": "2026-12-20T16:07:03.932Z"
   },
   {
    "name": "Google News: \"Tootsie's Orchid Lounge\" Nashville",
    "kind": "feed",
-   "ok": true,
-   "fetched": 4,
-   "added": 1,
-   "error": "",
-   "checkedAt": "2026-12-19T15:53:36.920Z"
+   "ok": false,
+   "fetched": 0,
+   "added": 0,
+   "error": "Status code 503",
+   "checkedAt": "2026-12-20T16:07:03.932Z"
   },
   {
    "name": "Google News: \"Springwater Supper Club\" Nashville",
    "kind": "feed",
-   "ok": true,
-   "fetched": 1,
+   "ok": false,
+   "fetched": 0,
    "added": 0,
-   "error": "",
-   "checkedAt": "2026-12-19T15:53:36.920Z"
+   "error": "Status code 503",
+   "checkedAt": "2026-12-20T16:07:03.932Z"
   },
   {
    "name": "Google News: \"The Cannery\" Nashville",
    "kind": "feed",
-   "ok": true,
-   "fetched": 1,
-   "added": 1,
-   "error": "",
-   "checkedAt": "2026-12-19T15:53:36.920Z"
+   "ok": false,
+   "fetched": 0,
+   "added": 0,
+   "error": "Status code 503",
+   "checkedAt": "2026-12-20T16:07:03.932Z"
   },
   {
    "name": "Google News: \"328 Performance Hall\" Nashville",
    "kind": "feed",
-   "ok": true,
+   "ok": false,
    "fetched": 0,
    "added": 0,
-   "error": "",
-   "checkedAt": "2026-12-19T15:53:36.920Z"
+   "error": "Status code 503",
+   "checkedAt": "2026-12-20T16:07:03.932Z"
   },
   {
    "name": "Google News: \"Music Row\" Nashville",
    "kind": "feed",
-   "ok": true,
-   "fetched": 40,
-   "added": 2,
-   "error": "",
-   "checkedAt": "2026-12-19T15:53:36.920Z"
+   "ok": false,
+   "fetched": 0,
+   "added": 0,
+   "error": "Status code 503",
+   "checkedAt": "2026-12-20T16:07:03.932Z"
   },
   {
    "name": "Google News: \"Printers Alley\" Nashville",
    "kind": "feed",
-   "ok": true,
-   "fetched": 4,
-   "added": 1,
-   "error": "",
-   "checkedAt": "2026-12-19T15:53:36.920Z"
+   "ok": false,
+   "fetched": 0,
+   "added": 0,
+   "error": "Status code 503",
+   "checkedAt": "2026-12-20T16:07:03.932Z"
   },
   {
    "name": "Google News: \"Elliston Place\" Nashville",
    "kind": "feed",
-   "ok": true,
-   "fetched": 2,
-   "added": 2,
-   "error": "",
-   "checkedAt": "2026-12-19T15:53:36.920Z"
+   "ok": false,
+   "fetched": 0,
+   "added": 0,
+   "error": "Status code 503",
+   "checkedAt": "2026-12-20T16:07:03.932Z"
   },
   {
    "name": "Google News: Nashville music history",
    "kind": "feed",
-   "ok": true,
-   "fetched": 58,
-   "added": 9,
-   "error": "",
-   "checkedAt": "2026-12-19T15:53:36.920Z"
+   "ok": false,
+   "fetched": 0,
+   "added": 0,
+   "error": "Status code 503",
+   "checkedAt": "2026-12-20T16:07:03.932Z"
   },
   {
    "name": "Google News: Nashville songwriters tribute",
    "kind": "feed",
-   "ok": true,
-   "fetched": 27,
-   "added": 2,
-   "error": "",
-   "checkedAt": "2026-12-19T15:53:36.920Z"
+   "ok": false,
+   "fetched": 0,
+   "added": 0,
+   "error": "Status code 503",
+   "checkedAt": "2026-12-20T16:07:03.932Z"
   },
   {
    "name": "Google News: site:nashvillescene.com music",
    "kind": "feed",
-   "ok": true,
-   "fetched": 100,
-   "added": 6,
-   "error": "",
-   "checkedAt": "2026-12-19T15:53:36.920Z"
+   "ok": false,
+   "fetched": 0,
+   "added": 0,
+   "error": "Status code 503",
+   "checkedAt": "2026-12-20T16:07:03.932Z"
   },
   {
    "name": "Google News: site:nashvillescene.com venue closing",
    "kind": "feed",
-   "ok": true,
-   "fetched": 14,
+   "ok": false,
+   "fetched": 0,
    "added": 0,
-   "error": "",
-   "checkedAt": "2026-12-19T15:53:36.920Z"
+   "error": "Status code 503",
+   "checkedAt": "2026-12-20T16:07:03.932Z"
   },
   {
    "name": "Google News: site:nashvillescene.com concert OR songwriter OR \"Music Row\" OR nightclub",
    "kind": "feed",
-   "ok": true,
-   "fetched": 43,
+   "ok": false,
+   "fetched": 0,
    "added": 0,
-   "error": "",
-   "checkedAt": "2026-12-19T15:53:36.920Z"
+   "error": "Status code 503",
+   "checkedAt": "2026-12-20T16:07:03.932Z"
   }
  ]
 }

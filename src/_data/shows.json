@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-19T16:00:20.691Z",
+ "updatedAt": "2026-12-20T16:13:48.831Z",
  "venues": [
   {
    "id": "basement",
    "name": "The Basement",
    "url": "https://www.thebasementnashville.com/basement-east/calendar/",
    "ok": true,
-   "count": 74,
+   "count": 73,
    "error": "",
    "stale": false
   },
@@ -15,7 +15,7 @@
    "name": "Joelton Hardware",
    "url": "https://www.joeltonhardware.com/events",
    "ok": true,
-   "count": 21,
+   "count": 19,
    "error": "",
    "stale": false
   },
@@ -42,7 +42,7 @@
    "name": "Skinny Dennis",
    "url": "https://skinnydennisnashville.com/calendar/",
    "ok": true,
-   "count": 56,
+   "count": 55,
    "error": "",
    "stale": false
   },
@@ -51,95 +51,12 @@
    "name": "Puckett's Nashville",
    "url": "https://www.puckettsrestaurant.com/nashville/music",
    "ok": true,
-   "count": 59,
+   "count": 58,
    "error": "",
    "stale": false
   }
  ],
  "shows": [
-  {
-   "venue": "Skinny Dennis",
-   "title": "PICKERS VODKA HAPPIEST OF HAPPY HOURS FT. SANTA'S ICE COLD PICKERS",
-   "date": "2026-12-19",
-   "time": "15:00",
-   "doors": "",
-   "url": "https://skinnydennisnashville.com/calendar/",
-   "tickets": "",
-   "source": "skinny"
-  },
-  {
-   "venue": "Joelton Hardware",
-   "title": "RACHEL PEDERSEN (singer/songwriter)",
-   "date": "2026-12-19",
-   "time": "17:30",
-   "endTime": "19:00",
-   "doors": "",
-   "url": "https://www.joeltonhardware.com/events/rachel-pedersen-singersongwriter",
-   "tickets": "",
-   "source": "joelton"
-  },
-  {
-   "venue": "The Basement",
-   "title": "Suns of Stars w/ Pocket Knife String Band",
-   "date": "2026-12-19",
-   "time": "18:00",
-   "doors": "17:30",
-   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
-   "tickets": "",
-   "source": "basement"
-  },
-  {
-   "venue": "Joelton Hardware",
-   "title": "Them Lemmings & Friends",
-   "date": "2026-12-19",
-   "time": "19:30",
-   "endTime": "21:30",
-   "doors": "",
-   "url": "https://www.joeltonhardware.com/events/thomas-townsley-swing-folk",
-   "tickets": "",
-   "source": "joelton"
-  },
-  {
-   "venue": "The Basement East",
-   "title": "Johny Jackson's Soul Satisfaction: Christmas Funktacular!!!",
-   "date": "2026-12-19",
-   "time": "19:30",
-   "doors": "19:30",
-   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
-   "tickets": "",
-   "source": "basement"
-  },
-  {
-   "venue": "Puckett's Nashville",
-   "title": "Adam & Amy Pope",
-   "date": "2026-12-19",
-   "time": "20:00",
-   "endTime": "21:30",
-   "doors": "",
-   "url": "https://www.puckettsrestaurant.com/nashville/music/adam-and-amy-pope-121926",
-   "tickets": "",
-   "source": "puckett-nashville"
-  },
-  {
-   "venue": "The Basement",
-   "title": "Slurry w/ Us In Motion and Khamsin",
-   "date": "2026-12-19",
-   "time": "21:00",
-   "doors": "20:30",
-   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
-   "tickets": "",
-   "source": "basement"
-  },
-  {
-   "venue": "The End",
-   "title": "Seizure w/Soul69, BULL-E & Geneswarm – 18+",
-   "date": "2026-12-19",
-   "time": "21:00",
-   "doors": "20:00",
-   "url": "https://endnashville.com/event/seizure-w-soul69-bull-e-geneswarm-18/the-end/",
-   "tickets": "https://www.etix.com/ticket/p/76286722/seizure-wsoul69bulle-geneswarm-18-nashville-the-end?partner_id=100",
-   "source": "end"
-  },
   {
    "venue": "Joelton Hardware",
    "title": "SUNDAY BRUNCH with music by JOHNNY SHORTRIDGE!",
@@ -451,7 +368,7 @@
   },
   {
    "venue": "The Basement",
-   "title": "Grimey’s Birthday Hang w/ Daddy (Will Kimbrough, Tommy Womack, David Jacques and Brad Pemberton)",
+   "title": "Grimey&rsquo;s Birthday Hang w/ Daddy (Will Kimbrough, Tommy Womack, David Jacques and Brad Pemberton)",
    "date": "2026-12-28",
    "time": "19:00",
    "doors": "18:30",
@@ -2516,6 +2433,36 @@
    "url": "https://www.thebasementnashville.com/basement-east/calendar/",
    "tickets": "",
    "source": "basement"
+  },
+  {
+   "venue": "The Basement",
+   "title": "Johnny Delaware",
+   "date": "2027-03-04",
+   "time": "19:00",
+   "doors": "18:30",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
+  },
+  {
+   "venue": "The Basement",
+   "title": "Big Shrimp - Visions Album Release Tour 2027",
+   "date": "2027-03-04",
+   "time": "21:00",
+   "doors": "20:30",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
+  },
+  {
+   "venue": "The End",
+   "title": "Legacy Concerts Presents: Rev3rent w/ Mauled, Destroy All! Humans, Displaced – All Ages",
+   "date": "2027-03-05",
+   "time": "19:00",
+   "doors": "18:00",
+   "url": "https://endnashville.com/event/legacy-concerts-presents-rev3rent-w-mauled-destroy-all-humans-displaced-all-ages/the-end/",
+   "tickets": "https://www.etix.com/ticket/p/85062098/legacy-concerts-presentsrev3rent-wmauleddestroy-allhumansdisplaced-all-ages-nashville-the-end?partner_id=100",
+   "source": "end"
   }
  ]
 }
