@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T16:13:48.831Z",
+ "updatedAt": "2026-12-21T20:20:24.137Z",
  "venues": [
   {
    "id": "basement",
@@ -15,7 +15,7 @@
    "name": "Joelton Hardware",
    "url": "https://www.joeltonhardware.com/events",
    "ok": true,
-   "count": 19,
+   "count": 17,
    "error": "",
    "stale": false
   },
@@ -24,7 +24,7 @@
    "name": "The End",
    "url": "https://endnashville.com/events/",
    "ok": true,
-   "count": 28,
+   "count": 29,
    "error": "",
    "stale": false
   },
@@ -42,7 +42,7 @@
    "name": "Skinny Dennis",
    "url": "https://skinnydennisnashville.com/calendar/",
    "ok": true,
-   "count": 55,
+   "count": 54,
    "error": "",
    "stale": false
   },
@@ -57,48 +57,6 @@
   }
  ],
  "shows": [
-  {
-   "venue": "Joelton Hardware",
-   "title": "SUNDAY BRUNCH with music by JOHNNY SHORTRIDGE!",
-   "date": "2026-12-20",
-   "time": "11:00",
-   "endTime": "14:00",
-   "doors": "",
-   "url": "https://www.joeltonhardware.com/events/sunday-brunch-with-music-by-the-brunch-boyz-2-a9spn-jlgb6-6tlzj-kn6fs-hphwc-pt8nt-g6yyb-ghn68",
-   "tickets": "",
-   "source": "joelton"
-  },
-  {
-   "venue": "Skinny Dennis",
-   "title": "DIME AT A TIME VINTAGE MARKET",
-   "date": "2026-12-20",
-   "time": "12:00",
-   "doors": "",
-   "url": "https://skinnydennisnashville.com/calendar/",
-   "tickets": "",
-   "source": "skinny"
-  },
-  {
-   "venue": "Joelton Hardware",
-   "title": "La la la la Ladies Night Karaoke",
-   "date": "2026-12-20",
-   "time": "16:00",
-   "endTime": "20:00",
-   "doors": "",
-   "url": "https://www.joeltonhardware.com/events/tim-jones-friends-wb9bf-5d53e-mze8x",
-   "tickets": "",
-   "source": "joelton"
-  },
-  {
-   "venue": "The Basement East",
-   "title": "NIGHT 1: Evergreen Christmas featuring Melissa Greene and Ryan Greenawalt",
-   "date": "2026-12-20",
-   "time": "19:00",
-   "doors": "18:00",
-   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
-   "tickets": "",
-   "source": "basement"
-  },
   {
    "venue": "Joelton Hardware",
    "title": "Farmacy Kitchen & Stage closed on Mondays!",
@@ -356,6 +314,16 @@
    "source": "joelton"
   },
   {
+   "venue": "The Basement",
+   "title": "Grimey&rsquo;s Birthday Hang w/ Daddy (Will Kimbrough, Tommy Womack, David Jacques and Brad Pemberton)",
+   "date": "2026-12-28",
+   "time": "18:00",
+   "doors": "17:30",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
+  },
+  {
    "venue": "Puckett's Nashville",
    "title": "Sam Cary",
    "date": "2026-12-28",
@@ -365,16 +333,6 @@
    "url": "https://www.puckettsrestaurant.com/nashville/music/sam-cary-122826",
    "tickets": "",
    "source": "puckett-nashville"
-  },
-  {
-   "venue": "The Basement",
-   "title": "Grimey&rsquo;s Birthday Hang w/ Daddy (Will Kimbrough, Tommy Womack, David Jacques and Brad Pemberton)",
-   "date": "2026-12-28",
-   "time": "19:00",
-   "doors": "18:30",
-   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
-   "tickets": "",
-   "source": "basement"
   },
   {
    "venue": "Skinny Dennis",
@@ -595,6 +553,16 @@
    "url": "https://www.puckettsrestaurant.com/nashville/music/cody-wickline-1427",
    "tickets": "",
    "source": "puckett-nashville"
+  },
+  {
+   "venue": "Skinny Dennis",
+   "title": "AN EVENING WITH JIM LAUDERDALE & THE GAME CHANGERS",
+   "date": "2027-01-04",
+   "time": "20:00",
+   "doors": "",
+   "url": "https://skinnydennisnashville.com/calendar/",
+   "tickets": "",
+   "source": "skinny"
   },
   {
    "venue": "Puckett's Nashville",
@@ -906,16 +874,6 @@
    "source": "puckett-nashville"
   },
   {
-   "venue": "Skinny Dennis",
-   "title": "THE STARLIGHT JAMBOREE FT. THE COWTOWN DOZEN",
-   "date": "2027-01-13",
-   "time": "19:00",
-   "doors": "",
-   "url": "https://skinnydennisnashville.com/calendar/",
-   "tickets": "",
-   "source": "skinny"
-  },
-  {
    "venue": "The End",
    "title": "Jacob Loren w/Gene Swarm, Frenkeo, Carousel, Yomchi, Blissful Idiot & DJ Berkey – 18+",
    "date": "2027-01-13",
@@ -1081,7 +1039,7 @@
   },
   {
    "venue": "The Basement",
-   "title": "Arythmia w/ Scuffed Animals and Jade Koth",
+   "title": "SOLD OUT! Arythmia w/ Scuffed Animals and Jade Koth",
    "date": "2027-01-18",
    "time": "21:00",
    "doors": "20:30",
@@ -1503,7 +1461,7 @@
    "venue": "Skinny Dennis",
    "title": "615 INDIE LIVE",
    "date": "2027-01-30",
-   "time": "12:00",
+   "time": "13:00",
    "doors": "",
    "url": "https://skinnydennisnashville.com/calendar/",
    "tickets": "",
@@ -2462,6 +2420,26 @@
    "doors": "18:00",
    "url": "https://endnashville.com/event/legacy-concerts-presents-rev3rent-w-mauled-destroy-all-humans-displaced-all-ages/the-end/",
    "tickets": "https://www.etix.com/ticket/p/85062098/legacy-concerts-presentsrev3rent-wmauleddestroy-allhumansdisplaced-all-ages-nashville-the-end?partner_id=100",
+   "source": "end"
+  },
+  {
+   "venue": "The Basement East",
+   "title": "OLD GODS OF APPALACHIA - VOICES IN THE DARK TOUR",
+   "date": "2027-03-05",
+   "time": "20:00",
+   "doors": "19:00",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
+  },
+  {
+   "venue": "The End",
+   "title": "Bastian(20 year reunion show) w/Angel Asylum & Too Far Forward – All Ages",
+   "date": "2027-03-06",
+   "time": "20:00",
+   "doors": "19:00",
+   "url": "https://endnashville.com/event/bastian20-year-reunion-show-w-angel-asylum-too-far-forward-all-ages/the-end/",
+   "tickets": "https://www.etix.com/ticket/p/83784022/bastian20-year-reunion-showwangel-asylum-too-far-forward-all-ages-nashville-the-end?partner_id=100",
    "source": "end"
   }
  ]
