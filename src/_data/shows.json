@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T20:20:24.137Z",
+ "updatedAt": "2026-12-22T16:04:46.823Z",
  "venues": [
   {
    "id": "basement",
@@ -15,7 +15,7 @@
    "name": "Joelton Hardware",
    "url": "https://www.joeltonhardware.com/events",
    "ok": true,
-   "count": 17,
+   "count": 16,
    "error": "",
    "stale": false
   },
@@ -42,7 +42,7 @@
    "name": "Skinny Dennis",
    "url": "https://skinnydennisnashville.com/calendar/",
    "ok": true,
-   "count": 54,
+   "count": 60,
    "error": "",
    "stale": false
   },
@@ -51,54 +51,12 @@
    "name": "Puckett's Nashville",
    "url": "https://www.puckettsrestaurant.com/nashville/music",
    "ok": true,
-   "count": 58,
+   "count": 57,
    "error": "",
    "stale": false
   }
  ],
  "shows": [
-  {
-   "venue": "Joelton Hardware",
-   "title": "Farmacy Kitchen & Stage closed on Mondays!",
-   "date": "2026-12-21",
-   "time": "00:01",
-   "endTime": "23:59",
-   "doors": "",
-   "url": "https://www.joeltonhardware.com/events/farmacy-kitchen-stage-closed-on-mondays-rgr4k-jdy28-twnj5-43ptr-yhmx7-7rjd9-7labd",
-   "tickets": "",
-   "source": "joelton"
-  },
-  {
-   "venue": "Puckett's Nashville",
-   "title": "Peedy Chavis",
-   "date": "2026-12-21",
-   "time": "19:00",
-   "endTime": "20:30",
-   "doors": "",
-   "url": "https://www.puckettsrestaurant.com/nashville/music/peedy-chavis-122126",
-   "tickets": "",
-   "source": "puckett-nashville"
-  },
-  {
-   "venue": "The Basement East",
-   "title": "NIGHT 2: Evergreen Christmas featuring Melissa Greene and Ryan Greenawalt",
-   "date": "2026-12-21",
-   "time": "19:00",
-   "doors": "18:00",
-   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
-   "tickets": "",
-   "source": "basement"
-  },
-  {
-   "venue": "Skinny Dennis",
-   "title": "BIRKEDAHL & THE WOLVES",
-   "date": "2026-12-21",
-   "time": "21:00",
-   "doors": "",
-   "url": "https://skinnydennisnashville.com/calendar/",
-   "tickets": "",
-   "source": "skinny"
-  },
   {
    "venue": "Joelton Hardware",
    "title": "TRIO CLAVE (Carco Clave’s Jazz Band)",
@@ -217,6 +175,16 @@
    "source": "joelton"
   },
   {
+   "venue": "Skinny Dennis",
+   "title": "CHRISTMAS EVE",
+   "date": "2026-12-24",
+   "time": "14:00",
+   "doors": "",
+   "url": "https://skinnydennisnashville.com/calendar/",
+   "tickets": "",
+   "source": "skinny"
+  },
+  {
    "venue": "Joelton Hardware",
    "title": "MERRY CHRISTMAS & HAPPY HOLIDAYS from all of us at JOELTON HARDWARE!",
    "date": "2026-12-25",
@@ -226,6 +194,16 @@
    "url": "https://www.joeltonhardware.com/events/merry-christmas-happy-holidays-from-all-of-us-at-joelton-hardware",
    "tickets": "",
    "source": "joelton"
+  },
+  {
+   "venue": "Skinny Dennis",
+   "title": "CHRISTMAS DAY",
+   "date": "2026-12-25",
+   "time": "17:00",
+   "doors": "",
+   "url": "https://skinnydennisnashville.com/calendar/",
+   "tickets": "",
+   "source": "skinny"
   },
   {
    "venue": "Skinny Dennis",
@@ -1540,6 +1518,16 @@
    "source": "basement"
   },
   {
+   "venue": "Skinny Dennis",
+   "title": "AN EVENING WITH JIM LAUDERDALE & THE GAME CHANGERS",
+   "date": "2027-02-01",
+   "time": "20:00",
+   "doors": "",
+   "url": "https://skinnydennisnashville.com/calendar/",
+   "tickets": "",
+   "source": "skinny"
+  },
+  {
    "venue": "Puckett's Nashville",
    "title": "Anna Grace",
    "date": "2027-02-02",
@@ -1664,6 +1652,16 @@
    "source": "end"
   },
   {
+   "venue": "Skinny Dennis",
+   "title": "PICKERS VODKA HAPPIEST OF HAPPY HOURS FT. SANTA'S ICE COLD PICKERS",
+   "date": "2027-02-06",
+   "time": "15:00",
+   "doors": "",
+   "url": "https://skinnydennisnashville.com/calendar/",
+   "tickets": "",
+   "source": "skinny"
+  },
+  {
    "venue": "The Basement",
    "title": "Ruby Plume w/ Elli Rowe",
    "date": "2027-02-06",
@@ -1713,16 +1711,6 @@
    "url": "https://endnashville.com/event/as-cities-burn-w-khamsin-18/the-end/",
    "tickets": "https://www.etix.com/ticket/p/45513964/as-cities-burn-wkhamsin18-nashville-the-end?partner_id=100",
    "source": "end"
-  },
-  {
-   "venue": "Skinny Dennis",
-   "title": "EMILY KIDD",
-   "date": "2027-02-06",
-   "time": "21:00",
-   "doors": "",
-   "url": "https://skinnydennisnashville.com/calendar/",
-   "tickets": "",
-   "source": "skinny"
   },
   {
    "venue": "Skinny Dennis",
@@ -2383,6 +2371,16 @@
    "source": "basement"
   },
   {
+   "venue": "Skinny Dennis",
+   "title": "COORS COUNTRY BANQUET WITH GOWA GIBBS & THE COUNTRY BANQUET BAND",
+   "date": "2027-03-02",
+   "time": "21:00",
+   "doors": "",
+   "url": "https://skinnydennisnashville.com/calendar/",
+   "tickets": "",
+   "source": "skinny"
+  },
+  {
    "venue": "The Basement East",
    "title": "Nile x Coroner w/ Slackjaw and Syn Absence",
    "date": "2027-03-03",
@@ -2413,6 +2411,16 @@
    "source": "basement"
   },
   {
+   "venue": "Skinny Dennis",
+   "title": "BUSCH & BARDSTOWN & BRUISERS HAPPY HOUR",
+   "date": "2027-03-05",
+   "time": "16:00",
+   "doors": "",
+   "url": "https://skinnydennisnashville.com/calendar/",
+   "tickets": "",
+   "source": "skinny"
+  },
+  {
    "venue": "The End",
    "title": "Legacy Concerts Presents: Rev3rent w/ Mauled, Destroy All! Humans, Displaced – All Ages",
    "date": "2027-03-05",
@@ -2433,6 +2441,26 @@
    "source": "basement"
   },
   {
+   "venue": "Skinny Dennis",
+   "title": "PICKERS VODKA HAPPIEST OF HAPPY HOURS FT. SANTA'S ICE COLD PICKERS",
+   "date": "2027-03-06",
+   "time": "15:00",
+   "doors": "",
+   "url": "https://skinnydennisnashville.com/calendar/",
+   "tickets": "",
+   "source": "skinny"
+  },
+  {
+   "venue": "The Basement",
+   "title": "Aubory Bugg",
+   "date": "2027-03-06",
+   "time": "19:00",
+   "doors": "18:30",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
+  },
+  {
    "venue": "The End",
    "title": "Bastian(20 year reunion show) w/Angel Asylum & Too Far Forward – All Ages",
    "date": "2027-03-06",
@@ -2441,6 +2469,16 @@
    "url": "https://endnashville.com/event/bastian20-year-reunion-show-w-angel-asylum-too-far-forward-all-ages/the-end/",
    "tickets": "https://www.etix.com/ticket/p/83784022/bastian20-year-reunion-showwangel-asylum-too-far-forward-all-ages-nashville-the-end?partner_id=100",
    "source": "end"
+  },
+  {
+   "venue": "Skinny Dennis",
+   "title": "BEGINNER TWO STEP LESSON WITH ZG SMITH",
+   "date": "2027-03-07",
+   "time": "20:00",
+   "doors": "",
+   "url": "https://skinnydennisnashville.com/calendar/",
+   "tickets": "",
+   "source": "skinny"
   }
  ]
 }
