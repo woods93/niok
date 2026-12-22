@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T16:25:13.701Z",
+ "updatedAt": "2026-12-22T18:04:19.598Z",
  "venues": [
   {
    "id": "basement",
@@ -293,7 +293,7 @@
   },
   {
    "venue": "The Basement",
-   "title": "Grimey&rsquo;s Birthday Hang w/ Daddy (Will Kimbrough, Tommy Womack, David Jacques and Brad Pemberton)",
+   "title": "Grimey&rsquo;s Birthday Hang w/ Daddy (Will Kimbrough, Tommy Womack, David Jacques, Phil Madeira and Brad Pemberton)",
    "date": "2026-12-28",
    "time": "18:00",
    "doors": "17:30",
@@ -1038,7 +1038,7 @@
   },
   {
    "venue": "The Basement East",
-   "title": "The Womack Sisters",
+   "title": "The Womack Sisters w/ The Charities",
    "date": "2027-01-19",
    "time": "19:00",
    "doors": "18:00",
@@ -1159,6 +1159,16 @@
    "source": "skinny"
   },
   {
+   "venue": "The Basement",
+   "title": "Pink Triangle Single Release Show w/ Stray Nova",
+   "date": "2027-01-22",
+   "time": "18:30",
+   "doors": "18:00",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
+  },
+  {
    "venue": "Puckett's Nashville",
    "title": "The Hobbs Sisters",
    "date": "2027-01-22",
@@ -1198,16 +1208,6 @@
    "url": "https://skinnydennisnashville.com/calendar/",
    "tickets": "",
    "source": "skinny"
-  },
-  {
-   "venue": "The Basement",
-   "title": "Pink Triangle Single Release Show w/ Stray Nova",
-   "date": "2027-01-23",
-   "time": "18:30",
-   "doors": "18:00",
-   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
-   "tickets": "",
-   "source": "basement"
   },
   {
    "venue": "The End",
