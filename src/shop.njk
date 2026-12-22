@@ -2,9 +2,18 @@
 layout: base.njk
 title: Shop
 permalink: /shop/
+script: promo.js
 ---
 <h1>Shop</h1>
 <p class="lede">Merchandise and ways to support the show.</p>
+
+<section id="promo" class="promo" hidden aria-live="polite">
+  <p class="promo-kicker">Special offer</p>
+  <h2 id="promo-head"></h2>
+  <div class="promo-code"><code id="promo-code"></code><button type="button" id="promo-copy">Copy code</button></div>
+  <p id="promo-detail" class="promo-detail"></p>
+</section>
+<script type="application/json" id="promo-data">{{ promos | dump | replace("<", "\\u003c") | safe }}</script>
 
 {% if shop and shop.length %}
 <div class="fam-grid">

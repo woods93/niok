@@ -232,3 +232,33 @@ footer p { margin: 0.25rem 0; }
 .show-tix { flex: 0 0 auto; font-size: 0.85rem; border: 1px solid var(--gold); border-radius: 999px; padding: 0.1rem 0.7rem; text-decoration: none; }
 .shows-note { color: var(--muted); font-size: 0.85rem; margin-top: 2rem; }
 @media (max-width: 30rem) { .show-time { flex-basis: 4.2rem; } }
+
+/* Promo banner on the Shop page (shown only when the link carries a known ?code=) */
+.promo {
+  max-width: 34rem;
+  margin: 1.5rem auto;
+  padding: 1.25rem 1.25rem 1.1rem;
+  text-align: center;
+  background: var(--card);
+  border: 2px dashed var(--accent);
+  border-radius: 10px;
+}
+.promo[hidden] { display: none; }
+.promo-kicker { margin: 0; font-size: 0.8rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
+.promo h2 { margin: 0.35rem 0 0.9rem; padding: 0; border: 0; font-size: 1.5rem; }
+.promo-code { display: flex; gap: 0.6rem; justify-content: center; align-items: stretch; flex-wrap: wrap; }
+.promo-code code {
+  font: 700 1.6rem/1 ui-monospace, Menlo, Consolas, monospace;
+  letter-spacing: 0.08em;
+  padding: 0.6rem 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  user-select: all;
+}
+.promo-code button {
+  font: inherit; font-weight: 700; cursor: pointer;
+  padding: 0.6rem 1rem; border-radius: 6px; border: 0;
+  background: var(--accent); color: #fff;
+}
+.promo-code button:hover, .promo-code button:focus-visible { filter: brightness(1.1); }
+.promo-detail { margin: 0.9rem 0 0; color: var(--muted); font-size: 0.95rem; }
