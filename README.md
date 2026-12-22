@@ -69,3 +69,17 @@ npm install
 npm run update
 npm start
 ```
+
+## Promo codes and QR codes
+
+A link like `/shop/?code=LOLLIE10` shows a promo banner with a copy button on the Shop page. Only codes listed in `src/_data/promos.json` appear. To add a promo, add an entry there (code, headline, detail), and create the same code in Fourthwall under Promotions.
+
+Each promo also gets a short link, `/go/<code>/`, which forwards to the shop page. Extra tags on the link (like `?src=flyer`) are passed along. Print QR codes that point at the short link, so the destination can change later without reprinting.
+
+To make QR codes for every promo (needs `pip install segno`):
+
+```
+python3 scripts/qr.py https://theniok.com
+```
+
+Files land in `src/assets/qr/` as SVG (for print) and PNG, and are served from `/assets/qr/` after the next deploy.

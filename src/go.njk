@@ -1,0 +1,30 @@
+---
+pagination:
+  data: promos
+  size: 1
+  alias: code
+permalink: "/go/{{ code | lower }}/"
+eleventyExcludeFromCollections: true
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Taking you to the shop…</title>
+{% set target = ('/shop/' | url) + '?code=' + (code | upper) %}
+<meta http-equiv="refresh" content="0;url={{ target }}">
+<script>
+  // Keeps any extra tags on the link (like ?src=flyer) and forwards them to the shop page.
+  (function () {
+    var q = new URLSearchParams(location.search);
+    q.set('code', {{ (code | upper) | dump | safe }});
+    location.replace({{ ('/shop/' | url) | dump | safe }} + '?' + q.toString());
+  })();
+</script>
+</head>
+<body>
+<p>Taking you to the shop… <a href="{{ target }}">Tap here if nothing happens.</a></p>
+</body>
+</html>
