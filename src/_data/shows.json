@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-22T18:04:19.598Z",
+ "updatedAt": "2026-12-23T17:54:05.687Z",
  "venues": [
   {
    "id": "basement",
    "name": "The Basement",
    "url": "https://www.thebasementnashville.com/basement-east/calendar/",
    "ok": true,
-   "count": 73,
+   "count": 72,
    "error": "",
    "stale": false
   },
@@ -15,7 +15,7 @@
    "name": "Joelton Hardware",
    "url": "https://www.joeltonhardware.com/events",
    "ok": true,
-   "count": 16,
+   "count": 14,
    "error": "",
    "stale": false
   },
@@ -24,7 +24,7 @@
    "name": "The End",
    "url": "https://endnashville.com/events/",
    "ok": true,
-   "count": 29,
+   "count": 28,
    "error": "",
    "stale": false
   },
@@ -34,7 +34,7 @@
    "url": "https://the5spotnashville.com/",
    "ok": false,
    "count": 0,
-   "error": "fetch failed",
+   "error": "reader returned no upcoming shows",
    "stale": false
   },
   {
@@ -42,7 +42,7 @@
    "name": "Skinny Dennis",
    "url": "https://skinnydennisnashville.com/calendar/",
    "ok": true,
-   "count": 60,
+   "count": 59,
    "error": "",
    "stale": false
   },
@@ -51,75 +51,12 @@
    "name": "Puckett's Nashville",
    "url": "https://www.puckettsrestaurant.com/nashville/music",
    "ok": true,
-   "count": 57,
+   "count": 56,
    "error": "",
    "stale": false
   }
  ],
  "shows": [
-  {
-   "venue": "Joelton Hardware",
-   "title": "TRIO CLAVE (Carco Clave’s Jazz Band)",
-   "date": "2026-12-22",
-   "time": "17:00",
-   "endTime": "19:00",
-   "doors": "",
-   "url": "https://www.joeltonhardware.com/events/3n6d38rfnhzpbs3",
-   "tickets": "",
-   "source": "joelton"
-  },
-  {
-   "venue": "Skinny Dennis",
-   "title": "POP A TOP TUESDAY FT. TIMBO",
-   "date": "2026-12-22",
-   "time": "17:00",
-   "doors": "",
-   "url": "https://skinnydennisnashville.com/calendar/",
-   "tickets": "",
-   "source": "skinny"
-  },
-  {
-   "venue": "Puckett's Nashville",
-   "title": "Ivey Campbell",
-   "date": "2026-12-22",
-   "time": "19:00",
-   "endTime": "20:30",
-   "doors": "",
-   "url": "https://www.puckettsrestaurant.com/nashville/music/ivey-campbell-122226",
-   "tickets": "",
-   "source": "puckett-nashville"
-  },
-  {
-   "venue": "The Basement",
-   "title": "New Faces Night feat. Missing Pieces, Alex Bergan, Connor Christian, Justin Bowman, Mike Sands, and Valerie Neal",
-   "date": "2026-12-22",
-   "time": "19:00",
-   "doors": "18:30",
-   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
-   "tickets": "",
-   "source": "basement"
-  },
-  {
-   "venue": "Joelton Hardware",
-   "title": "NANCY MARSHALL (variety)",
-   "date": "2026-12-22",
-   "time": "19:30",
-   "endTime": "21:00",
-   "doors": "",
-   "url": "https://www.joeltonhardware.com/events/nancy-marshall-variety",
-   "tickets": "",
-   "source": "joelton"
-  },
-  {
-   "venue": "The End",
-   "title": "Little Honda w/Darling & Flawless – All Ages",
-   "date": "2026-12-22",
-   "time": "20:00",
-   "doors": "19:00",
-   "url": "https://endnashville.com/event/little-honda-w-darling-flawless-all-ages/the-end/",
-   "tickets": "https://www.etix.com/ticket/p/50826997/little-honda-wdarling-flawless-all-ages-nashville-the-end?partner_id=100",
-   "source": "end"
-  },
   {
    "venue": "Joelton Hardware",
    "title": "Neighborly Christmas Caroling! Come join the sing-a-long. All ages. All skill levels.",
@@ -303,12 +240,12 @@
   },
   {
    "venue": "Puckett's Nashville",
-   "title": "Sam Cary",
+   "title": "Rhonda Funk",
    "date": "2026-12-28",
    "time": "19:00",
    "endTime": "20:30",
    "doors": "",
-   "url": "https://www.puckettsrestaurant.com/nashville/music/sam-cary-122826",
+   "url": "https://www.puckettsrestaurant.com/nashville/music/rhonda-funk-122826",
    "tickets": "",
    "source": "puckett-nashville"
   },
