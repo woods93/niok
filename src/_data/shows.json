@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T17:54:05.687Z",
+ "updatedAt": "2026-12-24T17:48:55.926Z",
  "venues": [
   {
    "id": "basement",
@@ -15,7 +15,7 @@
    "name": "Joelton Hardware",
    "url": "https://www.joeltonhardware.com/events",
    "ok": true,
-   "count": 14,
+   "count": 12,
    "error": "",
    "stale": false
   },
@@ -34,7 +34,7 @@
    "url": "https://the5spotnashville.com/",
    "ok": false,
    "count": 0,
-   "error": "reader returned no upcoming shows",
+   "error": "fetch failed",
    "stale": false
   },
   {
@@ -51,55 +51,12 @@
    "name": "Puckett's Nashville",
    "url": "https://www.puckettsrestaurant.com/nashville/music",
    "ok": true,
-   "count": 56,
+   "count": 55,
    "error": "",
    "stale": false
   }
  ],
  "shows": [
-  {
-   "venue": "Joelton Hardware",
-   "title": "Neighborly Christmas Caroling! Come join the sing-a-long. All ages. All skill levels.",
-   "date": "2026-12-23",
-   "time": "17:00",
-   "endTime": "18:30",
-   "doors": "",
-   "url": "https://www.joeltonhardware.com/events/8na2frecg2x7xjy-mc9e6-nsfk5-tztpa",
-   "tickets": "",
-   "source": "joelton"
-  },
-  {
-   "venue": "Puckett's Nashville",
-   "title": "Douglas Riley",
-   "date": "2026-12-23",
-   "time": "19:00",
-   "endTime": "20:30",
-   "doors": "",
-   "url": "https://www.puckettsrestaurant.com/nashville/music/douglas-riley-122326",
-   "tickets": "",
-   "source": "puckett-nashville"
-  },
-  {
-   "venue": "Joelton Hardware",
-   "title": "Cancelled BARRY SULKIN (instrumentals)",
-   "date": "2026-12-23",
-   "time": "19:30",
-   "endTime": "21:00",
-   "doors": "",
-   "url": "https://www.joeltonhardware.com/events/barry-sulkin-instrumentals",
-   "tickets": "",
-   "source": "joelton"
-  },
-  {
-   "venue": "Skinny Dennis",
-   "title": "SWEET MEGG & EDDIE SLIDE'S SWINGING CHRISTMAS",
-   "date": "2026-12-23",
-   "time": "20:00",
-   "doors": "",
-   "url": "https://skinnydennisnashville.com/calendar/",
-   "tickets": "",
-   "source": "skinny"
-  },
   {
    "venue": "Joelton Hardware",
    "title": "CLOSED on Christmas Eve!",
@@ -2412,6 +2369,16 @@
    "title": "BEGINNER TWO STEP LESSON WITH ZG SMITH",
    "date": "2027-03-07",
    "time": "20:00",
+   "doors": "",
+   "url": "https://skinnydennisnashville.com/calendar/",
+   "tickets": "",
+   "source": "skinny"
+  },
+  {
+   "venue": "Skinny Dennis",
+   "title": "COORS COUNTRY BANQUET WITH GOWA GIBBS & THE COUNTRY BANQUET BAND",
+   "date": "2027-03-09",
+   "time": "21:00",
    "doors": "",
    "url": "https://skinnydennisnashville.com/calendar/",
    "tickets": "",
