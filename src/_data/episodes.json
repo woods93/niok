@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T17:48:53.185Z",
+ "updatedAt": "2026-12-26T16:57:24.362Z",
  "channelUrl": "https://www.youtube.com/@NashvilleIOnceKnew",
  "links": [
   {
@@ -12,6 +12,14 @@
   }
  ],
  "videos": [
+  {
+   "id": "Tki-47KVWgA",
+   "title": "Diggin’ Up Bones: Signing Randy Travis| Bob Saporiti, Part 1",
+   "url": "https://www.youtube.com/watch?v=Tki-47KVWgA",
+   "published": "2026-12-26T02:46:28.000Z",
+   "description": "**Diggin’ Up Bones | The Bob Saporiti Interview – Part 1** We DO NOT really have paid sponsors (disclaimer) these are prototypes only. On this episode of *Laurie Webb’s Nashville I Once Knew*, we sit down with former Warner Bros. Records executive Bob…",
+   "thumb": "https://i.ytimg.com/vi/Tki-47KVWgA/hqdefault.jpg"
+  },
   {
    "id": "--0mShxCxZc",
    "title": "NIOK Holiday Greeting",
@@ -123,14 +131,6 @@
    "published": "2026-09-03T08:00:23.000Z",
    "description": "In this episode of Laurie Webb's Nashville I Once Knew, Steve Woods & I sit down with producer, music artist Paula Montondo, for stories from a Nashville music scene that few people ever got to see. 🎧 Watch More Episodes: Laurie Webb’s Nashville I Once Knew…",
    "thumb": "https://i.ytimg.com/vi/cHsyuVxQmiY/hqdefault.jpg"
-  },
-  {
-   "id": "Tl3gEtnmtIs",
-   "title": "She Painted Her Rare Clear Vistalite Ludwig Drums Black #nashvillemusicscene",
-   "url": "https://www.youtube.com/watch?v=Tl3gEtnmtIs",
-   "published": "2026-09-02T08:00:13.000Z",
-   "description": "Paula Montondo In this episode of Laurie Webb's Nashville I Once Knew, Steve Woods & I sit down with producer and music artist Paula Montondo, stories from a Nashville music scene that few people ever got to see. 🎧 Watch More Episodes: Laurie Webb’s…",
-   "thumb": "https://i.ytimg.com/vi/Tl3gEtnmtIs/hqdefault.jpg"
   }
  ],
  "podcast": []
