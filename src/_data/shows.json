@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-26T16:57:31.363Z",
+ "updatedAt": "2026-12-27T17:28:57.042Z",
  "venues": [
   {
    "id": "basement",
    "name": "The Basement",
    "url": "https://www.thebasementnashville.com/basement-east/calendar/",
    "ok": true,
-   "count": 74,
+   "count": 75,
    "error": "",
    "stale": false
   },
@@ -15,7 +15,7 @@
    "name": "Joelton Hardware",
    "url": "https://www.joeltonhardware.com/events",
    "ok": true,
-   "count": 17,
+   "count": 32,
    "error": "",
    "stale": false
   },
@@ -24,7 +24,7 @@
    "name": "The End",
    "url": "https://endnashville.com/events/",
    "ok": true,
-   "count": 29,
+   "count": 30,
    "error": "",
    "stale": false
   },
@@ -51,55 +51,12 @@
    "name": "Puckett's Nashville",
    "url": "https://www.puckettsrestaurant.com/nashville/music",
    "ok": true,
-   "count": 55,
+   "count": 54,
    "error": "",
    "stale": false
   }
  ],
  "shows": [
-  {
-   "venue": "Skinny Dennis",
-   "title": "PICKERS VODKA HAPPIEST OF HAPPY HOURS FT. SANTA'S ICE COLD PICKERS",
-   "date": "2026-12-26",
-   "time": "15:00",
-   "doors": "",
-   "url": "https://skinnydennisnashville.com/calendar/",
-   "tickets": "",
-   "source": "skinny"
-  },
-  {
-   "venue": "Joelton Hardware",
-   "title": "MIRANDA LOUISE BLUES BAND",
-   "date": "2026-12-26",
-   "time": "17:30",
-   "endTime": "19:00",
-   "doors": "",
-   "url": "https://www.joeltonhardware.com/events/kyle-rullmann-3k9eg-9f86p",
-   "tickets": "",
-   "source": "joelton"
-  },
-  {
-   "venue": "Joelton Hardware",
-   "title": "DILLON VANCE & THE SHINBONE ALLEY CATS (rockabilly, country)",
-   "date": "2026-12-26",
-   "time": "20:00",
-   "endTime": "22:00",
-   "doors": "",
-   "url": "https://www.joeltonhardware.com/events/dillon-vance-the-shinbone-alley-cats-1",
-   "tickets": "",
-   "source": "joelton"
-  },
-  {
-   "venue": "Puckett's Nashville",
-   "title": "Eastern Dreamers",
-   "date": "2026-12-26",
-   "time": "20:00",
-   "endTime": "21:30",
-   "doors": "",
-   "url": "https://www.puckettsrestaurant.com/nashville/music/eastern-dreamers-122626",
-   "tickets": "",
-   "source": "puckett-nashville"
-  },
   {
    "venue": "Joelton Hardware",
    "title": "SUNDAY BRUNCH with music by THE HOMEMADE JAM BAND!",
@@ -440,6 +397,17 @@
   },
   {
    "venue": "Joelton Hardware",
+   "title": "La la la la Ladies Night Karaoke",
+   "date": "2027-01-03",
+   "time": "16:00",
+   "endTime": "20:00",
+   "doors": "",
+   "url": "https://www.joeltonhardware.com/events/tim-jones-friends-wb9bf-5d53e-la4p2",
+   "tickets": "",
+   "source": "joelton"
+  },
+  {
+   "venue": "Joelton Hardware",
    "title": "Farmacy Kitchen & Stage closed on Mondays!",
    "date": "2027-01-04",
    "time": "00:01",
@@ -482,6 +450,17 @@
    "source": "joelton"
   },
   {
+   "venue": "Joelton Hardware",
+   "title": "BLUEGRASS TUESDAYS with TIM GRAVES & THE FARMHANDS",
+   "date": "2027-01-05",
+   "time": "19:00",
+   "endTime": "21:00",
+   "doors": "",
+   "url": "https://www.joeltonhardware.com/events/3ne74ltaz8pgkkb",
+   "tickets": "",
+   "source": "joelton"
+  },
+  {
    "venue": "Puckett's Nashville",
    "title": "Brad Morgan",
    "date": "2027-01-05",
@@ -511,6 +490,17 @@
    "url": "https://skinnydennisnashville.com/calendar/",
    "tickets": "",
    "source": "skinny"
+  },
+  {
+   "venue": "Joelton Hardware",
+   "title": "GENE DUNLAP w/JONELL MOSSER & zBand",
+   "date": "2027-01-06",
+   "time": "17:00",
+   "endTime": "19:00",
+   "doors": "",
+   "url": "https://www.joeltonhardware.com/events/8na2frecg2x7xjy-9rkca",
+   "tickets": "",
+   "source": "joelton"
   },
   {
    "venue": "Skinny Dennis",
@@ -708,6 +698,17 @@
    "source": "skinny"
   },
   {
+   "venue": "Joelton Hardware",
+   "title": "La la la la Ladies Night Karaoke",
+   "date": "2027-01-10",
+   "time": "16:00",
+   "endTime": "20:00",
+   "doors": "",
+   "url": "https://www.joeltonhardware.com/events/tim-jones-friends-wb9bf-5d53e-lfa7h",
+   "tickets": "",
+   "source": "joelton"
+  },
+  {
    "venue": "Puckett's Nashville",
    "title": "Matt Marinchick",
    "date": "2027-01-11",
@@ -737,6 +738,17 @@
    "url": "https://endnashville.com/event/fieldtrip-w-jerseybird-whispellia-18/the-end/",
    "tickets": "https://www.etix.com/ticket/p/31980579/fieldtrip-wjerseybird-whispellia-18-nashville-the-end?partner_id=100",
    "source": "end"
+  },
+  {
+   "venue": "Joelton Hardware",
+   "title": "TRIO CLAVE (Carco Clave’s Jazz Band)",
+   "date": "2027-01-12",
+   "time": "17:00",
+   "endTime": "19:00",
+   "doors": "",
+   "url": "https://www.joeltonhardware.com/events/3n6d38rfnhzpbs3-j2yxd-b4z8t",
+   "tickets": "",
+   "source": "joelton"
   },
   {
    "venue": "Puckett's Nashville",
@@ -780,6 +792,17 @@
    "source": "skinny"
   },
   {
+   "venue": "Joelton Hardware",
+   "title": "GENE DUNLAP w/JONELL MOSSER & zBand",
+   "date": "2027-01-13",
+   "time": "17:00",
+   "endTime": "19:00",
+   "doors": "",
+   "url": "https://www.joeltonhardware.com/events/8na2frecg2x7xjy-9rkca-6lwzk",
+   "tickets": "",
+   "source": "joelton"
+  },
+  {
    "venue": "Puckett's Nashville",
    "title": "Austin Gray",
    "date": "2027-01-13",
@@ -799,6 +822,17 @@
    "url": "https://endnashville.com/event/jacob-loren-w-gene-swarm-frenkeo-carousel-yomchi-blissful-idiot-dj-berkey-18/the-end/",
    "tickets": "https://www.etix.com/ticket/p/57019117/jacob-loren-wgene-swarmfrenkeocarouselyomchiblissful-idiot-dj-berkey-18-nashville-the-end?partner_id=100",
    "source": "end"
+  },
+  {
+   "venue": "Joelton Hardware",
+   "title": "EARL ERB TRIO",
+   "date": "2027-01-14",
+   "time": "17:00",
+   "endTime": "19:00",
+   "doors": "",
+   "url": "https://www.joeltonhardware.com/events/earl-erb-trio-1-fnc5c-kdngy-8952j-np2ep-xncyk-8j5kl-dg2ar-4tlbz-ec2gr-ws492-24wxc-xrnh8-ap2r9-5mc7l-ct72n-et3tn-flc2p-lrsp4-yyybf-kj6eh-lrpx7-6arcr-atr63-7x5xa-wles8-89ytb-b3wz3-wcz87",
+   "tickets": "",
+   "source": "joelton"
   },
   {
    "venue": "Puckett's Nashville",
@@ -934,6 +968,17 @@
    "source": "skinny"
   },
   {
+   "venue": "Joelton Hardware",
+   "title": "La la la la Ladies Night Karaoke",
+   "date": "2027-01-17",
+   "time": "16:00",
+   "endTime": "20:00",
+   "doors": "",
+   "url": "https://www.joeltonhardware.com/events/tim-jones-friends-wb9bf-5d53e-lfa7h-at6t3",
+   "tickets": "",
+   "source": "joelton"
+  },
+  {
    "venue": "The Basement East",
    "title": "NEW DATE! Dan Deacon w/ Terror Pigeon",
    "date": "2027-01-17",
@@ -963,6 +1008,28 @@
    "url": "https://www.thebasementnashville.com/basement-east/calendar/",
    "tickets": "",
    "source": "basement"
+  },
+  {
+   "venue": "Joelton Hardware",
+   "title": "TRIO CLAVE (Carco Clave’s Jazz Band)",
+   "date": "2027-01-19",
+   "time": "17:00",
+   "endTime": "19:00",
+   "doors": "",
+   "url": "https://www.joeltonhardware.com/events/3n6d38rfnhzpbs3-j2yxd-b4z8t-8ab5l",
+   "tickets": "",
+   "source": "joelton"
+  },
+  {
+   "venue": "Joelton Hardware",
+   "title": "BLUEGRASS TUESDAYS with TIM GRAVES & THE FARMHANDS",
+   "date": "2027-01-19",
+   "time": "19:00",
+   "endTime": "21:00",
+   "doors": "",
+   "url": "https://www.joeltonhardware.com/events/3ne74ltaz8pgkkb-5da86",
+   "tickets": "",
+   "source": "joelton"
   },
   {
    "venue": "Puckett's Nashville",
@@ -1006,6 +1073,17 @@
    "source": "skinny"
   },
   {
+   "venue": "Joelton Hardware",
+   "title": "GENE DUNLAP w/JONELL MOSSER & zBand",
+   "date": "2027-01-20",
+   "time": "17:00",
+   "endTime": "19:00",
+   "doors": "",
+   "url": "https://www.joeltonhardware.com/events/8na2frecg2x7xjy-9rkca-6lwzk-xecct",
+   "tickets": "",
+   "source": "joelton"
+  },
+  {
    "venue": "Skinny Dennis",
    "title": "JOSHUA HEDLEY'S WESTERN WEDNESDAY",
    "date": "2027-01-20",
@@ -1045,6 +1123,17 @@
    "url": "https://endnashville.com/event/riley-lauren-w-cadence-cohen-daire-mcleod-18/the-end/",
    "tickets": "https://www.etix.com/ticket/p/47374626/riley-lauren-wcadence-cohen-daire-mcleod-18-nashville-the-end?partner_id=100",
    "source": "end"
+  },
+  {
+   "venue": "Joelton Hardware",
+   "title": "EARL ERB TRIO",
+   "date": "2027-01-21",
+   "time": "17:00",
+   "endTime": "19:00",
+   "doors": "",
+   "url": "https://www.joeltonhardware.com/events/earl-erb-trio-1-fnc5c-kdngy-8952j-np2ep-xncyk-8j5kl-dg2ar-4tlbz-ec2gr-ws492-24wxc-xrnh8-ap2r9-5mc7l-ct72n-et3tn-flc2p-lrsp4-yyybf-kj6eh-lrpx7-6arcr-atr63-7x5xa-wles8-89ytb-b3wz3-wcz87-y3p62",
+   "tickets": "",
+   "source": "joelton"
   },
   {
    "venue": "The Basement",
@@ -1190,6 +1279,17 @@
    "source": "skinny"
   },
   {
+   "venue": "Joelton Hardware",
+   "title": "La la la la Ladies Night Karaoke",
+   "date": "2027-01-24",
+   "time": "16:00",
+   "endTime": "20:00",
+   "doors": "",
+   "url": "https://www.joeltonhardware.com/events/tim-jones-friends-wb9bf-5d53e-lfa7h-at6t3-4hbj8",
+   "tickets": "",
+   "source": "joelton"
+  },
+  {
    "venue": "Puckett's Nashville",
    "title": "Maura Streppa",
    "date": "2027-01-25",
@@ -1199,6 +1299,17 @@
    "url": "https://www.puckettsrestaurant.com/nashville/music/maura-streppa-12527",
    "tickets": "",
    "source": "puckett-nashville"
+  },
+  {
+   "venue": "Joelton Hardware",
+   "title": "TRIO CLAVE (Carco Clave’s Jazz Band)",
+   "date": "2027-01-26",
+   "time": "17:00",
+   "endTime": "19:00",
+   "doors": "",
+   "url": "https://www.joeltonhardware.com/events/3n6d38rfnhzpbs3-j2yxd-b4z8t-8ab5l-ejset",
+   "tickets": "",
+   "source": "joelton"
   },
   {
    "venue": "Puckett's Nashville",
@@ -1242,6 +1353,17 @@
    "source": "skinny"
   },
   {
+   "venue": "Joelton Hardware",
+   "title": "GENE DUNLAP w/JONELL MOSSER & zBand",
+   "date": "2027-01-27",
+   "time": "17:00",
+   "endTime": "19:00",
+   "doors": "",
+   "url": "https://www.joeltonhardware.com/events/8na2frecg2x7xjy-9rkca-6lwzk-xecct-df7wr",
+   "tickets": "",
+   "source": "joelton"
+  },
+  {
    "venue": "Puckett's Nashville",
    "title": "Brittany Bishop",
    "date": "2027-01-27",
@@ -1261,6 +1383,17 @@
    "url": "https://endnashville.com/event/elyse-jewel-w-live-garland-dean-morino-18/the-end/",
    "tickets": "https://www.etix.com/ticket/p/47684829/elyse-jewel-wlive-garland-dean-morino-18-nashville-the-end?partner_id=100",
    "source": "end"
+  },
+  {
+   "venue": "Joelton Hardware",
+   "title": "EARL ERB TRIO",
+   "date": "2027-01-28",
+   "time": "17:00",
+   "endTime": "19:00",
+   "doors": "",
+   "url": "https://www.joeltonhardware.com/events/earl-erb-trio-1-fnc5c-kdngy-8952j-np2ep-xncyk-8j5kl-dg2ar-4tlbz-ec2gr-ws492-24wxc-xrnh8-ap2r9-5mc7l-ct72n-et3tn-flc2p-lrsp4-yyybf-kj6eh-lrpx7-6arcr-atr63-7x5xa-wles8-89ytb-b3wz3-wcz87-y3p62-ta5bx",
+   "tickets": "",
+   "source": "joelton"
   },
   {
    "venue": "The Basement",
@@ -1424,6 +1557,17 @@
    "url": "https://skinnydennisnashville.com/calendar/",
    "tickets": "",
    "source": "skinny"
+  },
+  {
+   "venue": "Joelton Hardware",
+   "title": "La la la la Ladies Night Karaoke",
+   "date": "2027-01-31",
+   "time": "16:00",
+   "endTime": "20:00",
+   "doors": "",
+   "url": "https://www.joeltonhardware.com/events/tim-jones-friends-wb9bf-5d53e-lfa7h-at6t3-4hbj8-7ka68",
+   "tickets": "",
+   "source": "joelton"
   },
   {
    "venue": "The Basement",
@@ -2450,6 +2594,16 @@
    "source": "basement"
   },
   {
+   "venue": "The Basement East",
+   "title": "James Marriott",
+   "date": "2027-03-11",
+   "time": "19:30",
+   "doors": "18:30",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
+  },
+  {
    "venue": "Skinny Dennis",
    "title": "ROCK NITE",
    "date": "2027-03-11",
@@ -2458,6 +2612,26 @@
    "url": "https://skinnydennisnashville.com/calendar/",
    "tickets": "",
    "source": "skinny"
+  },
+  {
+   "venue": "Skinny Dennis",
+   "title": "BUSCH & BARDSTOWN & BRUISERS HAPPY HOUR",
+   "date": "2027-03-12",
+   "time": "16:00",
+   "doors": "",
+   "url": "https://skinnydennisnashville.com/calendar/",
+   "tickets": "",
+   "source": "skinny"
+  },
+  {
+   "venue": "The End",
+   "title": "Asiris – All Ages",
+   "date": "2027-03-12",
+   "time": "20:00",
+   "doors": "19:00",
+   "url": "https://endnashville.com/event/asiris-all-ages/the-end/",
+   "tickets": "https://www.etix.com/ticket/p/54201997/asiris-all-ages-nashville-the-end?partner_id=100",
+   "source": "end"
   }
  ]
 }
