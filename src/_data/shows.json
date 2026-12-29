@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-27T17:28:57.042Z",
+ "updatedAt": "2026-12-29T18:55:00.256Z",
  "venues": [
   {
    "id": "basement",
    "name": "The Basement",
    "url": "https://www.thebasementnashville.com/basement-east/calendar/",
    "ok": true,
-   "count": 75,
+   "count": 87,
    "error": "",
    "stale": false
   },
@@ -15,7 +15,7 @@
    "name": "Joelton Hardware",
    "url": "https://www.joeltonhardware.com/events",
    "ok": true,
-   "count": 32,
+   "count": 45,
    "error": "",
    "stale": false
   },
@@ -24,7 +24,7 @@
    "name": "The End",
    "url": "https://endnashville.com/events/",
    "ok": true,
-   "count": 30,
+   "count": 29,
    "error": "",
    "stale": false
   },
@@ -51,96 +51,12 @@
    "name": "Puckett's Nashville",
    "url": "https://www.puckettsrestaurant.com/nashville/music",
    "ok": true,
-   "count": 54,
+   "count": 53,
    "error": "",
    "stale": false
   }
  ],
  "shows": [
-  {
-   "venue": "Joelton Hardware",
-   "title": "SUNDAY BRUNCH with music by THE HOMEMADE JAM BAND!",
-   "date": "2026-12-27",
-   "time": "11:00",
-   "endTime": "14:00",
-   "doors": "",
-   "url": "https://www.joeltonhardware.com/events/sunday-brunch-with-music-by-the-brunch-boyz-2-a9spn-jlgb6-6tlzj-kn6fs-hphwc-pt8nt-g6yyb-ehsfw-8wf7b",
-   "tickets": "",
-   "source": "joelton"
-  },
-  {
-   "venue": "Skinny Dennis",
-   "title": "DIME AT A TIME VINTAGE MARKET",
-   "date": "2026-12-27",
-   "time": "12:00",
-   "doors": "",
-   "url": "https://skinnydennisnashville.com/calendar/",
-   "tickets": "",
-   "source": "skinny"
-  },
-  {
-   "venue": "Joelton Hardware",
-   "title": "La la la la Ladies Night Karaoke",
-   "date": "2026-12-27",
-   "time": "16:00",
-   "endTime": "20:00",
-   "doors": "",
-   "url": "https://www.joeltonhardware.com/events/tim-jones-friends-wb9bf-5d53e-mze8x-fc6ea",
-   "tickets": "",
-   "source": "joelton"
-  },
-  {
-   "venue": "Joelton Hardware",
-   "title": "Farmacy Kitchen & Stage closed on Mondays!",
-   "date": "2026-12-28",
-   "time": "00:01",
-   "endTime": "23:00",
-   "doors": "",
-   "url": "https://www.joeltonhardware.com/events/farmacy-kitchen-stage-closed-on-mondays-rgr4k-jdy28-twnj5-43ptr-yhmx7-7rjd9-7labd-eksa8",
-   "tickets": "",
-   "source": "joelton"
-  },
-  {
-   "venue": "The Basement",
-   "title": "Grimey&rsquo;s Birthday Hang w/ Daddy (Will Kimbrough, Tommy Womack, David Jacques, Phil Madeira and Brad Pemberton)",
-   "date": "2026-12-28",
-   "time": "18:00",
-   "doors": "17:30",
-   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
-   "tickets": "",
-   "source": "basement"
-  },
-  {
-   "venue": "Puckett's Nashville",
-   "title": "Rhonda Funk",
-   "date": "2026-12-28",
-   "time": "19:00",
-   "endTime": "20:30",
-   "doors": "",
-   "url": "https://www.puckettsrestaurant.com/nashville/music/rhonda-funk-122826",
-   "tickets": "",
-   "source": "puckett-nashville"
-  },
-  {
-   "venue": "Skinny Dennis",
-   "title": "CHRIS CASELLO COMBO",
-   "date": "2026-12-28",
-   "time": "21:00",
-   "doors": "",
-   "url": "https://skinnydennisnashville.com/calendar/",
-   "tickets": "",
-   "source": "skinny"
-  },
-  {
-   "venue": "The End",
-   "title": "1st Gen Presents Jingle Gen feat. Zeus, Drdx, Bdub, Monk, Link In & DJ B-Mo -18+",
-   "date": "2026-12-28",
-   "time": "21:00",
-   "doors": "",
-   "url": "https://endnashville.com/event/1st-gen-presents-jingle-gen-feat-zeus-drdx-bdub-monk-link-in-dj-b-mo-18/the-end/",
-   "tickets": "https://www.etix.com/ticket/p/53082355/1st-gen-presents-jingle-gen-featzeusdrdxbdubmonklink-in-dj-bmo-18-nashville-the-end?partner_id=100",
-   "source": "end"
-  },
   {
    "venue": "Joelton Hardware",
    "title": "TRIO CLAVE (Carco Clave’s Jazz Band)",
@@ -172,16 +88,6 @@
    "url": "https://www.puckettsrestaurant.com/nashville/music/kennedy-scott-122926",
    "tickets": "",
    "source": "puckett-nashville"
-  },
-  {
-   "venue": "The Basement",
-   "title": "New Faces Night feat.",
-   "date": "2026-12-29",
-   "time": "19:00",
-   "doors": "18:30",
-   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
-   "tickets": "",
-   "source": "basement"
   },
   {
    "venue": "Joelton Hardware",
@@ -365,12 +271,12 @@
   },
   {
    "venue": "Puckett's Nashville",
-   "title": "EverAmarillo",
+   "title": "Cade Botts & Lawnmower Bluegrass Band",
    "date": "2027-01-02",
    "time": "20:00",
    "endTime": "21:30",
    "doors": "",
-   "url": "https://www.puckettsrestaurant.com/nashville/music/everamarillo-1227",
+   "url": "https://www.puckettsrestaurant.com/nashville/music/cade-botts-and-lawnmower-bluegrass-band-1227",
    "tickets": "",
    "source": "puckett-nashville"
   },
@@ -472,6 +378,16 @@
    "source": "puckett-nashville"
   },
   {
+   "venue": "The Basement",
+   "title": "New Faces Night feat. Chase Bilyeu, Nate Mitchell, Mary McGuinness, Chris Greiner, Ari Pappalardo, Sweet Tea Pedigree, & Penrose",
+   "date": "2027-01-05",
+   "time": "19:00",
+   "doors": "18:30",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
+  },
+  {
    "venue": "The End",
    "title": "Weston Slutz w/Andrew Kai, Evan Saukam & DJ Jonawuey – 18+",
    "date": "2027-01-05",
@@ -524,6 +440,17 @@
    "source": "puckett-nashville"
   },
   {
+   "venue": "Joelton Hardware",
+   "title": "NICK BLACK (Americana)",
+   "date": "2027-01-06",
+   "time": "19:30",
+   "endTime": "21:00",
+   "doors": "",
+   "url": "https://www.joeltonhardware.com/events/nick-black-americana",
+   "tickets": "",
+   "source": "joelton"
+  },
+  {
    "venue": "The End",
    "title": "Dead Before Impact w/Threnodian & Nocturnal Pulse – 18+",
    "date": "2027-01-06",
@@ -556,6 +483,17 @@
    "source": "puckett-nashville"
   },
   {
+   "venue": "Joelton Hardware",
+   "title": "GOOD NEWS OPEN MIC!",
+   "date": "2027-01-07",
+   "time": "19:30",
+   "endTime": "21:00",
+   "doors": "",
+   "url": "https://www.joeltonhardware.com/events/good-news-open-mic-5-yyxzn",
+   "tickets": "",
+   "source": "joelton"
+  },
+  {
    "venue": "The Basement East",
    "title": "Poison the Well w/ Rosasharin, xSeraphx, and Circuit Circuit",
    "date": "2027-01-07",
@@ -586,6 +524,17 @@
    "source": "skinny"
   },
   {
+   "venue": "Joelton Hardware",
+   "title": "HAPPY HOUR BAND (Variety)",
+   "date": "2027-01-08",
+   "time": "16:00",
+   "endTime": "19:00",
+   "doors": "",
+   "url": "https://www.joeltonhardware.com/events/happy-hour-band-variety-3z88h-9756p-5smln-r7eha-awtpz-xfp9c-tn9wj",
+   "tickets": "",
+   "source": "joelton"
+  },
+  {
    "venue": "Skinny Dennis",
    "title": "BUSCH & THE BRUISERS HAPPY HOUR: WILD BILL & THE BRUISERS",
    "date": "2027-01-08",
@@ -594,6 +543,17 @@
    "url": "https://skinnydennisnashville.com/calendar/",
    "tickets": "",
    "source": "skinny"
+  },
+  {
+   "venue": "Joelton Hardware",
+   "title": "AARON VANCE (country)",
+   "date": "2027-01-08",
+   "time": "19:30",
+   "endTime": "22:00",
+   "doors": "",
+   "url": "https://www.joeltonhardware.com/events/aaron-vance-1-fzy4l-93xgj",
+   "tickets": "",
+   "source": "joelton"
   },
   {
    "venue": "Puckett's Nashville",
@@ -608,12 +568,12 @@
   },
   {
    "venue": "The End",
-   "title": "Eley – 18+",
+   "title": "Eley w/ Cam Becker & Rudey- 18+",
    "date": "2027-01-08",
    "time": "20:00",
    "doors": "19:00",
-   "url": "https://endnashville.com/event/eley-18/the-end/",
-   "tickets": "https://www.etix.com/ticket/p/31401129/eley-18-nashville-the-end?partner_id=100",
+   "url": "https://endnashville.com/event/eley-w-cam-becker-rudey-18/the-end/",
+   "tickets": "https://www.etix.com/ticket/p/31401129/eley-wcam-becker-rudey18-nashville-the-end?partner_id=100",
    "source": "end"
   },
   {
@@ -657,6 +617,17 @@
    "source": "basement"
   },
   {
+   "venue": "Joelton Hardware",
+   "title": "OF A FEATHER (southern rock/country/americana)",
+   "date": "2027-01-09",
+   "time": "19:30",
+   "endTime": "21:30",
+   "doors": "",
+   "url": "https://www.joeltonhardware.com/events/of-a-feather-southern-rockcountryamericana",
+   "tickets": "",
+   "source": "joelton"
+  },
+  {
    "venue": "Puckett's Nashville",
    "title": "Highway94",
    "date": "2027-01-09",
@@ -688,6 +659,17 @@
    "source": "end"
   },
   {
+   "venue": "Joelton Hardware",
+   "title": "SUNDAY BRUNCH! with THE BRUNCH BOYZ!",
+   "date": "2027-01-10",
+   "time": "11:00",
+   "endTime": "14:00",
+   "doors": "",
+   "url": "https://www.joeltonhardware.com/events/sunday-brunch-with-music-by-the-brunch-boyz-2-b4dx3",
+   "tickets": "",
+   "source": "joelton"
+  },
+  {
    "venue": "Skinny Dennis",
    "title": "DIME AT A TIME VINTAGE MARKET",
    "date": "2027-01-10",
@@ -699,12 +681,34 @@
   },
   {
    "venue": "Joelton Hardware",
+   "title": "PRIVATE Christmas Party 2-5 pm",
+   "date": "2027-01-10",
+   "time": "14:00",
+   "endTime": "17:00",
+   "doors": "",
+   "url": "https://www.joeltonhardware.com/events/private-christmas-party-2-5-pm",
+   "tickets": "",
+   "source": "joelton"
+  },
+  {
+   "venue": "Joelton Hardware",
    "title": "La la la la Ladies Night Karaoke",
    "date": "2027-01-10",
    "time": "16:00",
    "endTime": "20:00",
    "doors": "",
    "url": "https://www.joeltonhardware.com/events/tim-jones-friends-wb9bf-5d53e-lfa7h",
+   "tickets": "",
+   "source": "joelton"
+  },
+  {
+   "venue": "Joelton Hardware",
+   "title": "Farmacy Kitchen & Stage closed on Mondays!",
+   "date": "2027-01-11",
+   "time": "00:01",
+   "endTime": "23:59",
+   "doors": "",
+   "url": "https://www.joeltonhardware.com/events/farmacy-kitchen-stage-closed-on-mondays-rgr4k-jdy28-twnj5-43ptr-yhmx7-7rjd9-pyh7a-rbhe2",
    "tickets": "",
    "source": "joelton"
   },
@@ -731,12 +735,12 @@
   },
   {
    "venue": "The End",
-   "title": "Fieldtrip w/Jerseybird & Whispellia – 18+",
+   "title": "Fieldtrip w/Tripp Todd – All Ages",
    "date": "2027-01-11",
    "time": "20:00",
    "doors": "19:00",
-   "url": "https://endnashville.com/event/fieldtrip-w-jerseybird-whispellia-18/the-end/",
-   "tickets": "https://www.etix.com/ticket/p/31980579/fieldtrip-wjerseybird-whispellia-18-nashville-the-end?partner_id=100",
+   "url": "https://endnashville.com/event/fieldtrip-w-tripp-todd-all-ages/the-end/",
+   "tickets": "https://www.etix.com/ticket/p/31980579/fieldtrip-wtripp-todd-all-ages-nashville-the-end?partner_id=100",
    "source": "end"
   },
   {
@@ -760,6 +764,16 @@
    "url": "https://www.puckettsrestaurant.com/nashville/music/taylor-hughes-11227",
    "tickets": "",
    "source": "puckett-nashville"
+  },
+  {
+   "venue": "The Basement",
+   "title": "New Faces Night feat.",
+   "date": "2027-01-12",
+   "time": "19:00",
+   "doors": "18:30",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
   },
   {
    "venue": "The Basement East",
@@ -876,6 +890,17 @@
    "source": "end"
   },
   {
+   "venue": "Joelton Hardware",
+   "title": "HAPPY HOUR BAND (Variety)",
+   "date": "2027-01-15",
+   "time": "16:00",
+   "endTime": "19:00",
+   "doors": "",
+   "url": "https://www.joeltonhardware.com/events/happy-hour-band-variety-3z88h-9756p-5smln-r7eha-awtpz-xfp9c-l8228-er4kr-wtc7f-6sdjl-6amjt-dzz8f",
+   "tickets": "",
+   "source": "joelton"
+  },
+  {
    "venue": "Skinny Dennis",
    "title": "BUSCH & THE BRUISERS HAPPY HOUR: WILD BILL & THE BRUISERS",
    "date": "2027-01-15",
@@ -927,16 +952,6 @@
    "source": "skinny"
   },
   {
-   "venue": "The End",
-   "title": "Dani Bubblez Presents: Mouthwatering Mayhem & Metal Burlesque Variety Show – 18+",
-   "date": "2027-01-16",
-   "time": "19:30",
-   "doors": "18:30",
-   "url": "https://endnashville.com/event/dani-bubblez-presents-mouthwatering-mayhem-metal-burlesque-variety-show-18/the-end/",
-   "tickets": "https://www.etix.com/ticket/p/70403034/dani-bubblez-presentsmouthwatering-mayhem-metal-burlesque-variety-show-18-nashville-the-end?partner_id=100",
-   "source": "end"
-  },
-  {
    "venue": "Puckett's Nashville",
    "title": "Jake & Mikayla",
    "date": "2027-01-16",
@@ -956,6 +971,17 @@
    "url": "https://www.thebasementnashville.com/basement-east/calendar/",
    "tickets": "",
    "source": "basement"
+  },
+  {
+   "venue": "Joelton Hardware",
+   "title": "SUNDAY BRUNCH with music by CRAIG GOFF (blues, blues/rock)",
+   "date": "2027-01-17",
+   "time": "11:00",
+   "endTime": "14:00",
+   "doors": "",
+   "url": "https://www.joeltonhardware.com/events/sunday-brunch-with-music-by-the-brunch-boyz-2-g8zbe-j9a57",
+   "tickets": "",
+   "source": "joelton"
   },
   {
    "venue": "Skinny Dennis",
@@ -987,6 +1013,17 @@
    "url": "https://www.thebasementnashville.com/basement-east/calendar/",
    "tickets": "",
    "source": "basement"
+  },
+  {
+   "venue": "Joelton Hardware",
+   "title": "Farmacy Kitchen & Stage closed on Mondays!",
+   "date": "2027-01-18",
+   "time": "00:01",
+   "endTime": "23:59",
+   "doors": "",
+   "url": "https://www.joeltonhardware.com/events/farmacy-kitchen-stage-closed-on-mondays-rgr4k-jdy28-twnj5-43ptr-yhmx7-7rjd9-pyh7a-rbhe2-hb2xm",
+   "tickets": "",
+   "source": "joelton"
   },
   {
    "venue": "Puckett's Nashville",
@@ -1041,6 +1078,16 @@
    "url": "https://www.puckettsrestaurant.com/nashville/music/kylie-brown-11927",
    "tickets": "",
    "source": "puckett-nashville"
+  },
+  {
+   "venue": "The Basement",
+   "title": "New Faces Night feat.",
+   "date": "2027-01-19",
+   "time": "19:00",
+   "doors": "18:30",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
   },
   {
    "venue": "The Basement East",
@@ -1177,6 +1224,17 @@
    "source": "basement"
   },
   {
+   "venue": "Joelton Hardware",
+   "title": "HAPPY HOUR BAND (Variety)",
+   "date": "2027-01-22",
+   "time": "16:00",
+   "endTime": "19:00",
+   "doors": "",
+   "url": "https://www.joeltonhardware.com/events/happy-hour-band-variety-3z88h-9756p-5smln-r7eha-awtpz-xfp9c-l8228-er4kr-wtc7f-6sdjl-6amjt-dzz8f-8yahr",
+   "tickets": "",
+   "source": "joelton"
+  },
+  {
    "venue": "Skinny Dennis",
    "title": "BUSCH & THE BRUISERS HAPPY HOUR: WILD BILL & THE BRUISERS",
    "date": "2027-01-22",
@@ -1239,12 +1297,12 @@
   },
   {
    "venue": "The End",
-   "title": "615 Underground Events Presents: NO SIGNAL 2027 w/Ayerp & more TBA – All Ages",
+   "title": "615 Underground Events Presents: No Signal 2027 w/SUBIIBABII, KELS, Ayerp, Heyvelli plus more – All Ages",
    "date": "2027-01-23",
    "time": "19:00",
    "doors": "18:00",
-   "url": "https://endnashville.com/event/615-underground-events-presents-no-signal-2027-w-ayerp-more-tba-all-ages/the-end/",
-   "tickets": "https://www.etix.com/ticket/p/57230996/615-underground-events-presentsno-signal-2027-wayerp-more-tba-all-ages-nashville-the-end?partner_id=100",
+   "url": "https://endnashville.com/event/615-underground-events-presents-no-signal-2027-w-subiibabii-kels-ayerp-heyvelli-plus-more-all-ages/the-end/",
+   "tickets": "https://www.etix.com/ticket/p/57230996/615-underground-events-presentsno-signal-2027-wsubiibabiikelsayerpheyvelli-plus-more-all-ages-nashville-the-end?partner_id=100",
    "source": "end"
   },
   {
@@ -1269,6 +1327,17 @@
    "source": "basement"
   },
   {
+   "venue": "Joelton Hardware",
+   "title": "SUNDAY BRUNCH with music by JAN CRONIN (4-piece Jazz band)",
+   "date": "2027-01-24",
+   "time": "11:00",
+   "endTime": "14:00",
+   "doors": "",
+   "url": "https://www.joeltonhardware.com/events/sunday-brunch-with-music-by-the-brunch-boyz-2-g8zbe",
+   "tickets": "",
+   "source": "joelton"
+  },
+  {
    "venue": "Skinny Dennis",
    "title": "DIME AT A TIME VINTAGE MARKET",
    "date": "2027-01-24",
@@ -1286,6 +1355,17 @@
    "endTime": "20:00",
    "doors": "",
    "url": "https://www.joeltonhardware.com/events/tim-jones-friends-wb9bf-5d53e-lfa7h-at6t3-4hbj8",
+   "tickets": "",
+   "source": "joelton"
+  },
+  {
+   "venue": "Joelton Hardware",
+   "title": "Farmacy Kitchen & Stage closed on Mondays!",
+   "date": "2027-01-25",
+   "time": "00:01",
+   "endTime": "23:59",
+   "doors": "",
+   "url": "https://www.joeltonhardware.com/events/farmacy-kitchen-stage-closed-on-mondays-rgr4k-jdy28-twnj5-43ptr-yhmx7-7rjd9-pyh7a-rbhe2-hb2xm-ez3r8",
    "tickets": "",
    "source": "joelton"
   },
@@ -1321,6 +1401,16 @@
    "url": "https://www.puckettsrestaurant.com/nashville/music/ronny-criss-12627",
    "tickets": "",
    "source": "puckett-nashville"
+  },
+  {
+   "venue": "The Basement",
+   "title": "New Faces Night feat.",
+   "date": "2027-01-26",
+   "time": "19:00",
+   "doors": "18:30",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
   },
   {
    "venue": "The Basement East",
@@ -1376,12 +1466,12 @@
   },
   {
    "venue": "The End",
-   "title": "Elyse Jewel w/Live Garland & Dean Morino – 18+",
+   "title": "Elyse Jewel w/Live Garland & Dean Marino – 18+",
    "date": "2027-01-27",
    "time": "20:00",
    "doors": "19:00",
-   "url": "https://endnashville.com/event/elyse-jewel-w-live-garland-dean-morino-18/the-end/",
-   "tickets": "https://www.etix.com/ticket/p/47684829/elyse-jewel-wlive-garland-dean-morino-18-nashville-the-end?partner_id=100",
+   "url": "https://endnashville.com/event/elyse-jewel-w-live-garland-dean-marino-18/the-end/",
+   "tickets": "https://www.etix.com/ticket/p/47684829/elyse-jewel-wlive-garland-dean-marino-18-nashville-the-end?partner_id=100",
    "source": "end"
   },
   {
@@ -1445,6 +1535,17 @@
    "url": "https://www.thebasementnashville.com/basement-east/calendar/",
    "tickets": "",
    "source": "basement"
+  },
+  {
+   "venue": "Joelton Hardware",
+   "title": "HAPPY HOUR BAND (Variety)",
+   "date": "2027-01-29",
+   "time": "16:00",
+   "endTime": "19:00",
+   "doors": "",
+   "url": "https://www.joeltonhardware.com/events/happy-hour-band-variety-3z88h-9756p-5smln-r7eha-awtpz-xfp9c-l8228-er4kr-wtc7f-6sdjl-6amjt-dzz8f-8yahr-wrzrp",
+   "tickets": "",
+   "source": "joelton"
   },
   {
    "venue": "Skinny Dennis",
@@ -1549,6 +1650,17 @@
    "source": "puckett-nashville"
   },
   {
+   "venue": "Joelton Hardware",
+   "title": "SUNDAY BRUNCH with music by THE HOMEMADE JAM BAND!",
+   "date": "2027-01-31",
+   "time": "11:00",
+   "endTime": "14:00",
+   "doors": "",
+   "url": "https://www.joeltonhardware.com/events/sunday-brunch-with-music-by-the-brunch-boyz-2-a9spn-jlgb6-6tlzj-kn6fs-hphwc-pt8nt-g6yyb-ehsfw-8wf7b-esgtz",
+   "tickets": "",
+   "source": "joelton"
+  },
+  {
    "venue": "Skinny Dennis",
    "title": "DIME AT A TIME VINTAGE MARKET",
    "date": "2027-01-31",
@@ -1620,6 +1732,16 @@
    "url": "https://www.puckettsrestaurant.com/nashville/music/anna-grace-2227",
    "tickets": "",
    "source": "puckett-nashville"
+  },
+  {
+   "venue": "The Basement",
+   "title": "New Faces Night feat.",
+   "date": "2027-02-02",
+   "time": "19:00",
+   "doors": "18:30",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
   },
   {
    "venue": "The Basement East",
@@ -1705,12 +1827,12 @@
   },
   {
    "venue": "Puckett's Nashville",
-   "title": "Sarah Morey",
+   "title": "Sarah Morey & Kolton Armstrong",
    "date": "2027-02-05",
    "time": "20:00",
    "endTime": "21:30",
    "doors": "",
-   "url": "https://www.puckettsrestaurant.com/nashville/music/sarah-morey-2527",
+   "url": "https://www.puckettsrestaurant.com/nashville/music/sarah-morey-and-kolton-armstrong-2527",
    "tickets": "",
    "source": "puckett-nashville"
   },
@@ -1767,7 +1889,7 @@
   },
   {
    "venue": "The Basement East",
-   "title": "Saxsquatch - The Conspiracy Theory Tour w/ MOLLYWATER",
+   "title": "Saxsquatch - The Conspiracy Theory Tour - 2 Day Pass Ticket",
    "date": "2027-02-06",
    "time": "20:00",
    "doors": "19:00",
@@ -1777,7 +1899,7 @@
   },
   {
    "venue": "The Basement East",
-   "title": "Saxsquatch - The Conspiracy Theory Tour - 2 Day Pass Ticket",
+   "title": "Saxsquatch - The Conspiracy Theory Tour w/ MOLLYWATER",
    "date": "2027-02-06",
    "time": "20:00",
    "doors": "19:00",
@@ -1846,6 +1968,16 @@
    "url": "https://www.puckettsrestaurant.com/nashville/music/eric-crowley-2927",
    "tickets": "",
    "source": "puckett-nashville"
+  },
+  {
+   "venue": "The Basement",
+   "title": "New Faces Night feat.",
+   "date": "2027-02-09",
+   "time": "19:00",
+   "doors": "18:30",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
   },
   {
    "venue": "Skinny Dennis",
@@ -2074,6 +2206,16 @@
    "source": "puckett-nashville"
   },
   {
+   "venue": "The Basement",
+   "title": "New Faces Night feat.",
+   "date": "2027-02-16",
+   "time": "19:00",
+   "doors": "18:30",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
+  },
+  {
    "venue": "Skinny Dennis",
    "title": "COORS COUNTRY BANQUET WITH GOWA GIBBS & THE COUNTRY BANQUET BAND",
    "date": "2027-02-16",
@@ -2280,6 +2422,16 @@
    "source": "puckett-nashville"
   },
   {
+   "venue": "The Basement",
+   "title": "New Faces Night feat.",
+   "date": "2027-02-23",
+   "time": "19:00",
+   "doors": "18:30",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
+  },
+  {
    "venue": "The Basement East",
    "title": "The White Buffalo",
    "date": "2027-02-23",
@@ -2444,6 +2596,16 @@
    "source": "basement"
   },
   {
+   "venue": "The Basement",
+   "title": "New Faces Night feat.",
+   "date": "2027-03-02",
+   "time": "19:00",
+   "doors": "18:30",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
+  },
+  {
    "venue": "The Basement East",
    "title": "Dan and Peggy Reeder w/ Erin Rae",
    "date": "2027-03-02",
@@ -2564,6 +2726,16 @@
    "source": "skinny"
   },
   {
+   "venue": "The Basement",
+   "title": "New Faces Night feat.",
+   "date": "2027-03-09",
+   "time": "19:00",
+   "doors": "18:30",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
+  },
+  {
    "venue": "The Basement East",
    "title": "Games We Play &ndash; \"I Wish I Never Quit\" US Tour w/ Bears In Trees",
    "date": "2027-03-09",
@@ -2624,6 +2796,16 @@
    "source": "skinny"
   },
   {
+   "venue": "The Basement",
+   "title": "SOLD OUT! Joseph - 10 Year Anniversary: &ldquo;I&rsquo;m Alone, No You&rsquo;re Not&rdquo;",
+   "date": "2027-03-12",
+   "time": "19:00",
+   "doors": "18:30",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
+  },
+  {
    "venue": "The End",
    "title": "Asiris – All Ages",
    "date": "2027-03-12",
@@ -2632,6 +2814,66 @@
    "url": "https://endnashville.com/event/asiris-all-ages/the-end/",
    "tickets": "https://www.etix.com/ticket/p/54201997/asiris-all-ages-nashville-the-end?partner_id=100",
    "source": "end"
+  },
+  {
+   "venue": "Skinny Dennis",
+   "title": "PICKERS VODKA HAPPIEST OF HAPPY HOURS FT. SANTA'S ICE COLD PICKERS",
+   "date": "2027-03-13",
+   "time": "15:00",
+   "doors": "",
+   "url": "https://skinnydennisnashville.com/calendar/",
+   "tickets": "",
+   "source": "skinny"
+  },
+  {
+   "venue": "The Basement",
+   "title": "SOLD OUT! Joseph - 10 Year Anniversary: &ldquo;I&rsquo;m Alone, No You&rsquo;re Not&rdquo;",
+   "date": "2027-03-13",
+   "time": "19:00",
+   "doors": "18:30",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
+  },
+  {
+   "venue": "The Basement East",
+   "title": "New Translations",
+   "date": "2027-03-13",
+   "time": "20:00",
+   "doors": "19:00",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
+  },
+  {
+   "venue": "The Basement",
+   "title": "The Backfires",
+   "date": "2027-03-13",
+   "time": "21:00",
+   "doors": "20:30",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
+  },
+  {
+   "venue": "The End",
+   "title": "Legacy Concerts Presents: Missio w/ Fifteenoeight -18+",
+   "date": "2027-03-14",
+   "time": "19:30",
+   "doors": "18:30",
+   "url": "https://endnashville.com/event/legacy-concerts-presents-missio-w-fifteenoeight-18/the-end/",
+   "tickets": "https://www.etix.com/ticket/p/57423422/legacy-concerts-presentsmissio-wfifteenoeight-18-nashville-the-end?partner_id=100",
+   "source": "end"
+  },
+  {
+   "venue": "Skinny Dennis",
+   "title": "BEGINNER TWO STEP LESSON WITH ZG SMITH",
+   "date": "2027-03-14",
+   "time": "20:00",
+   "doors": "",
+   "url": "https://skinnydennisnashville.com/calendar/",
+   "tickets": "",
+   "source": "skinny"
   }
  ]
 }
