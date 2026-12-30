@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-29T18:55:00.256Z",
+ "updatedAt": "2026-12-30T23:20:42.570Z",
  "venues": [
   {
    "id": "basement",
    "name": "The Basement",
    "url": "https://www.thebasementnashville.com/basement-east/calendar/",
    "ok": true,
-   "count": 87,
+   "count": 90,
    "error": "",
    "stale": false
   },
@@ -15,7 +15,7 @@
    "name": "Joelton Hardware",
    "url": "https://www.joeltonhardware.com/events",
    "ok": true,
-   "count": 45,
+   "count": 57,
    "error": "",
    "stale": false
   },
@@ -42,7 +42,7 @@
    "name": "Skinny Dennis",
    "url": "https://skinnydennisnashville.com/calendar/",
    "ok": true,
-   "count": 58,
+   "count": 57,
    "error": "",
    "stale": false
   },
@@ -51,55 +51,12 @@
    "name": "Puckett's Nashville",
    "url": "https://www.puckettsrestaurant.com/nashville/music",
    "ok": true,
-   "count": 53,
+   "count": 52,
    "error": "",
    "stale": false
   }
  ],
  "shows": [
-  {
-   "venue": "Joelton Hardware",
-   "title": "TRIO CLAVE (Carco Clave’s Jazz Band)",
-   "date": "2026-12-29",
-   "time": "17:00",
-   "endTime": "19:00",
-   "doors": "",
-   "url": "https://www.joeltonhardware.com/events/3n6d38rfnhzpbs3-j2yxd",
-   "tickets": "",
-   "source": "joelton"
-  },
-  {
-   "venue": "Skinny Dennis",
-   "title": "POP A TOP TUESDAY FT. TIMBO",
-   "date": "2026-12-29",
-   "time": "17:00",
-   "doors": "",
-   "url": "https://skinnydennisnashville.com/calendar/",
-   "tickets": "",
-   "source": "skinny"
-  },
-  {
-   "venue": "Puckett's Nashville",
-   "title": "Kennedy Scott",
-   "date": "2026-12-29",
-   "time": "19:00",
-   "endTime": "20:30",
-   "doors": "",
-   "url": "https://www.puckettsrestaurant.com/nashville/music/kennedy-scott-122926",
-   "tickets": "",
-   "source": "puckett-nashville"
-  },
-  {
-   "venue": "Joelton Hardware",
-   "title": "MATT NICHOLLS BAND (roots, country rock)",
-   "date": "2026-12-29",
-   "time": "19:30",
-   "endTime": "21:00",
-   "doors": "",
-   "url": "https://www.joeltonhardware.com/events/matt-nicholls-band",
-   "tickets": "",
-   "source": "joelton"
-  },
   {
    "venue": "Joelton Hardware",
    "title": "JIM SKINNER BAND (Blues, R&B, Gospel)",
@@ -817,6 +774,17 @@
    "source": "joelton"
   },
   {
+   "venue": "Joelton Hardware",
+   "title": "SENIE HUNT (Percussive, variety)",
+   "date": "2027-01-13",
+   "time": "19:00",
+   "endTime": "21:00",
+   "doors": "",
+   "url": "https://www.joeltonhardware.com/events/senie-hunt-percussive-variety",
+   "tickets": "",
+   "source": "joelton"
+  },
+  {
    "venue": "Puckett's Nashville",
    "title": "Austin Gray",
    "date": "2027-01-13",
@@ -870,6 +838,17 @@
    "source": "basement"
   },
   {
+   "venue": "Joelton Hardware",
+   "title": "MARK ANDREW MILLER (roots)",
+   "date": "2027-01-14",
+   "time": "19:30",
+   "endTime": "21:00",
+   "doors": "",
+   "url": "https://www.joeltonhardware.com/events/mark-andrew-miller-roots-t6h8j",
+   "tickets": "",
+   "source": "joelton"
+  },
+  {
    "venue": "The Basement East",
    "title": "Rumours ATL: A Fleetwood Mac Tribute",
    "date": "2027-01-14",
@@ -921,6 +900,17 @@
    "source": "basement"
   },
   {
+   "venue": "Joelton Hardware",
+   "title": "Them Lemmings!",
+   "date": "2027-01-15",
+   "time": "19:30",
+   "endTime": "22:00",
+   "doors": "",
+   "url": "https://www.joeltonhardware.com/events/thomas-townsley-swing-folk-c8egr",
+   "tickets": "",
+   "source": "joelton"
+  },
+  {
    "venue": "Puckett's Nashville",
    "title": "Ashley Miller",
    "date": "2027-01-15",
@@ -950,6 +940,17 @@
    "url": "https://skinnydennisnashville.com/calendar/",
    "tickets": "",
    "source": "skinny"
+  },
+  {
+   "venue": "Joelton Hardware",
+   "title": "JUKE HOUSE BAND (blues)",
+   "date": "2027-01-16",
+   "time": "17:30",
+   "endTime": "19:00",
+   "doors": "",
+   "url": "https://www.joeltonhardware.com/events/juke-house-band-blues-1",
+   "tickets": "",
+   "source": "joelton"
   },
   {
    "venue": "Puckett's Nashville",
@@ -1141,6 +1142,17 @@
    "source": "skinny"
   },
   {
+   "venue": "Joelton Hardware",
+   "title": "Johnny Shortridge Band",
+   "date": "2027-01-20",
+   "time": "19:00",
+   "endTime": "21:00",
+   "doors": "",
+   "url": "https://www.joeltonhardware.com/events/johnny-shortridge-1",
+   "tickets": "",
+   "source": "joelton"
+  },
+  {
    "venue": "Puckett's Nashville",
    "title": "Drew Dangerfield",
    "date": "2027-01-20",
@@ -1191,6 +1203,17 @@
    "url": "https://www.thebasementnashville.com/basement-east/calendar/",
    "tickets": "",
    "source": "basement"
+  },
+  {
+   "venue": "Joelton Hardware",
+   "title": "CHARLIE McCOY & ASHLEY KRAUSE",
+   "date": "2027-01-21",
+   "time": "19:30",
+   "endTime": "21:00",
+   "doors": "",
+   "url": "https://www.joeltonhardware.com/events/charlie-mccoy-ashley-krause",
+   "tickets": "",
+   "source": "joelton"
   },
   {
    "venue": "Puckett's Nashville",
@@ -1245,14 +1268,15 @@
    "source": "skinny"
   },
   {
-   "venue": "The Basement",
-   "title": "Pink Triangle Single Release Show w/ Stray Nova",
+   "venue": "Joelton Hardware",
+   "title": "SENIE HUNT TRIO (Percussive, variety)",
    "date": "2027-01-22",
-   "time": "18:30",
-   "doors": "18:00",
-   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "time": "19:30",
+   "endTime": "22:00",
+   "doors": "",
+   "url": "https://www.joeltonhardware.com/events/senie-hunt-percussive-variety-ww2ds",
    "tickets": "",
-   "source": "basement"
+   "source": "joelton"
   },
   {
    "venue": "Puckett's Nashville",
@@ -1286,6 +1310,16 @@
    "source": "end"
   },
   {
+   "venue": "The Basement",
+   "title": "Pink Triangle Single Release Show w/ Stray Nova",
+   "date": "2027-01-22",
+   "time": "21:00",
+   "doors": "20:30",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
+  },
+  {
    "venue": "Skinny Dennis",
    "title": "PICKERS VODKA HAPPIEST OF HAPPY HOURS FT. SANTA'S ICE COLD PICKERS",
    "date": "2027-01-23",
@@ -1296,6 +1330,17 @@
    "source": "skinny"
   },
   {
+   "venue": "Joelton Hardware",
+   "title": "MELTDOWN SOUTH (blues)",
+   "date": "2027-01-23",
+   "time": "17:30",
+   "endTime": "19:00",
+   "doors": "",
+   "url": "https://www.joeltonhardware.com/events/meltdown-south-blues",
+   "tickets": "",
+   "source": "joelton"
+  },
+  {
    "venue": "The End",
    "title": "615 Underground Events Presents: No Signal 2027 w/SUBIIBABII, KELS, Ayerp, Heyvelli plus more – All Ages",
    "date": "2027-01-23",
@@ -1304,6 +1349,17 @@
    "url": "https://endnashville.com/event/615-underground-events-presents-no-signal-2027-w-subiibabii-kels-ayerp-heyvelli-plus-more-all-ages/the-end/",
    "tickets": "https://www.etix.com/ticket/p/57230996/615-underground-events-presentsno-signal-2027-wsubiibabiikelsayerpheyvelli-plus-more-all-ages-nashville-the-end?partner_id=100",
    "source": "end"
+  },
+  {
+   "venue": "Joelton Hardware",
+   "title": "JOE COLLIER BLUES BAND",
+   "date": "2027-01-23",
+   "time": "19:30",
+   "endTime": "21:30",
+   "doors": "",
+   "url": "https://www.joeltonhardware.com/events/joe-collier-blues-band-1-wjzxz",
+   "tickets": "",
+   "source": "joelton"
   },
   {
    "venue": "Puckett's Nashville",
@@ -1465,6 +1521,17 @@
    "source": "puckett-nashville"
   },
   {
+   "venue": "Joelton Hardware",
+   "title": "MO & EMILY PITNEY (ticketed event/residency)",
+   "date": "2027-01-27",
+   "time": "20:00",
+   "endTime": "21:30",
+   "doors": "",
+   "url": "https://www.joeltonhardware.com/events/mo-emily-pitney-ticketed-eventresidency-rd6h2",
+   "tickets": "",
+   "source": "joelton"
+  },
+  {
    "venue": "The End",
    "title": "Elyse Jewel w/Live Garland & Dean Marino – 18+",
    "date": "2027-01-27",
@@ -1579,6 +1646,17 @@
    "source": "basement"
   },
   {
+   "venue": "Joelton Hardware",
+   "title": "DILLON VANCE & THE SHINBONE ALLEY CATS (rockabilly, country)",
+   "date": "2027-01-29",
+   "time": "19:30",
+   "endTime": "22:00",
+   "doors": "",
+   "url": "https://www.joeltonhardware.com/events/dillon-vance-the-shinbone-alley-cats-1-axelt",
+   "tickets": "",
+   "source": "joelton"
+  },
+  {
    "venue": "The Basement East",
    "title": "Airshow",
    "date": "2027-01-29",
@@ -1619,6 +1697,17 @@
    "source": "skinny"
   },
   {
+   "venue": "Joelton Hardware",
+   "title": "MIRANDA LOUISE BLUES BAND",
+   "date": "2027-01-30",
+   "time": "17:30",
+   "endTime": "19:00",
+   "doors": "",
+   "url": "https://www.joeltonhardware.com/events/kyle-rullmann-3k9eg-9f86p-7p9sb",
+   "tickets": "",
+   "source": "joelton"
+  },
+  {
    "venue": "The Basement",
    "title": "615 Indie Live - Certainly So, Connor Clark & Blue Rhythm Revival, Paul McDonald & the Mourning Doves, The Great Outdoors, & Under High Street",
    "date": "2027-01-30",
@@ -1637,6 +1726,17 @@
    "url": "https://www.thebasementnashville.com/basement-east/calendar/",
    "tickets": "",
    "source": "basement"
+  },
+  {
+   "venue": "Joelton Hardware",
+   "title": "CAROLINA PINE (American Folk duo)",
+   "date": "2027-01-30",
+   "time": "19:30",
+   "endTime": "21:00",
+   "doors": "",
+   "url": "https://www.joeltonhardware.com/events/carolina-pine-american-folk-duo",
+   "tickets": "",
+   "source": "joelton"
   },
   {
    "venue": "Puckett's Nashville",
@@ -1865,6 +1965,17 @@
    "url": "https://skinnydennisnashville.com/calendar/",
    "tickets": "",
    "source": "skinny"
+  },
+  {
+   "venue": "Joelton Hardware",
+   "title": "C4 (solo Americana, Country, Folk)",
+   "date": "2027-02-06",
+   "time": "17:30",
+   "endTime": "19:00",
+   "doors": "",
+   "url": "https://www.joeltonhardware.com/events/c4-solo-americana-country-folk",
+   "tickets": "",
+   "source": "joelton"
   },
   {
    "venue": "The Basement",
@@ -2132,6 +2243,16 @@
    "url": "https://www.puckettsrestaurant.com/nashville/music/the-gwynn-sisters-21327",
    "tickets": "",
    "source": "puckett-nashville"
+  },
+  {
+   "venue": "The Basement East",
+   "title": "Classic City Wrestling with live music from Heavy Cream",
+   "date": "2027-02-13",
+   "time": "20:00",
+   "doors": "19:00",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
   },
   {
    "venue": "The Basement",
@@ -2856,6 +2977,16 @@
    "source": "basement"
   },
   {
+   "venue": "The Basement",
+   "title": "Joseph - 10 Year Anniversary: &ldquo;I&rsquo;m Alone, No You&rsquo;re Not&rdquo;",
+   "date": "2027-03-14",
+   "time": "19:00",
+   "doors": "18:30",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
+  },
+  {
    "venue": "The End",
    "title": "Legacy Concerts Presents: Missio w/ Fifteenoeight -18+",
    "date": "2027-03-14",
@@ -2874,6 +3005,16 @@
    "url": "https://skinnydennisnashville.com/calendar/",
    "tickets": "",
    "source": "skinny"
+  },
+  {
+   "venue": "The Basement East",
+   "title": "Brooke Alexx - Dream Girl Tour",
+   "date": "2027-03-14",
+   "time": "20:00",
+   "doors": "19:00",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
   }
  ]
 }

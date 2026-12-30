@@ -1,41 +1,41 @@
 {
- "checkedAt": "2026-12-29T18:48:13.680Z",
+ "checkedAt": "2026-12-30T23:13:57.962Z",
  "sources": [
   {
    "name": "Saving Country Music",
    "kind": "feed",
    "ok": true,
    "fetched": 38,
-   "added": 3,
+   "added": 1,
    "error": "",
-   "checkedAt": "2026-12-29T18:48:13.680Z"
+   "checkedAt": "2026-12-30T23:13:57.962Z"
   },
   {
    "name": "Music Row",
    "kind": "feed",
    "ok": true,
    "fetched": 10,
-   "added": 1,
+   "added": 0,
    "error": "",
-   "checkedAt": "2026-12-29T18:48:13.680Z"
+   "checkedAt": "2026-12-30T23:13:57.962Z"
   },
   {
    "name": "WPLN News",
    "kind": "feed",
    "ok": true,
    "fetched": 16,
-   "added": 8,
+   "added": 4,
    "error": "",
-   "checkedAt": "2026-12-29T18:48:13.680Z"
+   "checkedAt": "2026-12-30T23:13:57.962Z"
   },
   {
    "name": "Billboard Country",
    "kind": "feed",
    "ok": true,
    "fetched": 10,
-   "added": 3,
+   "added": 0,
    "error": "",
-   "checkedAt": "2026-12-29T18:48:13.680Z"
+   "checkedAt": "2026-12-30T23:13:57.962Z"
   },
   {
    "name": "Rolling Stone Country",
@@ -44,52 +44,52 @@
    "fetched": 10,
    "added": 1,
    "error": "",
-   "checkedAt": "2026-12-29T18:48:13.680Z"
+   "checkedAt": "2026-12-30T23:13:57.962Z"
   },
   {
    "name": "Google News: \"Exit/In\" Nashville",
    "kind": "feed",
    "ok": true,
-   "fetched": 17,
+   "fetched": 14,
    "added": 4,
    "error": "",
-   "checkedAt": "2026-12-29T18:48:13.680Z"
+   "checkedAt": "2026-12-30T23:13:57.962Z"
   },
   {
    "name": "Google News: \"Station Inn\" Nashville",
    "kind": "feed",
    "ok": true,
    "fetched": 3,
-   "added": 2,
+   "added": 0,
    "error": "",
-   "checkedAt": "2026-12-29T18:48:13.680Z"
+   "checkedAt": "2026-12-30T23:13:57.962Z"
   },
   {
    "name": "Google News: \"Bluebird Cafe\" Nashville",
    "kind": "feed",
    "ok": true,
-   "fetched": 6,
-   "added": 3,
+   "fetched": 5,
+   "added": 1,
    "error": "",
-   "checkedAt": "2026-12-29T18:48:13.680Z"
+   "checkedAt": "2026-12-30T23:13:57.962Z"
   },
   {
    "name": "Google News: \"Ryman Auditorium\" Nashville",
    "kind": "feed",
    "ok": true,
-   "fetched": 33,
+   "fetched": 36,
    "added": 7,
    "error": "",
-   "checkedAt": "2026-12-29T18:48:13.680Z"
+   "checkedAt": "2026-12-30T23:13:57.962Z"
   },
   {
    "name": "Google News: \"Tootsie's Orchid Lounge\" Nashville",
    "kind": "feed",
    "ok": true,
    "fetched": 5,
-   "added": 1,
+   "added": 0,
    "error": "",
-   "checkedAt": "2026-12-29T18:48:13.680Z"
+   "checkedAt": "2026-12-30T23:13:57.962Z"
   },
   {
    "name": "Google News: \"Springwater Supper Club\" Nashville",
@@ -98,7 +98,7 @@
    "fetched": 0,
    "added": 0,
    "error": "",
-   "checkedAt": "2026-12-29T18:48:13.680Z"
+   "checkedAt": "2026-12-30T23:13:57.962Z"
   },
   {
    "name": "Google News: \"The Cannery\" Nashville",
@@ -107,7 +107,7 @@
    "fetched": 1,
    "added": 0,
    "error": "",
-   "checkedAt": "2026-12-29T18:48:13.680Z"
+   "checkedAt": "2026-12-30T23:13:57.962Z"
   },
   {
    "name": "Google News: \"328 Performance Hall\" Nashville",
@@ -116,16 +116,16 @@
    "fetched": 0,
    "added": 0,
    "error": "",
-   "checkedAt": "2026-12-29T18:48:13.680Z"
+   "checkedAt": "2026-12-30T23:13:57.962Z"
   },
   {
    "name": "Google News: \"Music Row\" Nashville",
    "kind": "feed",
    "ok": true,
    "fetched": 23,
-   "added": 2,
+   "added": 3,
    "error": "",
-   "checkedAt": "2026-12-29T18:48:13.680Z"
+   "checkedAt": "2026-12-30T23:13:57.962Z"
   },
   {
    "name": "Google News: \"Printers Alley\" Nashville",
@@ -134,61 +134,61 @@
    "fetched": 2,
    "added": 0,
    "error": "",
-   "checkedAt": "2026-12-29T18:48:13.680Z"
+   "checkedAt": "2026-12-30T23:13:57.962Z"
   },
   {
    "name": "Google News: \"Elliston Place\" Nashville",
    "kind": "feed",
    "ok": true,
    "fetched": 10,
-   "added": 5,
+   "added": 7,
    "error": "",
-   "checkedAt": "2026-12-29T18:48:13.680Z"
+   "checkedAt": "2026-12-30T23:13:57.962Z"
   },
   {
    "name": "Google News: Nashville music history",
    "kind": "feed",
    "ok": true,
-   "fetched": 46,
-   "added": 10,
+   "fetched": 50,
+   "added": 5,
    "error": "",
-   "checkedAt": "2026-12-29T18:48:13.680Z"
+   "checkedAt": "2026-12-30T23:13:57.962Z"
   },
   {
    "name": "Google News: Nashville songwriters tribute",
    "kind": "feed",
    "ok": true,
    "fetched": 16,
-   "added": 3,
+   "added": 2,
    "error": "",
-   "checkedAt": "2026-12-29T18:48:13.680Z"
+   "checkedAt": "2026-12-30T23:13:57.962Z"
   },
   {
    "name": "Google News: site:nashvillescene.com music",
    "kind": "feed",
    "ok": true,
-   "fetched": 72,
-   "added": 7,
+   "fetched": 73,
+   "added": 8,
    "error": "",
-   "checkedAt": "2026-12-29T18:48:13.680Z"
+   "checkedAt": "2026-12-30T23:13:57.962Z"
   },
   {
    "name": "Google News: site:nashvillescene.com venue closing",
    "kind": "feed",
    "ok": true,
-   "fetched": 11,
+   "fetched": 13,
    "added": 0,
    "error": "",
-   "checkedAt": "2026-12-29T18:48:13.680Z"
+   "checkedAt": "2026-12-30T23:13:57.962Z"
   },
   {
    "name": "Google News: site:nashvillescene.com concert OR songwriter OR \"Music Row\" OR nightclub",
    "kind": "feed",
    "ok": true,
-   "fetched": 23,
+   "fetched": 13,
    "added": 0,
    "error": "",
-   "checkedAt": "2026-12-29T18:48:13.680Z"
+   "checkedAt": "2026-12-30T23:13:57.962Z"
   }
  ]
 }
