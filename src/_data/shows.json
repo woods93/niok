@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T18:48:23.024Z",
+ "updatedAt": "2027-01-01T18:57:31.782Z",
  "venues": [
   {
    "id": "basement",
@@ -15,7 +15,7 @@
    "name": "Joelton Hardware",
    "url": "https://www.joeltonhardware.com/events",
    "ok": true,
-   "count": 55,
+   "count": 54,
    "error": "",
    "stale": false
   },
@@ -42,7 +42,7 @@
    "name": "Skinny Dennis",
    "url": "https://skinnydennisnashville.com/calendar/",
    "ok": true,
-   "count": 57,
+   "count": 56,
    "error": "",
    "stale": false
   },
@@ -51,64 +51,12 @@
    "name": "Puckett's Nashville",
    "url": "https://www.puckettsrestaurant.com/nashville/music",
    "ok": true,
-   "count": 51,
+   "count": 50,
    "error": "",
    "stale": false
   }
  ],
  "shows": [
-  {
-   "venue": "Skinny Dennis",
-   "title": "THE FIRST ANNUAL - DIVE BAR FEAST",
-   "date": "2026-12-31",
-   "time": "18:00",
-   "doors": "",
-   "url": "https://skinnydennisnashville.com/calendar/",
-   "tickets": "",
-   "source": "skinny"
-  },
-  {
-   "venue": "Puckett's Nashville",
-   "title": "New Year’s Eve with Douglas Riley Band",
-   "date": "2026-12-31",
-   "time": "18:30",
-   "endTime": "20:30",
-   "doors": "",
-   "url": "https://www.puckettsrestaurant.com/nashville/music/new-years-eve-with-douglas-riley-band-123126",
-   "tickets": "",
-   "source": "puckett-nashville"
-  },
-  {
-   "venue": "Joelton Hardware",
-   "title": "GENE DUNLAP w/JONELL MOSSER & zBand",
-   "date": "2026-12-31",
-   "time": "21:00",
-   "endTime": "",
-   "doors": "",
-   "url": "https://www.joeltonhardware.com/events/8na2frecg2x7xjy-mc9e6-nsfk5-tztpa-9b47r",
-   "tickets": "",
-   "source": "joelton"
-  },
-  {
-   "venue": "The Basement East",
-   "title": "LOWBAR: Get Low with DJs Coach, NotXander, and Ratewonder",
-   "date": "2026-12-31",
-   "time": "21:00",
-   "doors": "21:00",
-   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
-   "tickets": "",
-   "source": "basement"
-  },
-  {
-   "venue": "The Basement East",
-   "title": "My So-Called Band: The Ultimate 90s New Year&rsquo;s Eve!",
-   "date": "2026-12-31",
-   "time": "22:00",
-   "doors": "20:30",
-   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
-   "tickets": "",
-   "source": "basement"
-  },
   {
    "venue": "Joelton Hardware",
    "title": "CLOSED NEW YEAR'S DAY!",
@@ -2337,7 +2285,7 @@
   },
   {
    "venue": "The Basement East",
-   "title": "Lakeview",
+   "title": "Lakeview w/ Riley Thomas",
    "date": "2027-02-18",
    "time": "20:00",
    "doors": "19:00",
@@ -2959,6 +2907,26 @@
    "date": "2027-03-14",
    "time": "20:00",
    "doors": "19:00",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
+  },
+  {
+   "venue": "The Basement",
+   "title": "Laila! - We&rsquo;ll Never Be This Young Again Tour",
+   "date": "2027-03-16",
+   "time": "19:00",
+   "doors": "18:30",
+   "url": "https://www.thebasementnashville.com/basement-east/calendar/",
+   "tickets": "",
+   "source": "basement"
+  },
+  {
+   "venue": "The Basement",
+   "title": "New Faces Night feat.",
+   "date": "2027-03-16",
+   "time": "19:00",
+   "doors": "18:30",
    "url": "https://www.thebasementnashville.com/basement-east/calendar/",
    "tickets": "",
    "source": "basement"
